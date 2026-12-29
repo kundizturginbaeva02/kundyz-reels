@@ -222,6 +222,13 @@ def cmd_pauza(a):
     print("%s: %.1f с → %.1f с" % (out, info["dur"], probe(out)["dur"]))
 
 
+def load_audio(path):
+    """Дыбысты ffmpeg арқылы оқиды (16 кГц, моно)."""
+    import numpy as np
+    raw = run(["ffmpeg", "-v", "error", "-i", path, "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"]).stdout
+    return np.frombuffer(raw, np.float32).copy()
+
+
 def cmd_sozder(a):
     info = probe(a.video)
     if not info["audio"]:
@@ -238,7 +245,7 @@ def cmd_sozder(a):
         except ImportError:
             die("faster-whisper жоқ: bash setup.sh іске қосыңыз немесе --matin беріңіз")
         model = WhisperModel(a.model, device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(a.video, language=a.til, word_timestamps=True, vad_filter=True)
+        segs, _ = model.transcribe(load_audio(a.video), language=a.til, word_timestamps=True, vad_filter=True)
         words = [{"s": round(w.start, 2), "e": round(w.end, 2), "t": w.word.strip()}
                  for s in segs for w in (s.words or []) if w.word.strip()]
         if not words:
