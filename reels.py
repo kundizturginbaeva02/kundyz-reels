@@ -229,25 +229,109 @@ def load_audio(path):
     return np.frombuffer(raw, np.float32).copy()
 
 
+def hear(a):
+    """Дыбыстан сөздерді уақытымен таниды. Whisper орнатылмаса None қайтарады."""
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        return None
+    model = WhisperModel(a.model, device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(load_audio(a.video), language=a.til, word_timestamps=True, vad_filter=True,
+                               condition_on_previous_text=False)
+    return [{"s": round(w.start, 2), "e": round(w.end, 2), "t": w.word.strip()}
+            for s in segs for w in (s.words or []) if w.word.strip()]
+
+
+def align_words(toks, heard):
+    """Дұрыс мәтіннің сөздерін танылған сөздердің уақытына байлайды."""
+    from difflib import SequenceMatcher
+
+    def norm(x):
+        return "".join(c for c in x.lower() if c.isalnum())
+
+    a, b = [norm(t) for t in toks], [norm(h["t"]) for h in heard]
+    n, m = len(a), len(b)
+    best = [[0.0] * (m + 1) for _ in range(n + 1)]
+    gain = [[0.0] * m for _ in range(n)]
+    for i in range(n - 1, -1, -1):
+        for j in range(m - 1, -1, -1):
+            r = SequenceMatcher(None, a[i], b[j], autojunk=False).ratio()
+            gain[i][j] = r if r >= 0.5 else 0.0
+            best[i][j] = max(best[i + 1][j], best[i][j + 1], gain[i][j] + best[i + 1][j + 1])
+    hit, i, j = {}, 0, 0
+    while i < n and j < m:
+        if gain[i][j] and best[i][j] == gain[i][j] + best[i + 1][j + 1]:
+            hit[i] = j
+            i, j = i + 1, j + 1
+        elif best[i][j] == best[i + 1][j]:
+            i += 1
+        else:
+            j += 1
+    if len(hit) < 0.4 * n:
+        return None
+    # Whisper бір сөзді екіге бөлсе, екеуінің де уақыты алынады.
+    busy, span = set(hit.values()), {}
+    for i, j in hit.items():
+        lo, hi, text = j, j, b[j]
+        for step in (-1, 1):
+            q = j + step
+            if 0 <= q < m and q not in busy:
+                t = b[q] + text if step < 0 else text + b[q]
+                was = SequenceMatcher(None, a[i], text, autojunk=False).ratio()
+                if SequenceMatcher(None, a[i], t, autojunk=False).ratio() > was:
+                    lo, hi, text = min(lo, q), max(hi, q), t
+                    busy.add(q)
+        span[i] = (lo, hi)
+    out, i = [], 0
+    while i < n:
+        if i in span:
+            lo, hi = span[i]
+            out.append({"s": heard[lo]["s"], "e": heard[hi]["e"], "t": toks[i]})
+            i += 1
+            continue
+        k = i
+        while k < n and k not in span:
+            k += 1
+        # Сәйкес келмеген сөздер осы аралықта естілген сөздердің орнына бөлінеді.
+        lo = span[i - 1][1] + 1 if i else 0
+        hi = span[k][0] if k < n else m
+        s = heard[lo - 1]["e"] if lo else heard[0]["s"]
+        e = heard[hi]["s"] if hi < m else heard[-1]["e"]
+        if hi > lo:
+            s, e = heard[lo]["s"], heard[hi - 1]["e"]
+        need = 0.12 * (k - i)
+        if e - s < need and out:  # орын жоқ болса, алдыңғы сөзден бөліп алады
+            s = max(out[-1]["s"] + 0.08, e - need)
+            out[-1]["e"] = round(min(out[-1]["e"], s), 2)
+        elif e - s < need:
+            s = max(0.0, e - need)
+        out += spread_words(toks[i:k], [(s, max(e, s + 0.05))])
+        i = k
+    for x, y in zip(out, out[1:]):
+        y["s"] = max(y["s"], x["s"])
+        x["e"] = round(max(x["s"], min(x["e"], y["s"])), 2)
+        y["e"] = max(y["e"], y["s"])
+    return out
+
+
 def cmd_sozder(a):
     info = probe(a.video)
     if not info["audio"]:
         die("видеода дыбыс жоқ. «matin» түріндегі жоспарды қолданыңыз")
+    heard = hear(a)
     if a.matin:
         with open(a.matin, encoding="utf-8") as f:
-            toks = f.read().split()
+            toks = [t for t in f.read().split() if any(c.isalnum() for c in t)]
         if not toks:
             die("мәтін бос")
-        words = spread_words(toks, speech_parts(a.video))
+        words = align_words(toks, heard) if heard else None
+        if words is None:
+            print("ескерту: мәтін дауысқа сәйкес келмеді немесе сөз танылмады, уақыты шамамен бөлінді")
+            words = spread_words(toks, speech_parts(a.video))
     else:
-        try:
-            from faster_whisper import WhisperModel
-        except ImportError:
+        if heard is None:
             die("faster-whisper жоқ: bash setup.sh іске қосыңыз немесе --matin беріңіз")
-        model = WhisperModel(a.model, device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(load_audio(a.video), language=a.til, word_timestamps=True, vad_filter=True)
-        words = [{"s": round(w.start, 2), "e": round(w.end, 2), "t": w.word.strip()}
-                 for s in segs for w in (s.words or []) if w.word.strip()]
+        words = heard
         if not words:
             die("сөз танылмады")
     plan = {"turi": "video", "video": os.path.basename(a.video), "sozder": words,
