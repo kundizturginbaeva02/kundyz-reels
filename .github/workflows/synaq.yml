@@ -1,0 +1,63 @@
+name: synaq
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  synaq:
+    runs-on: ubuntu-latest
+    container: ubuntu:24.04
+    timeout-minutes: 40
+    steps:
+      - name: base
+        run: apt-get update -qq && apt-get install -y -qq git python3 python3-pip ca-certificates >/dev/null
+      - uses: actions/checkout@v4
+      - name: test
+        shell: bash
+        run: |
+          export PYTHONIOENCODING=utf-8 LANG=C.UTF-8 LC_ALL=C.UTF-8
+          mkdir -p /tmp/res
+          step() { echo "=== $1"; shift; SECONDS=0; "$@" 2>&1 | tail -40; echo "--- exit ${PIPESTATUS[0]}, ${SECONDS}s"; }
+          {
+            step setup bash setup.sh
+            step check python3 reels.py tekseru
+            step voices python3 reels.py dauystar
+            cat > sahna.json <<'E'
+          {"turi":"matin","tema":"mult","sahnalar":[
+           {"matin":"Жарнамаға ақша кетіп жатыр ма?","ekpin_soz":["ақша"]},
+           {"matin":"Мәселе көбіне аудиторияда","ekpin_soz":["аудиторияда"]},
+           {"matin":"Үш қадаммен түзетуге болады","ekpin_soz":["түзетуге"]}],
+           "oblozhka":{"matin":"Таргеттегі 3 қате"}}
+          E
+            step tts python3 reels.py dauys sahna.json
+            step render_text python3 reels.py render sahna.json --out /tmp/res/matin.mp4
+            pip install -q --break-system-packages scikit-image >/dev/null 2>&1
+            python3 -c "from skimage import data; from PIL import Image; Image.fromarray(data.astronaut()).save('p.png')"
+            ffmpeg -y -v error -i sahna_dauys1.wav -i sahna_dauys2.wav -i sahna_dauys3.wav -filter_complex "[0:a]apad=pad_dur=1.2[a];[1:a]apad=pad_dur=1.2[b];[a][b][2:a]concat=n=3:v=0:a=1[o]" -map "[o]" s.wav
+            ffmpeg -y -v error -loop 1 -framerate 30 -i p.png -i s.wav -vf "scale=1080:1080,pad=1080:1920:0:840:color=0x8a7f78,format=yuv420p" -shortest video1.mp4
+            step pauza python3 reels.py pauza video1.mp4
+            step words python3 reels.py sozder video1_qysqa.mp4
+            python3 - <<'E'
+          import json
+          p = json.load(open("video1_qysqa.json", encoding="utf-8"))
+          p["art"] = [{"s": 0.3, "e": 2.5, "matin": "3 қате", "biiktik": 0.45, "ekpin": True}]
+          p["jazu"] = [{"s": 2.8, "e": 4.5, "matin": "Аудиторияны тексер", "aynek": True}]
+          p["shaqyru"] = {"matin": "WhatsApp-қа жазыңыз", "uzaqtygy": 2}
+          p["oblozhka"]["matin"] = "Таргеттегі 3 қате"
+          json.dump(p, open("video1_qysqa.json", "w", encoding="utf-8"), ensure_ascii=False)
+          E
+            step storyboard python3 reels.py kadr video1_qysqa.json
+            step render_video python3 reels.py render video1_qysqa.json --out /tmp/res/video.mp4
+            step cover python3 reels.py oblozhka video1_qysqa.json
+          } > /tmp/res/log.txt 2>&1
+          cp -r daiyn /tmp/res/ || true
+          cp ./*.json /tmp/res/ || true
+          cat /tmp/res/log.txt
+      - name: save
+        if: always()
+        shell: bash
+        run: |
+          cd /tmp/res && git init -q -b synaq-natije . && git add -A
+          git -c user.name=synaq -c user.email=synaq@users.noreply.github.com commit -qm natije
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" synaq-natije
