@@ -65,31 +65,6 @@
 
 **ElevenLabs дауысы** (пайдаланушы сұраса): `.claude/skills/elevenlabs-ozvuchka/SKILL.md` бойынша жүр. Коннектор арқылы не `ELEVENLABS_API_KEY` кілтімен жұмыс істейді. Кілтті чатқа жаздырма, файлға да жазба. Тек өз дауысы не рұқсаты бар дауыс клондалады. Бұл дауысқа ISSAI жазуы керек емес.
 
-## «Телефон» стилі
-«Қызғылт телефон», «телефон стилі» десе (15-рецепт): қара фон, айналатын 3D телефон, рамкадағы кілт сөз, сөзбен жанатын субтитр. «Ә» бөлімінің ретімен жүр, `"tema":"telefon"` қой. `mysal/telefon.json` үлгісін көшіріп, мәтіні мен экрандарын пайдаланушының тақырыбына ауыстыр (үлгідегі сөздер қалмасын). Басқа стильдермен бір видеода араласпайды.
-- Жоспарда: `tus` (негізгі түс, жазылмаса қызғылт), `ekrandar` (телефон экрандары, аты өзің қоясың), `sahnalar`, `"subtitr": false` субтитрді өшіреді.
-- Сахнада: `matin` 2–4 сөз, `\n` жолды бөледі, `[ ]` ішіндегі сөз рамкаға түседі (біреу ғана). `usti`: үстіндегі ұсақ жазу. `oqu`: дауыс оқитын сөйлем, `sub`: экранда басқаша жазылса (сөз саны бірдей болсын: Клод → Claude). `uzaqtygy` 1.5–4. `zharq`: ақ жарқылмен ауысу.
-- `korinis`:
-
-| korinis | Не көрінеді | Не керек |
-|---|---|---|
-| artqy | телефонның арты, баяу бұрылады | жоқ |
-| qyry | артынан қырына айналады | `ekran` қаласа |
-| karusel | 4 телефон айналады | `ekrandar`: 2–4 аты |
-| ekran | телефон мен экран | `ekran` |
-| jaqyn | камера батырмаға кіреді | `ekran` (ішінде batyrma), `belgi`: «[Батырма] бас» |
-| enkish | артқа еңкейген телефон | `ekran` |
-| suraq | ірі белгі | `belgi` («?» не «!») |
-| qadamdar | баспалдақ карточкалар | `qadamdar`: [[стикер, аты, астындағы]], 2–4 |
-| tizim | шыны карточкадағы тізім | `tizim`: bas, asty, ikonka (стикер не qaishy), joldar 1–4 |
-
-- `ekrandar` түрлері (`turi`): basty (bas, stiker, taqyryp, batyrma, jazu), bet (bas, stiker, taqyryp, matin, batyrma), chat (bas, asty, habarlar: [["men","…"],["ol","…"]]), pikir (stiker, pikirler, jazu), suret (`fail`: пайдаланушының скриншоты, тік).
-- `stiker` (сахнаға да қосуға болады): robot, kofe, noutbuk, telefon, papka, bult, kamera. `oryn`: sol / on. `syzu`: үстінен сызып тастау.
-- Чат пен пікірде ойдан мақтау, баға, нәтиже жазба. Пікірде тек шақыру сөзі тұрсын. Бөтен қосымшаның логотипін салма.
-- **Бір аудио файлмен** (ElevenLabs не өз дауысы): `matin.txt`-ке барлық `oqu` мәтінін ретімен жаз, `python3 reels.py sozder dauys.mp3 --matin matin.txt`, сосын жоспарға `"dauys_fail":"dauys.mp3","sozder_fail":"dauys.json"`. Сахна ұзақтығы мен субтитр дауысқа өзі дәлденеді, әр сахнада `oqu` болуы керек.
-- Обложка: `"oblozhka":{"matin":"рилсті\n[телефонмен] жаса","sahna":1}`, `sahna`: қай сахнаның көрінісі.
-- 30 секундтық видео 1–4 минут салынады.
-
 ## Қосымша скилдер
 `tekseru` оларды `.claude/skills/` ішіне өзі қояды. Сессияда тізімде көрінбесе, керегінің `.claude/skills/<аты>/SKILL.md` файлын оқып, сонымен жүр. **Әдетте бәрін `reels.py` жасайды**, скилді тек мына жағдайда қолдан:
 
@@ -206,4 +181,4 @@
 - Пайдаланушы «әрқашан солай болсын» десе, түс пен субтитрді `stil.json`-ға, қалғанын `talgamym.md`-ге бір жолмен жаз да, коммитте.
 - Музыканы тек пайдаланушы берген файлдан ал, жарнамаға коммерциялық құқығы керегін ескерт.
 - Файлды тікелей жібере алмасаң, `daiyn/` ішіндегісін коммиттеп push жаса да, GitHub сілтемесін бер. Репозиторий **Public** болса, видеоны жүктемес бұрын ескерт.
-- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py telefon_stil.py telefon_stil.html retsept.md setup.sh CLAUDE.md README.md ush_d ush_d.zip skilder.zip mysal && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.
+- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py retsept.md setup.sh CLAUDE.md README.md ush_d ush_d.zip skilder.zip mysal && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.

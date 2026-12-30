@@ -32,6 +32,4 @@
 
 **12. Жаңалық.** kamera → mikrofon (жаңалық) → galamshar → shar пен konfetti. Ауысуы: zharq.
 
-**15. Қызғылт телефон.** `"tema":"telefon"`, нұсқаулығы `CLAUDE.md` ішінде. artqy (қате пікір, стикерін `syzu`) → qyry (шешім) → karusel (уәде) → ekran, jaqyn, ekran (қадамдар) → suraq → qadamdar → enkish не tizim → ekran (нәтиже) → pikir экраны (шақыру). 25–35 секунд. Үлгі: `mysal/telefon.json`.
-
 **13. Мотивация.** qulyp → baspaldaq → zymyran (`silkinu`) → kubok пен konfetti. Ауысуы: soqqy.

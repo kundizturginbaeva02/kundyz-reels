@@ -31,7 +31,6 @@ import wave
 import zipfile
 
 import effekt
-import telefon_stil
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "daiyn")
@@ -1178,7 +1177,7 @@ def next_version(name):
 def cmd_render(a):
     plan = load_plan(a.jospar)
     out = a.out or next_version(plan["_name"])
-    dur = telefon_stil.render(plan, out, a.max_mb) if telefon_stil.bar(plan) else build(plan, out, max_mb=a.max_mb)
+    dur = build(plan, out, max_mb=a.max_mb)
     print("дайын: %s (%.1f с, %.1f МБ)" % (out, dur, os.path.getsize(out) / 1e6))
 
 
@@ -1191,8 +1190,6 @@ def cmd_kadr(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
     os.makedirs(OUT, exist_ok=True)
-    if telefon_stil.bar(plan):
-        return telefon_stil.kadr(plan, os.path.join(OUT, plan["_name"] + "_kadr.jpg"))
     tmp = tempfile.mkdtemp(prefix="kadr_")
     try:
         draft = os.path.join(tmp, "d.mp4")
@@ -1308,8 +1305,6 @@ def cmd_oblozhka(a):
     text = ob.get("matin") or die("жоспарда oblozhka.matin бос")
     os.makedirs(OUT, exist_ok=True)
     out = os.path.join(OUT, plan["_name"] + "_oblozhka.jpg")
-    if telefon_stil.bar(plan):
-        return telefon_stil.oblozhka(plan, out)
     if plan.get("turi") == "matin" and plan.get("tema") == "3d":
         first = plan["sahnalar"][0]
         cfg = config_3d({**first, "ekpin_soz": [], **ob}, 0, st)
@@ -1510,7 +1505,7 @@ def main():
     a.fn(a)
 
 
-effekt.R = telefon_stil.R = sys.modules[__name__]
+effekt.R = sys.modules[__name__]
 
 if __name__ == "__main__":
     main()
