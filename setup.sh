@@ -10,4 +10,9 @@ python3 -m pip install -q --break-system-packages $PKGS || python3 -m pip instal
 # 3D сахналарға арналған жасырын браузер
 python3 -m playwright install --with-deps chromium >/dev/null 2>&1 || python3 -m playwright install chromium >/dev/null || \
   echo "Ескерту: 3D браузері орнатылмады, 3D стиль жұмыс істемеуі мүмкін"
+# «Мысық Мырза» мультигіне (matin-video скилі) керек
+if command -v npm >/dev/null; then
+  { npm i -g playwright && npx --yes playwright install chromium; } >/dev/null 2>&1 || \
+    echo "Ескерту: Мысық Мырза стилі жұмыс істемеуі мүмкін"
+fi
 python3 reels.py tekseru || true

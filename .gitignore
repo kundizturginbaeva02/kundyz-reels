@@ -1,3 +1,7 @@
 __pycache__/
 node_modules/
 *.part
+.montazh/
+.matin/
+*.tmp.mp4
+.DS_Store

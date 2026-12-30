@@ -115,6 +115,12 @@
 **Сайттың скриншоты видеоға**
 > Мына сайттың скриншотын алып, видеоға қос: …
 
+**Мысық Мырзамен мультик**
+> Мысық Мырзамен мына мәтіннен видео жаса: …
+
+**Minimal, kinetic, glass стильдері**
+> video1.mp4 видеосын montazh-pro скилімен, kinetic стилінде монтажда
+
 **Жаңа скил іздеу**
 > Субтитрге арналған скил тауып бер
 
@@ -143,12 +149,17 @@
 | `senariiler.md` | Дайын сценарийлер |
 | `ush_d/` | 3D заттар мен сахналар |
 | `skilder.zip` | Claude скилдері: agent-browser, find-skills, ElevenLabs озвучка. Өзі ашылады. Төртіншісі, Remotion, ресми қоймасынан жүктеледі |
+| `.claude/skills/` | Қосымша үш монтаж скилі: montazh-kz, montazh-pro, matin-video. Авторы [@i10_aktoty_](https://instagram.com/i10_aktoty_), рұқсатымен қосылды |
+| `менің-талғамым.md` | Осы үш скилдің ережелері |
+| `Бастапқы/`, `Раскадровка/`, `Дайын/` | Осы үш скилдің бумалары |
 | `mysal/3d.json` | 3D видеоның дайын үлгісі |
 | `setup.sh` | Ортаны дайындау |
 | `daiyn/` | Біткен видеолар мен обложкалар, өзі пайда болады |
 
 ## Лицензиялар
 
+- montazh-kz, montazh-pro, matin-video скилдері: авторы [@i10_aktoty_](https://instagram.com/i10_aktoty_), автордың рұқсатымен қосылды
+- Осы скилдердің ішіндегі шрифттер (Montserrat, Oswald, Caveat, Rubik, PT, JetBrains Mono): SIL Open Font License; YuNet: MIT; MediaPipe модельдері: Apache 2.0
 - [Montserrat](https://github.com/JulietaUla/Montserrat) шрифті: SIL Open Font License, бірінші қолданғанда жүктеледі
 - ИИ дауысы: Piper, ISSAI KazakhTTS (CC BY 4.0). ИИ дауысымен жасалған роликте «Дауыс: ISSAI KazakhTTS, CC BY 4.0» деп көрсетіңіз
 - MediaPipe моделі: Apache 2.0, бірінші қолданғанда жүктеледі
