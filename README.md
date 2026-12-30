@@ -150,6 +150,7 @@
 | `ush_d/` | 3D заттар мен сахналар |
 | `skilder.zip` | Claude скилдері: agent-browser, find-skills, ElevenLabs озвучка. Өзі ашылады. Төртіншісі, Remotion, ресми қоймасынан жүктеледі |
 | `.claude/skills/` | Қосымша үш монтаж скилі: montazh-kz, montazh-pro, matin-video. Авторы [@i10_aktoty_](https://instagram.com/i10_aktoty_), рұқсатымен қосылды |
+| `montage-nusqaulyq/` | Осы үш скилдің түпнұсқа нұсқаулығы, @i10_aktoty_ |
 | `менің-талғамым.md` | Осы үш скилдің ережелері |
 | `Бастапқы/`, `Раскадровка/`, `Дайын/` | Осы үш скилдің бумалары |
 | `mysal/3d.json` | 3D видеоның дайын үлгісі |

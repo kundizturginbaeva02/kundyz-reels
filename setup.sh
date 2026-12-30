@@ -15,4 +15,8 @@ if command -v npm >/dev/null; then
   { npm i -g playwright && npx --yes playwright install chromium; } >/dev/null 2>&1 || \
     echo "Ескерту: Мысық Мырза стилі жұмыс істемеуі мүмкін"
 fi
+# Қосымша үш скилдің модельдері мен дауысы
+python3 .claude/skills/montazh-kz/scripts/montazh.py setup || true
+python3 .claude/skills/montazh-pro/scripts/pro.py setup || true
+python3 -c "import sys; sys.path.insert(0, '.claude/skills/matin-video/scripts'); import matin; matin.piper_paths()" || true
 python3 reels.py tekseru || true
