@@ -26,6 +26,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.request
 import wave
 import zipfile
@@ -43,7 +44,7 @@ FONT_URL = "https://raw.githubusercontent.com/JulietaUla/Montserrat/v9.000/fonts
 SEG_MODEL = os.path.join(VOICE_DIR, "selfie_multiclass.tflite")
 SEG_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/"
            "float32/latest/selfie_multiclass_256x256.tflite")
-SKILDER = ("agent-browser", "find-skills", "remotion-best-practices")
+SKILDER = ("agent-browser", "find-skills", "remotion-best-practices", "elevenlabs-ozvuchka")
 REMOTION = "https://github.com/remotion-dev/skills"
 THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d")
 D3 = os.path.join(BASE, "ush_d")
@@ -1448,8 +1449,30 @@ def voice_model():
     return model
 
 
+def eleven(path, body=None):
+    """ElevenLabs сұранысы. Кілт тек ELEVENLABS_API_KEY айнымалысынан алынады, файлға жазылмайды."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip() or die(
+        "ElevenLabs кілті жоқ. Оны сессия ортасының баптауына ELEVENLABS_API_KEY деген атпен қосыңыз")
+    rq = urllib.request.Request("https://api.elevenlabs.io/v1/" + path, headers={
+        "xi-api-key": key, "Content-Type": "application/json"},
+        data=json.dumps(body).encode("utf-8") if body is not None else None)
+    try:
+        with urllib.request.urlopen(rq, timeout=180) as f:
+            return f.read()
+    except urllib.error.HTTPError as e:
+        why = {401: "кілт қате не рұқсаты жетпейді", 402: "жазылым не қаражат жетпейді", 404: "мұндай дауыс жоқ",
+               429: "лимит таусылды не сұраныс тым көп"}.get(e.code, "")
+        die("ElevenLabs %d: %s %s" % (e.code, why, e.read().decode("utf-8", "replace")[:300]))
+    except OSError as e:
+        die("ElevenLabs-қа қосыла алмады, желіге рұқсатты (толық) тексеріңіз: %s" % e)
+
+
 def cmd_dauystar(a):
     """Әр дауыспен қысқа үлгі жазады."""
+    if a.elevenlabs:
+        for v in json.loads(eleven("voices"))["voices"]:
+            print("%s: %s (%s) %s" % (v["voice_id"], v["name"], v.get("category", ""), v.get("preview_url") or ""))
+        return
     model = voice_model()
     with open(model + ".json", encoding="utf-8") as f:
         names = json.load(f).get("speaker_id_map") or {"0": 0}
@@ -1465,9 +1488,10 @@ def cmd_dauys(a):
     plan = load_plan(a.jospar)
     if plan.get("turi") != "matin":
         die("dauys командасы тек «matin» түріне арналған")
-    model = voice_model()
+    el = plan.get("elevenlabs")
+    model = None if el else voice_model()
     for i, sc in enumerate(plan["sahnalar"]):
-        name = "%s_dauys%d.wav" % (plan["_name"], i + 1)
+        name = "%s_dauys%d.%s" % (plan["_name"], i + 1, "mp3" if el else "wav")
         path = os.path.join(plan["_dir"], name)
         text = sc.get("oqu") or sc["matin"].replace("\n", " ")
         cmd = [sys.executable, "-m", "piper", "-m", model, "-f", path]
@@ -1475,7 +1499,17 @@ def cmd_dauys(a):
             cmd += ["-s", str(plan["dauys_nomiri"])]
         if plan.get("dauys_jyldam"):
             cmd += ["--length-scale", "%.3f" % (1 / float(plan["dauys_jyldam"]))]
-        run(cmd, input=text.encode("utf-8"))
+        if el:
+            data = eleven("text-to-speech/%s?output_format=mp3_44100_128" % el, {
+                "text": text, "model_id": plan.get("elevenlabs_model", "eleven_v3")})
+            with open(path, "wb") as f:
+                f.write(data)
+            if plan.get("dauys_jyldam"):
+                run(["ffmpeg", "-y", "-v", "error", "-i", path, "-af", "atempo=%.3f" % float(plan["dauys_jyldam"]),
+                     path + ".tmp.mp3"])
+                os.replace(path + ".tmp.mp3", path)
+        else:
+            run(cmd, input=text.encode("utf-8"))
         sc["dauys"] = name
         sc["uzaqtygy"] = round(probe(path)["dur"] + 0.45, 2)
         print("%d: %.1f с, %s" % (i + 1, sc["uzaqtygy"], text))
@@ -1516,6 +1550,7 @@ def main():
     sub.add_parser("tekseru").set_defaults(fn=cmd_tekseru)
     q = sub.add_parser("dauystar")
     q.add_argument("--matin", default="Сәлеметсіз бе! Бұл менің дауысымның үлгісі.")
+    q.add_argument("--elevenlabs", action="store_true", help="ElevenLabs аккаунтындағы дауыстар тізімі")
     q.set_defaults(fn=cmd_dauystar)
     q = sub.add_parser("pauza")
     q.add_argument("video")
