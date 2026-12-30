@@ -35,14 +35,22 @@ def tizim(plan):
     return out
 
 
+def klod():
+    """«Клод стилі» қабаттары: ush_d/klod.py."""
+    R.bezeu()  # ush_d бумасын іздеу жолына қосады
+    import klod as m
+    m.R = R
+    return m
+
+
 def kerek(plan):
-    return bool(plan.get("art") or plan.get("zat3d") or tizim(plan))
+    return bool(klod().bar(plan) or plan.get("art") or plan.get("zat3d") or tizim(plan))
 
 
 def belgiler(plan):
     """Эффект дыбыстарының уақыты."""
     m = [(TURI[x["turi"]][2], max(0, x["s"])) for x in tizim(plan) if TURI[x["turi"]][2]]
-    return m + [("pop", float(z["s"]) + 0.1) for z in plan.get("zat3d", [])]
+    return m + klod().belgiler(plan) + [("pop", float(z["s"]) + 0.1) for z in plan.get("zat3d", [])]
 
 
 def dybys(kind, sr):
@@ -292,8 +300,9 @@ def sal(src, chain, plan, st, out, dur, preview=False):
     W, H, FPS = R.W, R.H, R.FPS
     arts, eff = art_layers(plan, st, dur), tizim(plan)
     objs = [Zat(m) for m in zattar(plan, st, dur, preview)]
+    kl = klod().Klod(plan, st, dur)
     need = arts or any(TURI[x["turi"]][1] for x in eff) or any(o.m["artynda"] for o in objs)
-    seg, prev, frozen, n = R.segmenter() if need else None, None, {}, 0
+    seg, prev, frozen, n = R.segmenter() if need and not kl.on else None, None, {}, 0
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-an", "-vf", chain + ",format=rgb24",
                             "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
     enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
@@ -309,7 +318,8 @@ def sal(src, chain, plan, st, out, dur, preview=False):
         A = [x for x in arts if x[0] <= t < x[1]]
         E = [x for x in eff if x["s"] <= t < x["e"]]
         Z = [o for o in objs if o.m["s"] <= t < o.m["e"]]
-        if not (A or E or Z):
+        K = kl.qazir(t)
+        if not (A or E or Z or K):
             prev = None
             enc.stdin.write(buf)
             continue
@@ -318,7 +328,9 @@ def sal(src, chain, plan, st, out, dur, preview=False):
         if stop:
             fr = frozen.setdefault(id(stop), fr.copy())
         person = None
-        if A or any(TURI[x["turi"]][1] for x in E) or any(o.m["artynda"] for o in Z):
+        if kl.on and need or K:
+            person = kl.bol(fr)
+        elif A or any(TURI[x["turi"]][1] for x in E) or any(o.m["artynda"] for o in Z):
             m = seg(fr)
             prev = m if prev is None else 0.65 * m + 0.35 * prev
             big = cv2.GaussianBlur(cv2.resize(prev.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), (0, 0), 2)
@@ -335,6 +347,8 @@ def sal(src, chain, plan, st, out, dur, preview=False):
         for x in E:
             if TURI[x["turi"]][1] and x is not stop:
                 fr = fon(x["turi"], fr, person, ease((t - x["s"]) / 0.3) * ease((x["e"] - t) / 0.25), t, st)
+        if K:
+            fr, person = kl.arty(fr, person, t)
         back = [o for o in Z if o.m["artynda"]]
         if A or back:
             o = fr
@@ -346,11 +360,14 @@ def sal(src, chain, plan, st, out, dur, preview=False):
         for z in Z:
             if not z.m["artynda"]:
                 fr = z.put(fr, t)
+        if K:
+            fr = kl.aldy(fr, t)
         for x in E:
             if not TURI[x["turi"]][1]:
                 fr = kadr(x["turi"], fr, (t - x["s"]) / (x["e"] - x["s"]), n, st)
         enc.stdin.write(np.ascontiguousarray(fr).tobytes())
     enc.stdin.close()
+    kl.close()
     if seg:
         seg.close()
     for o in objs:
