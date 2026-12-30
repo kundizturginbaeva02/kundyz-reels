@@ -43,7 +43,8 @@ SEG_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/self
 THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d")
 D3 = os.path.join(BASE, "ush_d")
 D3_ZAT = ("noutbuk", "telefon", "eki_telefon", "habar", "video", "pikir", "batyrma", "baspaldaq", "qaishy",
-          "kofe", "papka", "silteme", "nysana", "osu", "aqsha", "dayin", "suraq")
+          "kofe", "papka", "silteme", "nysana", "osu", "aqsha", "dayin", "suraq",
+          "kundyz", "robot", "zymyran", "magnit", "voronka", "portal", "syilyq", "megafon", "laik", "galamshar", "domino")
 D3_FON = ("jasyl", "qara", "sary", "qyzyl", "kok", "aq", "kulgin")
 SUB_STYLES = ("qarapaiym", "plashka", "neon", "sozben", "zhumsaq")
 GOLD = "#E9BE62"
@@ -824,6 +825,20 @@ def oqu_events(sc, st):
 
 # ------------------------------------------------------------ 3D сахналар
 
+def sahna_html():
+    """3D бетінің коды. ush_d/qosymsha.js болса, ерекше сахналар соның ішінен қосылады."""
+    with open(os.path.join(D3, "sahna.html"), encoding="utf-8") as f:
+        html = f.read()
+    extra = os.path.join(D3, "qosymsha.js")
+    if os.path.exists(extra):
+        with open(extra, encoding="utf-8") as f:
+            html = html.replace("window.zattar=", f.read() + "\nwindow.zattar=")
+        for a, b in (("ZAT[c.zat](", "CFG=c;ZAT[c.zat]("), ("S.add(HD)};", "S.add(HD);KOP(S)};"),
+                     ("R.render(S,cam);return", "KAM(t);KOZ(t);R.render(S,cam);return")):
+            html = html.replace(a, b)
+    return html
+
+
 class Browser3D:
     """ush_d/sahna.html бетін жасырын браузерде ашып, кадрларды бір-бірлеп салады."""
 
@@ -855,6 +870,7 @@ class Browser3D:
         if not self.br:
             die("3D браузері ашылмады, bash setup.sh іске қосыңыз: %s" % str(err)[:300])
         self.page = self.br.new_page()
+        self.page.route("**/sahna.html", lambda q: q.fulfill(body=sahna_html(), content_type="text/html; charset=utf-8"))
         self.page.goto("http://127.0.0.1:%d/sahna.html" % self.srv.server_address[1])
         self.page.wait_for_function("window.ok", timeout=90000)
         return self
@@ -880,13 +896,12 @@ def config_3d(sc, idx, st):
         die("белгісіз 3D фон: %s. Бары: %s" % (fon, ", ".join(D3_FON)))
     return {"matin": sc["matin"], "zat": zat, "fon": fon, "zat_matin": sc.get("zat_matin", []),
             "ekran": sc.get("ekran", {}), "ekpin_soz": sc.get("ekpin_soz", []),
-            "ekpin": st["ekpin"], "qoyu": st["qoyu"]}
+            "ekpin": st["ekpin"], "qoyu": st["qoyu"], "kamera": sc.get("kamera", ""), "bolshek": sc.get("bolshek", "")}
 
 
 def render_3d(jobs, preview):
     """jobs: [(cfg, кадр саны)]. Сахна файлдарын қайтарады. Біткен сахна кэште қалады, қайта салынбайды."""
-    with open(os.path.join(D3, "sahna.html"), "rb") as f:
-        code = f.read()
+    code = sahna_html().encode("utf-8")
     cache = os.path.join(VOICE_DIR, "3d")
     os.makedirs(cache, exist_ok=True)
     paths = []
