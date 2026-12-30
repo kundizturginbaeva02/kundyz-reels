@@ -29,6 +29,8 @@ import urllib.request
 import wave
 import zipfile
 
+import effekt
+
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "daiyn")
 W, H, FPS = 1080, 1920, 30
@@ -44,7 +46,8 @@ THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d")
 D3 = os.path.join(BASE, "ush_d")
 D3_ZAT = ("noutbuk", "telefon", "eki_telefon", "habar", "video", "pikir", "batyrma", "baspaldaq", "qaishy",
           "kofe", "papka", "silteme", "nysana", "osu", "aqsha", "dayin", "suraq",
-          "kundyz", "robot", "zymyran", "magnit", "voronka", "portal", "syilyq", "megafon", "laik", "galamshar", "domino")
+          "kundyz", "robot", "zymyran", "magnit", "voronka", "portal", "syilyq", "megafon", "laik", "galamshar", "domino",
+          "almaz", "kubok", "lampa", "nlo", "saat", "mikrofon", "shar", "qulyp", "teledidar", "kamera")
 D3_FON = ("jasyl", "qara", "sary", "qyzyl", "kok", "aq", "kulgin")
 SUB_STYLES = ("qarapaiym", "plashka", "neon", "sozben", "zhumsaq")
 GOLD = "#E9BE62"
@@ -532,7 +535,10 @@ def tone(path, kind):
     """Дыбыс эффектісін есептеп шығарады, бөтен дыбыс файлы қолданылмайды."""
     import numpy as np
     sr = 48000
-    if kind == "swish":
+    y = effekt.dybys(kind, sr)
+    if y is not None:
+        n = len(y)
+    elif kind == "swish":
         n = int(sr * 0.30)
         x = np.random.default_rng(7).normal(size=n)
         t = np.linspace(0, 1, n)
@@ -576,6 +582,7 @@ def audio_graph(plan, st, dur, base_label, inputs, tmp):
         marks = [("swish", j["s"]) for j in plan.get("jazu", [])]
         if plan.get("turi") == "matin":
             marks += [("swish", sc["_s"]) for sc in plan["sahnalar"][1:] if sc.get("tema", plan.get("tema")) == "3d"]
+        marks += effekt.belgiler(plan)
         c = plan.get("shaqyru") or {}
         if c.get("matin"):
             marks.append(("ding", max(0, dur - c.get("uzaqtygy", 3))))
@@ -834,6 +841,9 @@ def sahna_html():
         with open(extra, encoding="utf-8") as f:
             html = html.replace("window.zattar=", f.read() + "\nwindow.zattar=")
         for a, b in (("ZAT[c.zat](", "CFG=c;ZAT[c.zat]("), ("S.add(HD)};", "S.add(HD);KOP(S)};"),
+                     ("preserveDrawingBuffer:true}", "preserveDrawingBuffer:true,alpha:true}"),
+                     ("window.setup=(c,w,h)=>{", "window.setup=(c,w,h)=>{if(c.stiker)return STIKER(c,w);"),
+                     ("toDataURL('image/jpeg',.95)", "toDataURL(CFG.stiker?'image/png':'image/jpeg',.95)"),
                      ("R.render(S,cam);return", "KAM(t);KOZ(t);R.render(S,cam);return")):
             html = html.replace(a, b)
     return html
@@ -907,7 +917,7 @@ def render_3d(jobs, preview):
     paths = []
     for cfg, n in jobs:
         key = json.dumps([cfg, n], ensure_ascii=False, sort_keys=True).encode("utf-8") + code
-        paths.append(os.path.join(cache, hashlib.sha1(key).hexdigest()[:16] + (".jpg" if preview else ".mp4")))
+        paths.append(os.path.join(cache, hashlib.sha1(key).hexdigest()[:16] + ((".png" if cfg.get("stiker") else ".jpg") if preview else ".mov" if cfg.get("stiker") else ".mp4")))
     todo = [(p, j) for p, j in zip(paths, jobs) if not os.path.exists(p)]
     if not todo:
         return paths
@@ -916,15 +926,17 @@ def render_3d(jobs, preview):
         for path, (cfg, n) in todo:
             part = path + ".part"
             if preview:
-                b.setup(cfg, 540, 960)
+                b.setup(cfg, cfg.get("stiker", 540), 960)
                 with open(part, "wb") as f:
                     f.write(b.frame(max(0, n / FPS - 0.15)))
             else:
-                b.setup(cfg, W, H)
+                b.setup(cfg, cfg.get("stiker", W), H)
                 enc = subprocess.Popen(
                     ["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS),
                      "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264",
-                     "-preset", "veryfast", "-crf", "12", "-f", "mp4", part], stdin=subprocess.PIPE)
+                     "-preset", "veryfast", "-crf", "12", "-f", "mp4", part] if not cfg.get("stiker") else
+                    ["ffmpeg", "-y", "-v", "error", "-f", "image2pipe", "-c:v", "png", "-framerate", str(FPS),
+                     "-i", "-", "-c", "copy", "-f", "mov", part], stdin=subprocess.PIPE)
                 for k in range(n):
                     enc.stdin.write(b.frame(k / FPS))
                     done += 1
@@ -977,6 +989,12 @@ def build(plan, out, preview=False, max_mb=None):
             vparts.append("%sconcat=n=%d:v=1:a=0[bg]" % (
                 "".join("[s%d]" % i for i in range(len(scenes))), len(scenes)))
             vparts += mascot_graph(scenes, theme, inputs, tmp)
+            if effekt.kerek(plan):
+                raw, mid = os.path.join(tmp, "raw.mp4"), os.path.join(tmp, "eff.mp4")
+                run(["ffmpeg", "-y", "-v", "error"] + inputs + ["-filter_complex", ";".join(vparts), "-map", "[base]",
+                    "-t", "%.3f" % dur, "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", raw])
+                effekt.sal(raw, "scale=in_color_matrix=bt709:in_range=tv", plan, st, mid, dur, preview)
+                inputs, vparts = ["-i", mid], ["[0:v]setpts=PTS-STARTPTS[base]"]
             alabel = None
             voices = [(sc["_s"], sc["dauys"]) for sc in scenes if sc.get("dauys")]
             if plan.get("dauys_fail"):
@@ -1008,9 +1026,9 @@ def build(plan, out, preview=False, max_mb=None):
                           % (zoom_expr(zooms), fy, fy, W, H, FPS))
             else:
                 chain += ",scale=%d:%d" % (W, H)
-            if plan.get("art"):
+            if effekt.kerek(plan):
                 mid = os.path.join(tmp, "art.mp4")
-                behind_text(src, chain[len("[0:v]"):], plan["art"], st, mid, dur)
+                effekt.sal(src, chain[len("[0:v]"):], plan, st, mid, dur, preview)
                 inputs += ["-i", mid]
                 vparts.append("[1:v]setpts=PTS-STARTPTS[base]")
             else:
@@ -1083,59 +1101,6 @@ def segmenter():
     return mask
 
 
-def behind_text(src, chain, items, st, out, dur):
-    """Жазуды фон мен адамның арасына қояды."""
-    import numpy as np
-    import cv2
-    from PIL import Image, ImageDraw, ImageFont
-    layers = []
-    for it in items:
-        size, lines = fit(it["matin"].upper(), 230, W - 60, 3)
-        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-        d, f = ImageDraw.Draw(im), ImageFont.truetype(FONT, size)
-        y = H * float(it.get("biiktik", 0.24)) - len(lines) * size * 0.55
-        for ln in lines:
-            d.text((W / 2, y), ln, font=f, fill=rgb(st["ekpin"] if it.get("ekpin") else "#FFFFFF") + (255,),
-                   anchor="ma")
-            y += size * 1.1
-        arr = np.asarray(im).astype(np.float32)
-        layers.append((float(it["s"]), min(float(it["e"]), dur), arr[..., :3], arr[..., 3:] / 255.0))
-    seg, prev = segmenter(), None
-    dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", src, "-an", "-vf", chain + ",format=rgb24",
-                            "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
-    enc = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s",
-                            "%dx%d" % (W, H), "-r", str(FPS), "-i", "-", "-vf",
-                            "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p", "-c:v", "libx264",
-                            "-preset", "veryfast", "-crf", "12", out], stdin=subprocess.PIPE)
-    n = 0
-    while True:
-        buf = dec.stdout.read(W * H * 3)
-        if len(buf) < W * H * 3:
-            break
-        t = n / FPS
-        n += 1
-        act = [x for x in layers if x[0] <= t < x[1]]
-        if not act:
-            prev = None
-            enc.stdin.write(buf)
-            continue
-        fr = np.frombuffer(buf, np.uint8).reshape(H, W, 3)
-        m = seg(fr)
-        prev = m if prev is None else 0.65 * m + 0.35 * prev
-        big = cv2.GaussianBlur(cv2.resize(prev.astype(np.float32), (W, H), interpolation=cv2.INTER_CUBIC), (0, 0), 2)
-        person = np.clip((big - 0.35) / 0.4, 0, 1)[..., None]
-        o = fr.astype(np.float32)
-        for s, e, col, al in act:
-            vis = min(1, (t - s) / 0.2 + 0.05, max(0, (e - t) / 0.2))
-            a = al * vis * (1 - person)
-            o = o * (1 - a) + col * a
-        enc.stdin.write(np.clip(o, 0, 255).astype(np.uint8).tobytes())
-    enc.stdin.close()
-    seg.close()
-    if dec.wait() or enc.wait() or not n:
-        die("бастың артындағы жазуды салу сәтсіз аяқталды")
-
-
 def next_version(name):
     os.makedirs(OUT, exist_ok=True)
     n = 1
@@ -1165,7 +1130,9 @@ def cmd_kadr(a):
             times = [(i + 0.5) * dur / 8 for i in range(6)]
             times += [min(dur - 0.1, (j["s"] + j["e"]) / 2) for j in plan.get("jazu", []) + plan.get("art", [])]
             times.append(dur - 0.5)
-        times = sorted({round(min(max(0, t), dur - 0.1), 2) for t in times})[:16]
+        times += [(x["s"] + x["e"]) / 2 for x in effekt.tizim(plan)]
+        times += [min(float(z.get("e", z["s"] + 2.5)), dur) - 0.4 for z in plan.get("zat3d", [])]
+        times = sorted({round(min(max(0, t), dur - 0.1), 2) for t in times})[:24]
         times = [t for i, t in enumerate(times) if i == 0 or t - times[i - 1] > 0.25]
         cols = 4
         rows = math.ceil(len(times) / cols)
@@ -1253,7 +1220,7 @@ def cmd_oblozhka(a):
         first = plan["sahnalar"][0]
         cfg = config_3d({**first, "ekpin_soz": [], **ob}, 0, st)
         with Browser3D() as b:
-            b.setup(cfg, W, H)
+            b.setup(cfg, cfg.get("stiker", W), H)
             with open(out, "wb") as f:
                 f.write(b.frame(2.6))
         print("обложка: " + out)
@@ -1405,6 +1372,8 @@ def main():
     fetch(FONT_URL, FONT, "шрифт")
     a.fn(a)
 
+
+effekt.R = sys.modules[__name__]
 
 if __name__ == "__main__":
     main()
