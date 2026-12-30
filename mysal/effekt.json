@@ -1,0 +1,9 @@
+{"turi":"matin","tema":"3d",
+"sahnalar":[
+{"matin":"Видеоңызды\nешкім көрмей ме?","oqu":"Видеоңызды ешкім көрмей жүр ме?","zat":"teledidar","zat_matin":["0 лайк?"],"fon":"qyzyl","uzaqtygy":2.8},
+{"matin":"Мына идеяны\nқолданыңыз","oqu":"Назар аударатын ерекше монтаж жасаңыз.","zat":"lampa","zat_matin":[],"fon":"qara","uzaqtygy":2.8,"kamera":"zhaqyn","otu":"aynal"},
+{"matin":"Клиентті\nөзіне тартады","oqu":"Адам бірінші секундта-ақ тоқтап қарайды.","zat":"nlo","zat_matin":["Клиент"],"fon":"kulgin","uzaqtygy":2.8,"bolshek":"ushqyn","otu":"zhylzhu"},
+{"matin":"Уақытыңызды\nүнемдейді","oqu":"Бәрі телефонда дайын болады.","zat":"saat","zat_matin":[],"fon":"jasyl","uzaqtygy":2.8,"otu":"glitch"},
+{"matin":"Бүгін\nбастаңыз","oqu":"Алғашқы видеоңызды бүгін жасаңыз.","zat":"kubok","zat_matin":["Старт"],"fon":"kok","uzaqtygy":2.8,"bolshek":"konfetti","otu":"soqqy"}
+],
+"oblozhka":{"matin":"Видеоңызды\nешкім көрмей ме?","zat":"teledidar","fon":"qyzyl"}}
