@@ -96,19 +96,6 @@
 **Дауыс таңдау**
 > Дауыстарды көрсет
 
-**ElevenLabs дауысы**
-> ElevenLabs арқылы қазақша озвучка жаса, дауыстарды көрсет
-
-Бір рет қосу керек:
-
-1. [elevenlabs.io](https://elevenlabs.io) сайтында тіркеліңіз.
-2. claude.ai сайтында **Settings → Connectors → Add custom connector** басыңыз. Аты `ElevenLabs`, адресі `https://api.elevenlabs.io/v1/mcp`.
-3. **Connect**, сосын **Authorize** басыңыз. Жанында **Connected** деп тұрса, дайын. Жаңа сессия ашыңыз.
-
-Тегін тарифте ай сайынғы лимит бар. Жарнамаға қолданбас бұрын тарифіңіз коммерциялық қолдануға рұқсат бере ме, сайтынан қараңыз.
-
-Коннектор орнына кілтпен де болады: кілтіңізді сессия ортасының баптауына `ELEVENLABS_API_KEY` деген атпен қосыңыз. Кілтті чатқа не файлға жазбаңыз.
-
 **Remotion анимациясы**
 > Remotion-мен мына мәтіннен анимация жаса: …
 
@@ -148,7 +135,7 @@
 | `talgamym.md` | Сіздің ережелеріңіз |
 | `senariiler.md` | Дайын сценарийлер |
 | `ush_d/` | 3D заттар мен сахналар |
-| `skilder.zip` | Claude скилдері: agent-browser, find-skills, ElevenLabs озвучка. Өзі ашылады. Төртіншісі, Remotion, ресми қоймасынан жүктеледі |
+| `skilder.zip` | Claude скилдері: agent-browser, find-skills. Өзі ашылады. Үшіншісі, Remotion, ресми қоймасынан жүктеледі |
 | `.claude/skills/` | Қосымша үш монтаж скилі: montazh-kz, montazh-pro, matin-video. Авторы [@i10_aktoty_](https://instagram.com/i10_aktoty_), рұқсатымен қосылды |
 | `montage-nusqaulyq/` | Осы үш скилдің түпнұсқа нұсқаулығы, @i10_aktoty_ |
 | `менің-талғамым.md` | Осы үш скилдің ережелері |

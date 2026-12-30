@@ -7,7 +7,7 @@
   raskadrovka PLAN.json                   -> Раскадровка/<аты>_раскадровка.jpg
   render      PLAN.json [--max-mb 90]     -> Дайын/<аты>_vN.mp4
 """
-import argparse, base64, json, os, re, subprocess, sys, wave, urllib.request
+import argparse, json, os, re, subprocess, sys, wave, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MZ_DIR = os.path.join(os.path.dirname(os.path.dirname(HERE)), "montazh-kz", "scripts")
@@ -66,41 +66,13 @@ def tts_piper(text, out_wav, speaker=0, speed=1.0):
     return None  # сөз уақыты кейін есептеледі
 
 
-def tts_eleven(text, out_wav, voice_id, model="eleven_v3", speed=1.0):
-    key = os.environ.get("ELEVENLABS_API_KEY")
-    if not key:
-        M.die("ELEVENLABS_API_KEY жоқ — орта баптауына қосыңыз немесе piper қолданыңыз")
-    body = json.dumps({"text": text, "model_id": model}).encode()
-    req = urllib.request.Request("https://api.elevenlabs.io/v1/text-to-speech/%s/with-timestamps" % voice_id,
-                                 data=body, headers={"xi-api-key": key, "Content-Type": "application/json"})
-    j = json.loads(urllib.request.urlopen(req, timeout=180).read())
-    mp3 = out_wav + ".mp3"
-    open(mp3, "wb").write(base64.b64decode(j["audio_base64"]))
-    af = "atempo=%.3f" % speed if speed and abs(speed - 1) > 0.01 else "anull"
-    M.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-af", af, "-ac", "1", "-ar", "24000", out_wav])
-    al = j.get("alignment") or {}
-    ch, st, en = al.get("characters", []), al.get("character_start_times_seconds", []), al.get("character_end_times_seconds", [])
-    words, cur, s0 = [], "", None
-    for c, a, b in zip(ch + [" "], st + [0], en + [0]):
-        if c.isspace():
-            if cur:
-                words.append({"w": cur, "s": s0 / speed, "e": prev / speed})
-            cur, s0 = "", None
-        else:
-            if s0 is None:
-                s0 = a
-            cur += c
-            prev = b
-    return words
-
-
 def wav_info(path):
     with wave.open(path) as w:
         return w.getnframes() / float(w.getframerate()), w.getframerate()
 
 
 def word_times(scene_words, wav_path, dur, lang="kk", heard=None):
-    """Сөздердің уақыты: ElevenLabs берсе — соны, Whisper болса — соны, әйтпесе әріп санымен."""
+    """Сөздердің уақыты: Whisper болса — соны, әйтпесе әріп санымен."""
     if heard is None:
         heard = M.whisper_words(wav_path, lang, "small")
     if heard:
@@ -217,10 +189,7 @@ def cmd_voice(a):
     for i, sc in enumerate(plan["scenes"]):
         wp = os.path.join(wd, "scene%02d.wav" % i)
         txt = strip_stars(sc.get("speak") or sc.get("tts") or sc["text"])  # speak/tts: дауысқа арналған оқылуы (Claude → Клод)
-        if eng == "elevenlabs":
-            heard = tts_eleven(txt, wp, vc["voice_id"], vc.get("model", "eleven_v3"), vc.get("speed", 1.0))
-        else:
-            heard = tts_piper(txt, wp, vc.get("speaker", 0), vc.get("speed", 1.0))
+        heard = tts_piper(txt, wp, vc.get("speaker", 0), vc.get("speed", 1.0))
         dur, sr = wav_info(wp)
         tmpf = os.path.join(wd, "t.txt")
         open(tmpf, "w", encoding="utf-8").write(sc["text"])
@@ -254,7 +223,7 @@ def cmd_voice(a):
 
 
 def voice_from_file_tech(plan, wd, vc):
-    """Дайын дауыс файлы (пайдаланушы жазған немесе ElevenLabs): Whisper-мен сөздерді мәтінге байлау."""
+    """Дайын дауыс файлы (пайдаланушы жазған): Whisper-мен сөздерді мәтінге байлау."""
     src = vc["path"]
     if not os.path.exists(src):
         M.die("дауыс файлы жоқ: " + src)
