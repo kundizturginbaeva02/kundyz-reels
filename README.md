@@ -76,7 +76,6 @@
 
 ## Лицензиялар
 
-- montazh-kz, montazh-pro, matin-video скилдері: авторы [@i10_aktoty_](https://instagram.com/i10_aktoty_), автордың рұқсатымен қосылды
 - Осы скилдердің ішіндегі шрифттер (Montserrat, Oswald, Caveat, Rubik, PT, JetBrains Mono): SIL Open Font License; YuNet: MIT; MediaPipe модельдері: Apache 2.0
 - [Montserrat](https://github.com/JulietaUla/Montserrat) шрифті: SIL Open Font License, бірінші қолданғанда жүктеледі
 - ИИ дауысы: Piper, ISSAI KazakhTTS (CC BY 4.0). ИИ дауысымен жасалған роликте «Дауыс: ISSAI KazakhTTS, CC BY 4.0» деп көрсетіңіз
