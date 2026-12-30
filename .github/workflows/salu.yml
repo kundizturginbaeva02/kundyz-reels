@@ -1,0 +1,38 @@
+name: salu
+on:
+  push:
+    branches: [studio-salu]
+permissions:
+  contents: write
+jobs:
+  salu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        include: [{"k": "telefon bult aqsha qulyp"}, {"k": "telefon_tolyq silteme belgi megafon"}, {"k": "ekran kadrlar suraq ideya"}, {"k": "montazh habar jurek zymyran"}, {"k": "kamera dybys saat klient"}, {"k": "papka juldyz syilyq sebet"}, {"k": "koshiru osu nysana noutbuk"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libxi6 libxxf86vm1 libxfixes3 libxkbcommon0 libsm6 libgl1 libegl1 >/dev/null
+          pip install -q "bpy==4.5.*" --extra-index-url https://download.blender.org/pypi/ || pip install -q bpy
+          mkdir -p out
+      - run: |
+          set -o pipefail
+          ( for k in ${{ matrix.k }}; do python sala.py out 540 48 $k 0.6 3.0 || echo FAIL $k; done ) 2>&1 | grep -v "^Fra:\|^Saved\|^ Time" | tee "out/log_${{ strategy.job-index }}.txt"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "n${{ strategy.job-index }}", path: out}
+  jina:
+    needs: salu
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: all, merge-multiple: true}
+      - run: |
+          cd all && git init -q -b studio-natije . && git add -A && git -c user.name=salu -c user.email=salu@users.noreply.github.com commit -qm natije
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" studio-natije
