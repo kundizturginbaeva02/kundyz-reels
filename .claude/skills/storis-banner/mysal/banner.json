@@ -1,0 +1,16 @@
+{
+ "sipat": "Бір ірі фото, тақырып, батырма (сторис, пост, квадрат, кең)",
+ "turi": "banner",
+ "format": ["storis", "post", "kvadrat", "keng"],
+ "tus": {"negizgi": "#E8141E", "ashyq": "#FF3038", "qoiu": "#2A0508"},
+ "logo": {"qalyn": "ИІССУ", "jinishke": "ДҮКЕНІ"},
+ "taqyryp": "ЖАҢА ИІС",
+ "qoljazba": "дүкенде",
+ "asty": "Өзіңе *сыйлық* жаса",
+ "suret": "iis_tik.jpg",
+ "fokus": [0.5, 0.4],
+ "fokus_format": {"post": [0.5, 0.25], "keng": [0.5, 0.75]},
+ "olshem_format": {"post": 0.8},
+ "batyrma": "Тапсырыс беру",
+ "lenta": "ЖАҢА ИІС • ДҮКЕНДЕ"
+}

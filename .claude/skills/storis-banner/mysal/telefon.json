@@ -1,0 +1,25 @@
+{
+ "sipat": "Телефон ортада, екі жағында 6 карточка (сторис)",
+ "turi": "storis",
+ "tus": {"negizgi": "#E8141E", "ashyq": "#FF3038", "qoiu": "#2A0508"},
+ "logo": {"qalyn": "CLAUDE", "jinishke": "КУРСЫ", "asty": "тек телефонмен"},
+ "taqyryp": "БІР ТЕЛЕФОН",
+ "qoljazba": "алты іс",
+ "asty": "Алтауын да *Claude-пен* жаса",
+ "telefon": {
+  "bas": "Claude", "suraq": "Иіссуыма баннер жаса", "jauap": "Дайын:",
+  "banner": {"suret": "iis.jpg", "matin": "ЖАҢА ИІС"}, "engizu": "Не жасаймыз?"
+ },
+ "sol": [
+  {"aty": "Видео", "turi": "video", "suret": "at.jpg"},
+  {"aty": "Сайт", "turi": "sait", "suret": "jihaz.jpg", "matin": "Үйге жайлы\nжиһаз", "batyrma": "Каталог"},
+  {"aty": "AI контент", "turi": "suret", "suret": "portret.jpg"}
+ ],
+ "ong": [
+  {"aty": "Баннер", "turi": "banner", "suret": "iis.jpg", "matin": "ЖАҢА\nИІС", "batyrma": "Дүкенде"},
+  {"aty": "Тойға шақырту", "turi": "shaqyrtu", "joghary": "Үйлену тойы", "matin": "Арман\nМадина", "tomen": "Тойға келіңіз"},
+  {"aty": "Презентация", "turi": "esep", "matin": "Жылдық есеп"}
+ ],
+ "tomen": ["Ноутбук керек емес,", "телефоның жетеді"],
+ "lenta": "CLAUDE КУРСЫ • ТЕЛЕФОНМЕН"
+}

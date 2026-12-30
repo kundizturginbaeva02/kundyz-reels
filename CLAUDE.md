@@ -10,6 +10,7 @@
 | Видеоны монтажда, про монтаж, ерекше монтаж, рецепт, Клод стилі | `reels.py`, «А» бөлімі |
 | Мәтіннен видео, 3D видео | `reels.py`, «Ә» мен «Б» бөлімі |
 | minimal, kinetic, glass стилі | `montazh-pro` скилі |
+| **Сторис, баннер, постер, пост суреті** | `storis-banner` скилі |
 | Мысық Мырза | `matin-video` скилі |
 | ElevenLabs, Remotion, сайт скриншоты, жаңа скил | «Қосымша скилдер» бөлімі |
 | montazh-kz (тек атын айтса) | `montazh-kz` скилі |
@@ -68,6 +69,9 @@
 - `dogha` мен `iri` тұрғанда төменгі субтитр өзі жасырылады. Екеуін бір уақытта қойма.
 - Раскадровкада шаштың шетін қара: фон адаммен бірдей түсті не жарық аз болса, таза қиылмайды, соны пайдаланушыға айт.
 - Раскадровка 2–3 минут, 15 секундтық видео 3–5 минут салынады, фонда іске қос.
+
+## Сторис, баннер, постер (сурет)
+Видео емес, PNG керек: `.claude/skills/storis-banner/SKILL.md` оқып, сонымен жүр. **Canva қолданба**, HTML-ді нөлден жазба: дизайн дайын макеттен шығады. Раскадровка мен «ок» керек емес, бірден дайын PNG бер, бірақ бермес бұрын өзің ашып қара.
 
 ## Үлгіге ұқсатып жасау
 «Осындай рилс жаса», «мынаған ұқсатып монтажда» деп үлгі видео берсе:
@@ -214,4 +218,4 @@
 - Пайдаланушы «әрқашан солай болсын» десе, түс пен субтитрді `stil.json`-ға, қалғанын `talgamym.md`-ге бір жолмен жаз да, коммитте.
 - Музыканы тек пайдаланушы берген файлдан ал, жарнамаға коммерциялық құқығы керегін ескерт.
 - Файлды тікелей жібере алмасаң, `Дайын/` ішіндегісін коммиттеп push жаса да, GitHub сілтемесін бер. Жүктеп алу жолын айт: «Download raw file» → iPhone-да «Файлдар» → «Бөлісу» → «Видеоны сақтау», Android-та «Жүктеулер». Репозиторий **Public** болса, видеоны жүктемес бұрын ескерт.
-- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py retsept.md setup.sh CLAUDE.md README.md tapsyrmalar.md ush_d ush_d.zip skilder.zip mysal .claude/skills/montazh-kz .claude/skills/montazh-pro .claude/skills/matin-video && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.
+- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py retsept.md setup.sh CLAUDE.md README.md tapsyrmalar.md ush_d ush_d.zip skilder.zip mysal .claude/skills/montazh-kz .claude/skills/montazh-pro .claude/skills/matin-video .claude/skills/storis-banner && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.
