@@ -1,0 +1,10 @@
+{"turi":"matin","tema":"3d","stil":{"progress":true},
+"sahnalar":[
+{"matin":"Телефоннан\n3D видео?","oqu":"Телефонмен де мықты видео жасауға болады.","zat":"kundyz","zat_matin":["Сәлем!"],"fon":"sary","uzaqtygy":3,"kamera":"zhaqyn"},
+{"matin":"Мәтініңіз\nвидеоға айналады","oqu":"Мәтінді жазасыз, қалғанын Claude салады.","zat":"portal","zat_matin":["3D"],"fon":"qara","uzaqtygy":3.2,"bolshek":"ushqyn"},
+{"matin":"Клиент\nтартады","oqu":"Ерекше видео назарды бірден аударады.","zat":"magnit","zat_matin":["Клиент"],"fon":"aq","uzaqtygy":3},
+{"matin":"Көрген адам\nсатып алады","oqu":"Сосын қызметіңізді түсінікті етіп көрсетесіз.","zat":"voronka","zat_matin":["Сатылым"],"fon":"kulgin","uzaqtygy":3.2,"kamera":"aynalu"},
+{"matin":"Бірге\nбастайық","oqu":"Бірінші видеоңызды бүгін жасап көріңіз.","zat":"zymyran","zat_matin":["Старт"],"fon":"kok","uzaqtygy":3,"kamera":"silkinu","bolshek":"ushqyn"},
+{"matin":"Пікірге жазыңыз\nКУРС","oqu":"Толығырақ білу үшін пікірге «КУРС» деп жазыңыз.","zat":"syilyq","zat_matin":["КУРС"],"fon":"jasyl","uzaqtygy":3.4,"bolshek":"konfetti"}
+],
+"oblozhka":{"matin":"Телефоннан\n3D видео"}}
