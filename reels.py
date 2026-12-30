@@ -34,7 +34,9 @@ import zipfile
 import effekt
 
 BASE = os.path.dirname(os.path.abspath(__file__))
-OUT = os.path.join(BASE, "daiyn")
+SRC = os.path.join(BASE, "Бастапқы")
+OUT = os.path.join(BASE, "Дайын")
+ESKIZ = os.path.join(BASE, "Раскадровка")
 W, H, FPS = 1080, 1920, 30
 VOICE = "kk_KZ-issai-high"
 VOICE_DIR = os.path.expanduser("~/.cache/kundyz-reels")
@@ -160,7 +162,7 @@ def load_plan(path):
 
 
 def find(plan, name):
-    for root in (plan["_dir"], BASE, os.getcwd()):
+    for root in (plan["_dir"], SRC, BASE, os.getcwd()):
         p = os.path.join(root, name)
         if os.path.exists(p):
             return p
@@ -1190,7 +1192,7 @@ KADR_JOQ = ("sozder", "jazu", "art", "zat3d", "shaqyru", "effekt", "muzyka",
 def cmd_kadr(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
-    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(ESKIZ, exist_ok=True)
     tmp = tempfile.mkdtemp(prefix="kadr_")
     try:
         draft = os.path.join(tmp, "d.mp4")
@@ -1232,7 +1234,7 @@ def cmd_kadr(a):
                 d.rectangle([x - 6, y - 6, x + cw + 5, y + ch + 5], outline="#E5252A", width=6)
             d.text((x, y + ch + 8), "%.1f с%s" % (t, "  БЕТТЕ ЖАЗУ" if bad else ""), font=f,
                    fill="#E5252A" if bad else "#101820")
-        out = os.path.join(OUT, plan["_name"] + "_kadr.jpg")
+        out = os.path.join(ESKIZ, plan["_name"] + "_kadr.jpg")
         sheet.save(out, quality=90)
         print("раскадровка: " + out)
         if warn is None:
@@ -1295,8 +1297,8 @@ def cmd_bet(a):
         x, y = 16 + i % 4 * (cw + 16), 16 + i // 4 * (ch + 60)
         sheet.paste(Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB)).resize((cw, ch)), (x, y))
         d.text((x, y + ch + 8), "%.1f с" % t, font=f, fill="#101820")
-    os.makedirs(OUT, exist_ok=True)
-    out = os.path.join(OUT, os.path.splitext(os.path.basename(a.video))[0] + "_bet.jpg")
+    os.makedirs(ESKIZ, exist_ok=True)
+    out = os.path.join(ESKIZ, os.path.splitext(os.path.basename(a.video))[0] + "_bet.jpg")
     sheet.save(out, quality=90)
     print("кадрлар: " + out)
 
@@ -1343,8 +1345,8 @@ def cmd_ulgi(a):
     times = [t for i, t in enumerate(times) if i == 0 or t - times[i - 1] > 0.2]
     if len(times) > 40:
         times = [times[int(i * len(times) / 40)] for i in range(40)]
-    os.makedirs(OUT, exist_ok=True)
-    base = os.path.join(OUT, os.path.splitext(os.path.basename(a.video))[0])
+    os.makedirs(ESKIZ, exist_ok=True)
+    base = os.path.join(ESKIZ, os.path.splitext(os.path.basename(a.video))[0])
     f = ImageFont.truetype(FONT, 24)
     for part in range(0, len(times), 10):
         got = []
@@ -1476,9 +1478,9 @@ def cmd_dauystar(a):
     model = voice_model()
     with open(model + ".json", encoding="utf-8") as f:
         names = json.load(f).get("speaker_id_map") or {"0": 0}
-    os.makedirs(OUT, exist_ok=True)
+    os.makedirs(ESKIZ, exist_ok=True)
     for name, sid in sorted(names.items(), key=lambda x: x[1]):
-        path = os.path.join(OUT, "dauys_%d.wav" % sid)
+        path = os.path.join(ESKIZ, "dauys_%d.wav" % sid)
         run([sys.executable, "-m", "piper", "-m", model, "-s", str(sid), "-f", path],
             input=a.matin.encode("utf-8"))
         print("%d: %s → %s" % (sid, name, path))
