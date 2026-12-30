@@ -1067,7 +1067,7 @@ def build(plan, out, preview=False, max_mb=None):
             else:
                 vparts.append(chain + ",format=yuv420p[base]")
             alabel = "0:a" if info["audio"] else None
-            events = subtitle_events(plan, st)
+            events = subtitle_events({**plan, "sozder": effekt.klod().jasyr(plan, plan.get("sozder", []))}, st)
         events += overlay_events(plan, st, dur)
         ass = os.path.join(tmp, "t.ass")
         with open(ass, "w", encoding="utf-8") as f:
@@ -1150,7 +1150,8 @@ def cmd_render(a):
 
 
 # Бетті іздегенде бұл қабаттар салынбайды
-KADR_JOQ = ("sozder", "jazu", "art", "zat3d", "shaqyru", "effekt", "muzyka")
+KADR_JOQ = ("sozder", "jazu", "art", "zat3d", "shaqyru", "effekt", "muzyka",
+            "fon", "dogha", "karusel", "tereze", "iri")
 
 
 def cmd_kadr(a):
@@ -1173,7 +1174,9 @@ def cmd_kadr(a):
             build({**{k: v for k, v in plan.items() if k not in KADR_JOQ}, "stil": {
                 **plan.get("stil", {}), "progress": False, "instagram": "", "dybys_effekt": False}}, clean, preview=True)
             warn = bezeu().tekser(sys.modules[__name__], clean, plan, st, dur)
-            times += [t for t, _ in warn or []]
+            if warn:  # монтаж терезесі тұрғанда кадрда бет жоқ
+                warn = [w for w in warn if not any(x["s"] <= w[0] < x["e"] for x in plan.get("tereze", []))]
+            times += [t for t, _ in warn or []] + effekt.klod().orta(plan)
         times += [(x["s"] + x["e"]) / 2 for x in effekt.tizim(plan)]
         times += [min(float(z.get("e", z["s"] + 2.5)), dur) - 0.4 for z in plan.get("zat3d", [])]
         times = sorted({round(min(max(0, t), dur - 0.1), 2) for t in times})[:24]
