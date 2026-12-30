@@ -31,6 +31,7 @@ import wave
 import zipfile
 
 import effekt
+import telefon_stil
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(BASE, "daiyn")
@@ -43,6 +44,8 @@ FONT_URL = "https://raw.githubusercontent.com/JulietaUla/Montserrat/v9.000/fonts
 SEG_MODEL = os.path.join(VOICE_DIR, "selfie_multiclass.tflite")
 SEG_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/selfie_multiclass_256x256/"
            "float32/latest/selfie_multiclass_256x256.tflite")
+SKILDER = ("agent-browser", "find-skills", "remotion-best-practices", "elevenlabs-ozvuchka")
+REMOTION = "https://github.com/remotion-dev/skills"
 THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d")
 D3 = os.path.join(BASE, "ush_d")
 D3_ZAT = ("noutbuk", "telefon", "eki_telefon", "habar", "video", "pikir", "batyrma", "baspaldaq", "qaishy",
@@ -84,6 +87,36 @@ def unpack_3d():
     if os.path.exists(z) and not os.path.exists(os.path.join(D3, "sahna.html")):
         with zipfile.ZipFile(z) as f:
             f.extractall(BASE)
+
+
+def skilder():
+    """Claude скилдерін .claude/skills ішіне қояды: skilder.zip және Remotion (ресми қоймасынан)."""
+    dst = os.path.join(BASE, ".claude", "skills")
+    z = os.path.join(BASE, "skilder.zip")
+    if os.path.exists(z):
+        with zipfile.ZipFile(z) as f:
+            sig = "".join("%08x" % i.CRC for i in f.infolist() if not i.is_dir())
+            mark = os.path.join(dst, ".skilder")
+            old = open(mark).read() if os.path.exists(mark) else ""
+            names = {n.split("/")[2] for n in f.namelist() if n.startswith(".claude/") and n.count("/") > 2}
+            if old != sig or any(not os.path.exists(os.path.join(dst, n, "SKILL.md")) for n in names):
+                f.extractall(BASE)
+                with open(mark, "w") as m:
+                    m.write(sig)
+    rem = os.path.join(dst, "remotion-best-practices")
+    if not os.path.exists(os.path.join(rem, "SKILL.md")) and shutil.which("git"):
+        with tempfile.TemporaryDirectory() as t:
+            try:
+                subprocess.run(["git", "clone", "-q", "--depth", "1", REMOTION, t], check=True, timeout=180,
+                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+                for d, _, fs in os.walk(t):
+                    if "SKILL.md" in fs and os.path.basename(d) == "remotion-best-practices":
+                        shutil.rmtree(rem, ignore_errors=True)
+                        shutil.copytree(d, rem)
+                        break
+            except (subprocess.SubprocessError, OSError):
+                pass
+    return [n for n in SKILDER if os.path.exists(os.path.join(dst, n, "SKILL.md"))]
 
 
 def bezeu():
@@ -1145,7 +1178,7 @@ def next_version(name):
 def cmd_render(a):
     plan = load_plan(a.jospar)
     out = a.out or next_version(plan["_name"])
-    dur = build(plan, out, max_mb=a.max_mb)
+    dur = telefon_stil.render(plan, out, a.max_mb) if telefon_stil.bar(plan) else build(plan, out, max_mb=a.max_mb)
     print("дайын: %s (%.1f с, %.1f МБ)" % (out, dur, os.path.getsize(out) / 1e6))
 
 
@@ -1158,6 +1191,8 @@ def cmd_kadr(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
     os.makedirs(OUT, exist_ok=True)
+    if telefon_stil.bar(plan):
+        return telefon_stil.kadr(plan, os.path.join(OUT, plan["_name"] + "_kadr.jpg"))
     tmp = tempfile.mkdtemp(prefix="kadr_")
     try:
         draft = os.path.join(tmp, "d.mp4")
@@ -1273,6 +1308,8 @@ def cmd_oblozhka(a):
     text = ob.get("matin") or die("жоспарда oblozhka.matin бос")
     os.makedirs(OUT, exist_ok=True)
     out = os.path.join(OUT, plan["_name"] + "_oblozhka.jpg")
+    if telefon_stil.bar(plan):
+        return telefon_stil.oblozhka(plan, out)
     if plan.get("turi") == "matin" and plan.get("tema") == "3d":
         first = plan["sahnalar"][0]
         cfg = config_3d({**first, "ekpin_soz": [], **ob}, 0, st)
@@ -1430,6 +1467,9 @@ def cmd_tekseru(a):
             show(True, name, "", must)
         except Exception:
             show(False, name, "bash setup.sh", must)
+    bar = skilder()
+    for n in SKILDER:
+        show(n in bar, "скил: " + n, "желіге рұқсатты тексеріңіз" if n.startswith("remotion") else "skilder.zip жүктеңіз", False)
     print("ДАЙЫН" if not bad else "ДАЙЫН ЕМЕС: bash setup.sh іске қосыңыз")
     sys.exit(1 if bad else 0)
 
@@ -1470,7 +1510,7 @@ def main():
     a.fn(a)
 
 
-effekt.R = sys.modules[__name__]
+effekt.R = telefon_stil.R = sys.modules[__name__]
 
 if __name__ == "__main__":
     main()

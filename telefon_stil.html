@@ -1,0 +1,193 @@
+<!DOCTYPE html><meta charset=utf-8><!-- «Телефон» стилі: сахналар мен экрандар. telefon_stil.py ашады. -->
+<style>
+@font-face{font-family:M;font-weight:500;src:url(/f500.ttf)}@font-face{font-family:M;font-weight:600;src:url(/f600.ttf)}@font-face{font-family:M;font-weight:700;src:url(/f700.ttf)}
+*{box-sizing:border-box;margin:0}body{background:#0D090C;font-family:M,"Noto Color Emoji",sans-serif;color:#fff;overflow:hidden}
+#k{position:relative;width:1080px;height:1920px;overflow:hidden}.l{position:absolute;inset:0}
+#grid{background:linear-gradient(90deg,#fff 0 1.5px,transparent 1.5px) 0 0/120px 120px,linear-gradient(#fff 0 1.5px,transparent 1.5px) 0 0/120px 120px;opacity:.06}
+#pur{background:radial-gradient(circle at 890px 150px,#2c1840 0,#22133299 150px,transparent 320px)}
+#gl{position:absolute;left:0;top:0}
+.usti{position:absolute;top:210px;width:100%;text-align:center;color:var(--ashyq);font-weight:600;font-size:32px;letter-spacing:.11em;text-transform:uppercase}
+.h{position:absolute;top:262px;width:100%;display:flex;flex-direction:column;align-items:center}.h>div{height:102px;display:flex;align-items:center;white-space:nowrap}
+.w{font-weight:700;font-size:86px;letter-spacing:-.035em;line-height:1;color:rgba(255,245,250,.62);display:inline-block;padding-bottom:10px}.x{position:relative;padding:4px 16px 14px;color:#fff}
+.x b{position:relative}.x i{position:absolute;left:0;top:0;height:100%;background:var(--ishi);border:3px solid var(--a)}.x u{position:absolute;width:22px;height:22px;border-radius:50%;background:var(--a)}
+#sub{position:absolute;top:1462px;width:100%;text-align:center;font-weight:700;font-size:50px;letter-spacing:-.015em;line-height:1.25;text-shadow:0 2px 14px #000a;white-space:nowrap}
+.card{position:absolute;border:2px solid #ffffff40;background:linear-gradient(120deg,#ffffff14,#ffffff24 60%,#ffffff12);border-radius:44px;box-shadow:0 20px 50px #0006}
+#fl{background:#fff;opacity:0}#k img,.e img{position:absolute}
+.e{width:402px;height:862px;position:relative;overflow:hidden;background:#EDE8E2;color:#1c1719;font:500 15px/1.35 M,"Noto Color Emoji",sans-serif}.aq{background:#fff}.p{position:absolute}
+.c{left:0;right:0;text-align:center}.rb{width:42px;height:42px;border-radius:50%;background:#fbf9f7;display:grid;place-items:center;font-size:18px}
+.b{background:#fbf9f7;border-radius:18px;padding:13px 16px;font-size:16px;overflow-wrap:anywhere}.m{background:var(--a2);color:#fff;border-radius:18px 18px 4px 18px;padding:14px 16px;font-size:16px;overflow-wrap:anywhere}
+</style><body></body>
+<script>
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),eo=x=>1-Math.pow(1-cl(x),3),io=x=>{x=cl(x);return x*x*(3-2*x)},mix=(a,b,x)=>a+(b-a)*x,back=x=>{x=cl(x);return 1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2)};
+const E=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\n/g,'<br>');
+const STIKER=['robot','kofe','noutbuk','telefon','papka','bult','kamera'];let A=[1,.3,.55],SPR={};
+const mx=(a,b,k)=>'rgb('+a.map((v,i)=>Math.round(255*mix(v,b[i],k)))+')';
+function tus(hex){A=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);const s=document.documentElement.style;s.setProperty('--a',hex);s.setProperty('--ashyq',mx(A,[1,1,1],.38));s.setProperty('--a2',mx(A,[0,0,0],.14));s.setProperty('--ishi','rgba('+A.map(v=>Math.round(v*220))+',.36)')}
+function prog(g,v,f){const p=g.createProgram();for(const[t,s]of[[g.VERTEX_SHADER,v],[g.FRAGMENT_SHADER,f]]){const x=g.createShader(t);g.shaderSource(x,s);g.compileShader(x);if(!g.getShaderParameter(x,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(x));g.attachShader(p,x)}g.linkProgram(p);g.useProgram(p);return p}
+// ---- кішкентай 3D заттар
+const SF=`#version 300 es
+precision highp float;out vec4 o;uniform int obj;uniform vec3 A;
+mat2 R(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float box(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+float cap(vec3 p,vec3 a,vec3 b,float r){vec3 d=b-a;return length(p-a-d*clamp(dot(p-a,d)/dot(d,d),0.,1.))-r;}
+float ell(vec3 p,vec3 r){float k=length(p/r);return k*(k-1.)/length(p/r/r);}
+float cyl(vec3 p,float r,float h,float e){vec2 q=vec2(length(p.xz)-r,abs(p.y)-h)+e;return min(max(q.x,q.y),0.)+length(max(q,0.))-e;}
+vec2 U(vec2 a,vec2 b){return a.x<b.x?a:b;}
+float sm(float a,float b,float k){float h=clamp(.5+.5*(b-a)/k,0.,1.);return mix(b,a,h)-k*h*(1.-h);}
+vec3 lid(vec3 p){p-=vec3(0,-.42,-.55);p.yz=R(.32)*p.yz;p.y-=.62;return p;}
+vec2 map(vec3 p){vec2 d=vec2(9,0);
+ if(obj==0){ // robot
+  d=vec2(box(p-vec3(0,.08,0),vec3(.62,.64,.5),.24),1);
+  d.x=sm(d.x,cap(p,vec3(-.6,-.08,.05),vec3(-.86,-.3,.12),.13),.08);
+  d.x=sm(d.x,cap(p,vec3(.6,.0,.05),vec3(.92,.34,.12),.13),.08);
+  d.x=sm(d.x,length(p-vec3(.99,.5,.12))-.17,.06);
+  d=U(d,vec2(cap(p,vec3(-.27,-.5,0),vec3(-.27,-.86,.0),.16),1));d=U(d,vec2(cap(p,vec3(.27,-.5,0),vec3(.27,-.86,0),.16),1));
+  d=U(d,vec2(ell(p-vec3(-.29,-.98,.1),vec3(.24,.13,.32)),1));d=U(d,vec2(ell(p-vec3(.29,-.98,.1),vec3(.24,.13,.32)),1));
+  d=U(d,vec2(cap(p,vec3(0,.7,0),vec3(.03,.95,0),.035),1));
+  d=U(d,vec2(length(p-vec3(-.06,1.04,0))-.11,1));d=U(d,vec2(length(p-vec3(.12,1.06,0))-.11,1));
+  d=U(d,vec2(ell(p-vec3(-.24,.2,.49),vec3(.09,.12,.05)),2));d=U(d,vec2(ell(p-vec3(.24,.2,.49),vec3(.09,.12,.05)),2));
+  d=U(d,vec2(length(p-vec3(-.21,.25,.535))-.028,3));d=U(d,vec2(length(p-vec3(.27,.25,.535))-.028,3));
+  vec3 m=p-vec3(0,.05,.5);d=U(d,vec2(max(length(vec2(length(m.xy)-.09,m.z))-.022,m.y+.02),2));
+  d=U(d,vec2(ell(p-vec3(-.41,.03,.48),vec3(.09,.06,.04)),4));d=U(d,vec2(ell(p-vec3(.41,.03,.48),vec3(.09,.06,.04)),4));
+ }else if(obj==1){ // cup
+  float r=.42+.3*smoothstep(-.6,.5,p.y);
+  float o=max(length(p.xz)-r,abs(p.y)-.5)*.85-.03;
+  float inn=max(length(p.xz)-r+.05,-(p.y+.35));
+  d=vec2(max(o,-inn),5);
+  d=U(d,vec2(cyl(p-vec3(0,.36,0),.62,.03,.01),6));
+  vec3 q=p-vec3(.72,.08,0);d.x=min(d.x,length(vec2(length(q.xy*vec2(.95,1.))-.27,q.z))-.065);
+  float sr=length(p.xz);float sy=-.62+.16*smoothstep(.55,1.2,sr);
+  d=U(d,vec2(max(abs(p.y-sy)-.035,sr-1.18)*.8,1));
+ }else if(obj==2){ // laptop
+  d=vec2(box(p-vec3(0,-.5,0),vec3(1.05,.07,.62),.06),1);
+  d=U(d,vec2(box(p-vec3(0,-.43,.0),vec3(.9,.02,.42),.02),4));
+  vec3 l=lid(p);d=U(d,vec2(box(l,vec3(1.02,.64,.06),.06),5));
+  for(int i=0;i<2;i++){vec3 e=l-vec3(i==0?-.36:.36,.08,.07);d=U(d,vec2(max(length(vec2(length(e.xy)-.13,e.z))-.03,e.y),2));}
+  vec3 m=l-vec3(-.06,-.06,.07);d=U(d,vec2(max(length(vec2(length(m.xy)-.06,m.z))-.022,m.y),2));m.x-=.12;d=U(d,vec2(max(length(vec2(length(m.xy)-.06,m.z))-.022,m.y),2));
+  d=U(d,vec2(ell(l-vec3(-.62,-.1,.06),vec3(.13,.08,.03)),7));d=U(d,vec2(ell(l-vec3(.62,-.1,.06),vec3(.13,.08,.03)),7));
+ }else if(obj==3){ // phone icon
+  p.xz=R(.3)*p.xz;p.xy=R(-.15)*p.xy;d=vec2(box(p,vec3(.52,.98,.11),.1),1);d=U(d,vec2(box(p-vec3(0,0,.1),vec3(.42,.86,.03),.03),7));d=U(d,vec2(box(p-vec3(0,0,.14),vec3(.24,.24,.05),.05),5));
+ }else if(obj==4){ // folder
+  d=vec2(box(p-vec3(0,.0,-.2),vec3(.95,.66,.07),.06),1);d=U(d,vec2(box(p-vec3(-.5,.66,-.2),vec3(.42,.16,.07),.06),1));
+  vec3 q=p-vec3(.1,.22,-.05);q.xy=R(.08)*q.xy;d=U(d,vec2(box(q,vec3(.72,.66,.03),.03),3));
+  q=p-vec3(0,-.14,.16);q.yz=R(-.18)*q.yz;d=U(d,vec2(box(q,vec3(.98,.6,.07),.06),5));
+ }else if(obj==5){ // cloud
+  float a=length(p-vec3(-.5,-.1,0))-.42;a=sm(a,length(p-vec3(.02,.18,0))-.56,.1);a=sm(a,length(p-vec3(.55,-.08,0))-.43,.1);a=sm(a,box(p-vec3(0,-.33,0),vec3(.85,.2,.35),.2),.1);d=vec2(a,3);
+  d=U(d,vec2(length(p-vec3(.45,-.12,.42))-.2,1));
+ }else{ // camera clapper
+  d=vec2(box(p-vec3(0,-.2,0),vec3(.9,.55,.14),.1),1);vec3 q=p-vec3(-.02,.52,0);q.xy=R(-.2)*q.xy;d=U(d,vec2(box(q,vec3(.9,.13,.14),.06),fract(q.x*2.4+q.y)<.5?3.:2.));
+  d=U(d,vec2(max(length((p-vec3(-.03,-.2,.16)).xy)-.24,abs(p.z-.16)-.03),3));
+ }return d;}
+vec3 al(float m,vec3 p){if(m<1.5)return (A*.93);if(m<2.5)return vec3(.09,.02,.05);if(m<3.5)return vec3(1.,.93,.95);if(m<4.5)return mix(A,vec3(1.),.25);if(m<5.5)return mix(A,vec3(1.),.4);if(m<6.5){float r=length(p.xz);
+  vec2 q=p.xz;float leaf=0.;for(int i=0;i<4;i++){float y=-.3+float(i)*.17;vec2 u=vec2(abs(q.x),q.y-y+abs(q.x)*.7);leaf=max(leaf,smoothstep(.055,.03,abs(u.y))*step(u.x,.36-.05*float(i)));}
+  vec3 cof=mix(vec3(.62,.33,.16),vec3(.45,.2,.09),smoothstep(.3,.6,r));return mix(cof,vec3(1.,.9,.78),leaf*step(r,.5));}
+ return (A*.82);}
+void main(){vec3 acc=vec3(0);float aa=0.;
+ for(int s=0;s<4;s++){vec2 uv=(gl_FragCoord.xy+vec2(s%2,s/2)*.5-.25-360.)/360.*1.42;
+ vec3 ro=vec3(0,0,7),rd=normalize(vec3(uv,-7.));float ax=obj==1?.42:obj==2?.3:.12,ay=obj==0?.22:obj==2?-.45:obj==1?-.12:.3;
+ mat2 A=R(ax),B=R(ay);ro.yz=A*ro.yz;rd.yz=A*rd.yz;ro.xz=B*ro.xz;rd.xz=B*rd.xz;
+ float t=4.;vec2 h;bool hit=false;for(int i=0;i<140;i++){h=map(ro+rd*t);if(h.x<.0008){hit=true;break;}t+=h.x*.8;if(t>11.)break;}
+ if(hit){vec3 p=ro+rd*t;vec2 e=vec2(.001,0);vec3 n=normalize(vec3(map(p+e.xyy).x-map(p-e.xyy).x,map(p+e.yxy).x-map(p-e.yxy).x,map(p+e.yyx).x-map(p-e.yyx).x));
+ vec3 L=normalize(vec3(-.5,.9,.75));L.xz=B*L.xz;float sh=1.;float q=.04;for(int i=0;i<30;i++){float g=map(p+n*.01+L*q).x;sh=min(sh,9.*g/q);q+=max(g,.03);if(q>3.)break;}sh=clamp(sh,0.,1.);
+ float ao=clamp(1.-3.*(.12-map(p+n*.12).x),.35,1.);
+ vec3 a=al(h.y,p);a*=a;float dif=max(dot(n,L),0.)*mix(.35,1.,sh);vec3 H=normalize(L-rd);float sp=pow(max(dot(n,H),0.),70.)*.55*sh;float fr=pow(1.-max(dot(n,-rd),0.),3.);
+ vec3 col=a*(dif*1.15+(.42+.18*n.y)*ao)+sp+fr*vec3(.6,.25,.4)*.5;
+ acc+=pow(clamp(col,0.,1.),vec3(1./2.1));aa+=1.;}}
+ o=vec4(acc/4.,aa/4.);}`;let sg;
+function stiker(name){const i=STIKER.indexOf(name);if(SPR[name])return SPR[name];
+ if(!sg){const c=document.createElement('canvas');c.width=c.height=720;const g=c.getContext('webgl2',{alpha:true,premultipliedAlpha:true,preserveDrawingBuffer:true});const p=prog(g,`#version 300 es
+in vec2 p;void main(){gl_Position=vec4(p,0,1);}`,SF),b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),g.STATIC_DRAW);const l=g.getAttribLocation(p,'p');g.enableVertexAttribArray(l);g.vertexAttribPointer(l,2,g.FLOAT,false,0,0);sg={c,g,p}}
+ const{c,g,p}=sg;g.clearColor(0,0,0,0);g.clear(16384);g.uniform1i(g.getUniformLocation(p,'obj'),i);g.uniform3fv(g.getUniformLocation(p,'A'),A);g.drawArrays(g.TRIANGLES,0,3);return SPR[name]=c.toDataURL()}
+// ---- телефон экрандары (402x862)
+function ekran(e){const st=`<div class=p style="left:34px;top:20px;font-weight:600;font-size:16px">${E(e.uaqyt||'10:24')}</div><div class=p style="left:141px;top:15px;width:120px;height:35px;border-radius:20px;background:#000"></div><div class=p style="right:28px;top:25px;width:24px;height:12px;border-radius:4px;background:#1c1719"></div>`;
+ const up=(c,s=38)=>`<div style="width:${s}px;height:${s}px;border-radius:50%;background:${c};display:grid;place-items:center"><svg width=18 height=18 fill=none stroke=#fff stroke-width=2.2><path d="M9 16V3M4 8l5-5 5 5"/></svg></div>`;
+ const pic=(n,x,y,w)=>STIKER.includes(n)?`<img src="${stiker(n)}" style="left:${x}px;top:${y}px;width:${w}px">`:'';let h;
+ if(e.turi=='suret')h=`<div class="e aq"><img src="${e.data}" style="inset:0;width:100%;height:100%;object-fit:cover;object-position:top"></div>`;
+ else if(e.turi=='chat'){h=`<div class=e>${st}<div class="p rb" style="left:18px;top:72px">‹</div><div class="p rb" style="right:18px;top:72px">···</div><div class="p c" style="top:76px;font-weight:600;font-size:17px;padding:0 70px">${E(e.bas)}<div style="font-size:13px;color:#999;font-weight:500">${E(e.asty)}</div></div><div class=p style="left:14px;right:14px;top:160px;display:flex;flex-direction:column;gap:12px">`+(e.habarlar||[]).map(([k,t])=>`<div class="${k=='men'?'m':'b'}" style="max-width:300px;align-self:flex-${k=='men'?'end':'start'}">${E(t)}</div>`).join('')+`</div><div class="p b" style="left:14px;right:14px;bottom:34px;color:#999" id=nysana>${E(e.jazu||'Жауап жазу…')}</div></div>`}
+ else if(e.turi=='pikir')h=`<div class="e aq"><div class=p style="inset:0 0 auto;height:290px;background:linear-gradient(${mx(A,[1,1,1],.68)},#EBD3F2)"></div>${st}${pic(e.stiker||'robot',113,68,176)}<div class="p aq" style="inset:270px 0 0;border-radius:24px 24px 0 0"></div><div class=p style="left:180px;top:280px;width:42px;height:4px;border-radius:2px;background:#ccc"></div><div class="p c" style="top:298px;font-weight:600;font-size:17px">${E(e.bas||'Пікірлер')}</div><div class=p style="left:20px;right:16px;top:346px;display:grid;gap:18px">`+(e.pikirler||[]).map(([n,t])=>`<div><b>${E(n)}</b> ${E(t)}</div>`).join('')+`</div><div class=p id=nysana style="left:14px;right:14px;bottom:76px;height:58px;border-radius:20px;background:#F1E7EE;padding:18px;font-weight:600;font-size:17px">${E(e.jazu)}</div><div class=p style="right:26px;bottom:86px">${up('var(--a2)')}</div></div>`;
+ else if(e.turi=='basty')h=`<div class=e>${st}<div class="p rb" style="left:18px;top:72px">≡</div><div class="p c" style="top:82px;font-weight:600;font-size:16px">${E(e.bas)}</div>${pic(e.stiker||'robot',156,262,90)}<div class="p c" style="top:354px;font-weight:600;font-size:27px;padding:0 24px">${E(e.taqyryp)}</div>${e.batyrma?`<div class="p b" id=nysana style="left:16px;top:646px;border-radius:12px;padding:9px 13px;font-size:14px;font-weight:600;white-space:nowrap">${E(e.batyrma)}</div>`:''}<div class="p b" style="left:12px;right:12px;top:706px;height:112px;border-radius:22px;color:#999">${E(e.jazu||'Хабарлама жазу…')}</div><div class=p style="right:26px;top:764px">${up('var(--a)')}</div><div class=p style="left:131px;top:844px;width:140px;height:5px;border-radius:3px;background:#1c1719"></div></div>`;
+ else h=`<div class="e aq">${st}<div class=p style="left:26px;top:76px;font-size:24px">‹</div><div class="p c" style="top:82px;font-weight:600;font-size:17px">${E(e.bas)}</div>${pic(e.stiker,141,190,120)}<div class=p style="left:28px;right:28px;top:360px;text-align:center"><div style="font-weight:700;font-size:30px;line-height:1.15">${E(e.taqyryp)}</div><div style="margin-top:16px;font-size:16px;line-height:1.5;color:#777">${E(e.matin)}</div></div>${e.batyrma?`<div class="p c" id=nysana style="left:16px;right:16px;bottom:36px;height:54px;line-height:54px;border-radius:18px;background:#1a1416;color:#fff;font-weight:600;font-size:16px">${E(e.batyrma)}</div>`:''}</div>`;
+ document.body.innerHTML=h;const n=document.getElementById('nysana');if(!n)return null;const r=n.getBoundingClientRect();return[r.x+r.width/2,r.y+r.height/2,r.width]}
+// ---- 3D телефон
+const VS=`#version 300 es
+in vec3 p,n;in float m;uniform mat3 R;uniform vec3 c;uniform float s;out vec3 P,N,L;flat out int M;
+void main(){L=p;P=R*(p*s)+c;N=R*n;M=int(m+.5);float w=(2600.-P.z)/2600.;gl_Position=vec4(P.x/540.,P.y/960.,-P.z/4000.*w,w);}`;const FS=`#version 300 es
+precision highp float;in vec3 P,N,L;flat in int M;out vec4 o;uniform sampler2D T;uniform float gx;uniform vec3 A;
+float bx(vec2 p,vec2 c,vec2 b,float e){vec2 q=abs(p-c)-b;return smoothstep(e,-e,max(q.x,q.y));}
+float env(vec3 r){vec2 a=vec2(atan(r.x,r.z),asin(clamp(r.y,-1.,1.)));
+ return .07+1.15*bx(a,vec2(.1,1.0),vec2(1.5,.3),.12)+1.0*bx(a,vec2(-1.15,.1),vec2(.2,.8),.1)+.9*bx(a,vec2(1.75,.2),vec2(.26,.9),.12)+.8*bx(a,vec2(.5,.35),vec2(.13,.4),.03)+.35*bx(a,vec2(-2.3,0.),vec2(.4,1.),.3);}
+float sd(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+void main(){vec3 n=normalize(N),v=normalize(vec3(0,0,2600)-P),r=reflect(-v,n);float e=env(r),f=pow(1.-max(dot(n,v),0.),4.);vec3 col;
+ if(M==0)col=mix(A,vec3(1.),.6)*(.08+e*1.05)+f*.12;
+ else if(M==1){float d=max(dot(n,normalize(vec3(-.25,.55,.8))),0.);float gr=smoothstep(-85.,60.,L.y+L.x*-.55);col=mix(mix(A,vec3(.62),.6)*.75,mix(A,vec3(1.),.66),gr)*(.66+.46*d)+e*.13*vec3(1.,.85,.92);float s=L.y*.35+L.x;col+=.05*smoothstep(3.,-3.,abs(s+6.)-9.);}
+ else if(M==2){col=vec3(.012,.01,.035)+bx(r.xy,vec2(-.02,.12),vec2(.07,.4),.01)*vec3(.5,.55,.68)+env(r)*.12;}
+ else if(M==3)col=vec3(.02,.01,.016)+e*.1;
+ else if(M==5)col=vec3(1.,.95,.9)*.95;
+ else{float a=sd(L.xy,vec2(34.15,73.2),9.6);vec2 uv=vec2(L.x/68.3+.5,.5-L.y/146.4);vec3 t=texture(T,uv).rgb*.94;
+  float sw=(L.x+L.y*.25)-gx;t+=.16*smoothstep(12.,10.,abs(sw))+.05*smoothstep(5.,4.,abs(sw-22.));t*=.93+.09*max(dot(n,normalize(vec3(-.2,.4,.9))),0.);
+  float w=fwidth(a);col=mix(t,vec3(.015,.008,.012),smoothstep(-w,w,a));}
+ o=vec4(clamp(col,0.,1.),1);}`;
+const D=[];function ex(cx,cy,w,h,r,z0,z1,b,ms,mf,mb,sw){ // sw: extrude axis x instead of z
+ const O=[],K=16;for(const[sx,sy,a0]of[[1,1,0],[-1,1,90],[-1,-1,180],[1,-1,270]])for(let i=0;i<=K;i++){const a=(a0+90*i/K)*Math.PI/180;O.push([sx*(w/2-r)+r*Math.cos(a),sy*(h/2-r)+r*Math.sin(a),Math.cos(a),Math.sin(a)])}
+ const pf=[];for(let i=0;i<=5;i++){const t=i/5*Math.PI/2;pf.push([b*(1-Math.sin(t)),z1-b*(1-Math.cos(t)),Math.sin(t),Math.cos(t)])}for(let i=0;i<=5;i++){const t=i/5*Math.PI/2;pf.push([b*(1-Math.cos(t)),z0+b*(1-Math.sin(t)),Math.cos(t),-Math.sin(t)])}
+ const pu=(x,y,z,a,c,d,m)=>sw?D.push(z,cy+y,cx+x,d,c,a,m):D.push(cx+x,cy+y,z,a,c,d,m);
+ const V=(o,q)=>pu(o[0]-o[2]*q[0],o[1]-o[3]*q[0],q[1],o[2]*q[2],o[3]*q[2],q[3],ms);
+ for(let i=0;i<O.length;i++){const A=O[i],B=O[(i+1)%O.length];for(let j=0;j<pf.length-1;j++){V(A,pf[j]);V(B,pf[j]);V(A,pf[j+1]);V(B,pf[j]);V(B,pf[j+1]);V(A,pf[j+1])}
+  for(const[z,s,m]of[[z1,1,mf],[z0,-1,mb]]){pu(0,0,z,0,0,s,m);pu(A[0]-A[2]*b,A[1]-A[3]*b,z,0,0,s,m);pu(B[0]-B[2]*b,B[1]-B[3]*b,z,0,0,s,m)}}}
+ex(0,0,71.5,149.6,11.5,-4.1,4.1,1.2,0,4,1);
+ex(17.2,54.6,35,36,11.5,-5.1,-3.5,.7,1,1,1);
+for(const[x,y]of[[24,53],[8.5,62],[8.5,45]]){ex(x,y,14.6,14.6,7.3,-7.6,-4.5,.7,0,0,0);ex(x,y,12,12,6,-7.75,-7,.2,3,2,2)}
+ex(23.5,65,4.4,4.4,2.2,-5.5,-4,.1,5,5,5);ex(23.5,42,3.8,3.8,1.9,-5.5,-4,.1,3,3,3);
+for(const[y,h]of[[48,7],[34,12],[19,12]])ex(0,y,2.6,h,1.3,-36.4,-35,.3,0,0,0,1);ex(0,28,2.6,19,1.3,35,36.4,.3,0,0,0,1);ex(0,-22,2.6,12,1.3,35,35.9,.2,3,3,3,1);
+
+let P,g,U,TX=[],ui,under,sub,glc,glow,fl;
+async function bastau(plan,ekrandar){P=plan;document.body.innerHTML='<div id=k><div class=l id=grid></div><div class=l id=pur></div><div class=l id=glow></div><div class=l id=under></div><canvas id=gl width=1080 height=1920></canvas><div class=l id=ui></div><div id=sub></div><div class=l id=fl></div></div>';
+ [ui,under,sub,glc,glow,fl]=['ui','under','sub','gl','glow','fl'].map(i=>document.getElementById(i));
+ const d=[13/255,9/255,12/255];glow.style.background=`radial-gradient(ellipse 470px 620px at 540px 1010px,${mx(A,d,.64)} 0,${mx(A,d,.76)} 32%,${mx(A,d,.9)} 66%,transparent)`;
+ g=glc.getContext('webgl2',{alpha:true,antialias:true,premultipliedAlpha:true,preserveDrawingBuffer:true});const p=prog(g,VS,FS),b=g.createBuffer();g.bindBuffer(g.ARRAY_BUFFER,b);g.bufferData(g.ARRAY_BUFFER,new Float32Array(D),g.STATIC_DRAW);
+ [['p',3,0],['n',3,12],['m',1,24]].forEach(([k,z,o])=>{const l=g.getAttribLocation(p,k);g.enableVertexAttribArray(l);g.vertexAttribPointer(l,z,g.FLOAT,false,28,o)});U={};for(const k of['R','c','s','gx','A'])U[k]=g.getUniformLocation(p,k);g.uniform3fv(U.A,A);g.enable(g.DEPTH_TEST);const X=g.getExtension('EXT_texture_filter_anisotropic');
+ for(const s of ekrandar.length?ekrandar:[null]){const t=g.createTexture();g.bindTexture(g.TEXTURE_2D,t);if(s){const m=new Image;m.src=s;await m.decode();g.texImage2D(g.TEXTURE_2D,0,g.RGBA,g.RGBA,g.UNSIGNED_BYTE,m);g.generateMipmap(g.TEXTURE_2D);g.texParameteri(g.TEXTURE_2D,g.TEXTURE_MIN_FILTER,g.LINEAR_MIPMAP_LINEAR);if(X)g.texParameterf(g.TEXTURE_2D,X.TEXTURE_MAX_ANISOTROPY_EXT,8)}else g.texImage2D(g.TEXTURE_2D,0,g.RGBA,1,1,0,g.RGBA,g.UNSIGNED_BYTE,new Uint8Array([20,16,19,255]));TX.push(t)}
+ for(const s of P.sahnalar){if(s.stiker)stiker(s.stiker);for(const q of s.qadamdar||[])if(STIKER.includes(q[0]))stiker(q[0]);if(s.tizim&&STIKER.includes(s.tizim.ikonka))stiker(s.tizim.ikonka)}
+ await Promise.all([500,600,700].map(w=>document.fonts.load(w+' 40px M','аңқ')));
+ // бірінен соң бірі бір экранды көрсететін сахналарда телефон үзілмей айналады
+ let q=null,nn=0;P.sahnalar.forEach((s,i)=>{if(s.korinis=='ekran'){if(q&&q.i==i-1&&q.ek==s.ek){q.i=i;q.r.e=s.e;s.r=q.r}else{s.r={s:s.s,e:s.e,b:nn++%2?-1:1};q={i,ek:s.ek,r:s.r}}}});
+ // ұзын жазуды кішірейту
+ const pr=document.createElement('div');pr.style='position:absolute;visibility:hidden';ui.appendChild(pr);
+ for(const s of P.sahnalar){s.fs=86;for(let z=86;z>=44;z-=3){pr.innerHTML=s.jol.map(l=>`<div style="display:inline-flex;gap:${z*.26}px;white-space:nowrap">`+soz(l).map(w=>`<span class="w${w[0]=='['?' x':''}" style="font-size:${z}px">${E(w.replace(/[\[\]]/g,''))}</span>`).join('')+'</div><br>').join('');s.fs=z;if(Math.max(0,...[...pr.children].map(e=>e.getBoundingClientRect().width))<=980)break}}
+ P.sub.forEach(x=>{let z=50;for(;z>30;z-=2){pr.innerHTML=`<span style="font-weight:700;font-size:${z}px;letter-spacing:-.015em;white-space:nowrap">${E(x[2])}</span>`;if(pr.firstChild.getBoundingClientRect().width<=1000)break}x[4]=z});ui.innerHTML=''}
+const soz=l=>l.match(/\[[^\]]+\]|[^\s\[]+/g)||[];
+function ph(i,x,y,rx,ry,rz,s,gx=-400,z=0){const q=Math.PI/180,[a,b,c]=[rx*q,ry*q,rz*q],ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b),cc=Math.cos(c),sc=Math.sin(c),m=[[cc*cb,cc*sb*sa-sc*ca,cc*sb*ca+sc*sa],[sc*cb,sc*sb*sa+cc*ca,sc*sb*ca-cc*sa],[-sb,cb*sa,cb*ca]];
+ g.uniformMatrix3fv(U.R,false,[m[0][0],m[1][0],m[2][0],m[0][1],m[1][1],m[2][1],m[0][2],m[1][2],m[2][2]]);g.uniform3f(U.c,x-540,960-y,z);g.uniform1f(U.s,s);g.uniform1f(U.gx,gx);g.bindTexture(g.TEXTURE_2D,TX[i||0]||TX[0]);g.drawArrays(g.TRIANGLES,0,D.length/7)}
+function head(S,u){let h='',d=0;if(S.usti)h+=`<div class=usti style="opacity:${eo(u/.3)}">${E(S.usti)}</div>`;h+='<div class=h>';
+ for(const L of S.jol){h+=`<div style="gap:${S.fs*.26}px">`;for(const w of soz(L)){const o=eo((u-d)/.32),st=`font-size:${S.fs}px;opacity:${o.toFixed(3)};filter:blur(${((1-o)*14).toFixed(1)}px);transform:translateY(${((1-o)*34).toFixed(1)}px)`;
+  if(w[0]=='['){const k=io((u-.36)/.3),a=back((u-.62)/.2)*(u>.62),b=back((u-.74)/.2)*(u>.74);h+=`<span class="w x" style="${st}">${k>0?`<i style="width:${k*100}%"></i>`:''}<b>${E(w.slice(1,-1))}</b><u style="left:-10px;top:-10px;transform:scale(${a})"></u><u style="right:-10px;bottom:-10px;transform:scale(${b})"></u></span>`}else h+=`<span class=w style="${st}">${E(w)}</span>`;d+=.07}h+='</div>'}return h+'</div>'}
+const img=(n,x,y,w)=>STIKER.includes(n)?`<img src="${stiker(n)}" style="left:${x-w/2}px;top:${y-w/2}px;width:${w}px">`:'';
+const box=(s,h='')=>`<div style="position:absolute;${s}">${h}</div>`;
+function qurm(S,u,L){let h='';if(!S.stiker)return h;const sol=(S.oryn||(S.korinis=='artqy'?'sol':'on'))=='sol',d=Math.min(.7,L*.2),e=back((u-d)/.45);if(u<d)return h;const x=sol?mix(-160,170,e):mix(1260,905,e),y=1140+7*Math.sin(u*3);
+ if(S.stiker=='kofe')for(let i=0;i<3;i++){const q=(u*.6+i/3)%1;h+=`<svg style="position:absolute;left:${x-62+i*32}px;top:${y-150-q*70}px;filter:blur(5px);opacity:${.6*Math.sin(q*Math.PI)}" width=60 height=110 fill=none stroke=#fff stroke-width=11 stroke-linecap=round><path d="M30 100C5 75 52 55 30 30S35 10 32 8"/></svg>`}
+ if(S.stiker=='noutbuk')for(let i=0;i<3;i++){const q=(u*.55+i/3)%1;h+=box(`left:${x+66+q*52}px;top:${y-95-q*85}px;font:700 ${22+q*22}px M;color:var(--ashyq);opacity:${Math.sin(q*Math.PI)}`,'z')}
+ h+=img(S.stiker,x,y,280);const k=io((u-L+.6)/.25);if(S.syzu&&k>0)h+=box(`left:${x-124}px;top:${y+50}px;width:${k*280}px;height:14px;border-radius:7px;background:var(--a);transform-origin:0 50%;transform:rotate(-24deg)`);return h}
+window.kadr=t=>{const n=Math.max(0,P.sahnalar.findLastIndex(s=>t>=s.s-1e-6)),S=P.sahnalar[n],u=t-S.s,L=S.e-S.s,k=cl(u/L),y=6*Math.sin(t*2),q=S.korinis;let H='',B='',blur=0;
+ g.viewport(0,0,1080,1920);g.clearColor(0,0,0,0);g.clear(16640);glow.style.opacity=.86+.14*Math.sin(t*1.7);const a=io(k);
+ if(q=='artqy')ph(0,540,1005+y,mix(2,-4,a),mix(176,203,a),mix(0,-3,a),mix(4.75,5.2,a));
+ else if(q=='qyry'){const a=io(k*.9+.05);ph(S.ek,540,1005+y,mix(-6,3,a),mix(226,282,a),mix(-7,-1,a),mix(5.05,5.3,a))}
+ else if(q=='karusel'){const rot=k*3.75*90-6;for(let i=0;i<4;i++){const a=((i*90-rot)%360+540)%360-180;if(Math.abs(a)<112){const r=a*Math.PI/180;ph(S.eks[i%S.eks.length],540+500*Math.sin(r),1000,-4,a*.72+4,-3,5,-400,480*Math.cos(r)-480)}}}
+ else if(q=='ekran'){const r=S.r,v=t-r.s,l=r.e-r.s,a=io(v/l);ph(S.ek,540,1010+y,mix(-4,-1,a),r.b*mix(22,-12,a),r.b*mix(-3.5,-1.5,a),mix(4.7,5.12,a),mix(-70,130,cl((v-l*.3)/1.6)))}
+ else if(q=='jaqyn'){const N=S.nysana||[201,431,300],a=io(u/.55),bx=(N[0]/402-.5)*68.3,by=(N[1]/862-.5)*146.4,z=Math.min(26,Math.max(9,746/(N[2]/402*68.3))),ty0=cl(2050-(73.2-by)*z,1080,1450),tx0=71.5*z<1080?540:Math.max(1080-(35-bx)*z,Math.min(540,(bx+35)*z)),s=5.1*Math.pow(z/5.1,a),ty=mix(1010+by*5.1,ty0,a),tx=mix(540+bx*5.1,tx0,a);
+  ph(S.ek,tx-bx*s,ty-by*s,mix(-1,0,a),mix(13,0,a),mix(-1.5,0,a),s*mix(1,1+.03*k,a));blur=9*Math.sin(Math.PI*cl(u/.6));const o=eo((u-.35)/.25),c=Math.max(.7,L*.68),e=eo((u-c)/.45);
+  if(S.belgi)H+=box(`left:0;right:0;top:${ty0>1200?ty0-330:ty0+250}px;text-align:center;opacity:${o};transform:translateY(${(1-o)*30}px)`,`<span style="display:inline-block;max-width:960px;background:#1c1519ee;border-radius:24px;padding:18px 34px 22px;font-weight:700;font-size:46px;letter-spacing:-.02em">${E(S.belgi).replace(/\[([^\]]+)\]/g,'<span style="color:var(--ashyq)">$1</span>')}</span>`);
+  if(u>c)H+=box(`left:${tx0-150*e}px;top:${ty0-150*e}px;width:${300*e}px;height:${300*e}px;border-radius:50%;border:8px solid var(--a);opacity:${1-e}`)}
+ else if(q=='enkish')ph(S.ek,540,980+y,mix(50,44,a),mix(14,-14,a),mix(-13,-17,a),mix(5.6,6,a));
+ else if(q=='suraq'){for(let i=0;i<14;i++){const q=(u*.22+i*.618)%1,z=6+i%4*3;H+=box(`left:${200+i*271%680}px;top:${1330-q*620}px;width:${z}px;height:${z}px;border-radius:50%;background:var(--ashyq);opacity:${.5*Math.sin(q*Math.PI)}`)}const e=back((u-.15)/.5);if(u>.15)H+=box(`left:140px;width:800px;top:810px;text-align:center;font:700 330px/1 M;color:var(--a);opacity:${cl((u-.15)/.2)*.92};transform:scale(${.6+.4*e}) rotate(${7*Math.sin(u*3)}deg);text-shadow:0 0 70px var(--a)`,E(S.belgi||'?'))}
+ else if(q=='qadamdar'){const C=(S.qadamdar||[]).slice(0,4),st=Math.min(.32,L*.6/C.length),y0=1010-(C.length*205-57)/2;C.forEach((c,i)=>{const e=eo((u-.05-i*st)/.32),y=y0+i*205;if(i)H+=box(`left:505px;top:${y-50}px;width:120px;text-align:center;font-weight:600;font-size:24px;color:var(--ashyq);opacity:${e}`,i+'-қадам');H+=`<div class=card style="left:${(i%2?480:80)+(1-e)*(i%2?90:-90)}px;top:${y}px;width:520px;height:148px;opacity:${e}">${img(c[0],80,72,118)}${box('left:158px;right:16px;top:30px;font-weight:700;font-size:40px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden',E(c[1]))}${box('left:158px;right:16px;top:86px;font-weight:500;font-size:27px;color:#ffffffb0;white-space:nowrap;overflow:hidden',E(c[2]))}</div>`})}
+ else if(q=='tizim'){const T=S.tizim||{},J=(T.joldar||[]).slice(0,4),e=eo(u/.35),hh=236+J.length*110+(T.jolaq?94:0),st=Math.min(.3,(L-1)/Math.max(1,J.length));let r=box('left:28px;right:28px;top:28px;height:150px;border:2px solid #ffffff2e;border-radius:34px');
+  if(T.ikonka=='qaishy'){const sn=Math.abs(Math.sin(u*7))*22*(u<2.3);r+=`<svg style="position:absolute;left:56px;top:58px;stroke:var(--ashyq)" width=92 height=92 fill=none stroke-width=8 stroke-linecap=round><g transform="rotate(${-sn} 46 46)"><circle cx=20 cy=68 r=12 /><path d="M29 60L80 20"/></g><g transform="rotate(${sn} 46 46)"><circle cx=20 cy=24 r=12 /><path d="M29 32L80 72"/></g></svg>`}else r+=img(T.ikonka||'telefon',104,103,120);
+  r+=box('left:180px;top:50px;font-weight:700;font-size:48px',E(T.bas))+box('left:180px;top:112px;font-weight:500;font-size:28px;color:#ffffffa8',E(T.asty));
+  J.forEach((c,i)=>{const o=eo((u-.4-i*st)/.3);r+=box(`left:${60-(1-o)*24}px;right:${60+(1-o)*24}px;top:${222+i*110}px;font-size:42px;font-weight:600;display:flex;align-items:center;opacity:${o}`,`<svg width=50 height=62 style="margin-right:26px"><path d="M8 0h26l16 16v38a8 8 0 0 1-8 8H8a8 8 0 0 1-8-8V8a8 8 0 0 1 8-8z" fill="#fbeef4"/><path d="M34 0l16 16H34z" fill="#d9b3c4"/></svg>${E(c[0])}<span style="margin-left:auto;color:var(--ashyq);font-weight:700">${E(c[1])}</span>`)});
+  if(T.jolaq){const j=io((u-L*.68)/.45),gap=mix(56,10,j),w=740-2*gap;let x=60;[.29,.43,.28].forEach(f=>{r+=box(`left:${x}px;top:${232+J.length*110}px;width:${w*f}px;height:54px;border-radius:14px;background:var(--a)`);x+=w*f+gap})}
+  H+=`<div class=card style="left:110px;top:${1015-hh/2+(1-e)*50}px;width:860px;height:${hh}px;opacity:${e}">${r}</div>`}
+ const Q=qurm(S,u,L);if(q=='artqy')B=Q;else H+=Q;glc.style.filter=blur>.3?`blur(${blur}px)`:'';under.innerHTML=B;ui.innerHTML=H+(S.jol.length?head(S,u):'');
+ const s=P.sub.find(s=>t>=s[0]&&t<s[1]);if(s&&q!='jaqyn'){sub.style.fontSize=s[4]+'px';sub.innerHTML=s[2].split(' ').map((x,i)=>`<span style="color:rgba(255,255,255,${.45+.55*cl((t-s[3][i]+.04)/.1)})">${E(x)}</span>`).join(' ')}else sub.innerHTML='';
+ fl.style.opacity=S.zharq?.4*(1-cl(u/.17)):0;return new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)))};
+window.ok=1;
+</script>

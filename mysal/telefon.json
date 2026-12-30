@@ -1,0 +1,27 @@
+{
+ "turi": "matin",
+ "tema": "telefon",
+ "tus": "#FF4D8D",
+ "ekrandar": {
+  "basty": {"turi": "basty", "bas": "Код", "stiker": "robot", "taqyryp": "Сәлем, әлем", "batyrma": "Репозиторий қосу", "jazu": "Тапсырманы жаз…"},
+  "github": {"turi": "bet", "bas": "Репозиторий қосу", "stiker": "papka", "taqyryp": "Репозиторийіңді\nқос", "matin": "Claude-қа қосу үшін GitHub қосымшасын орнат", "batyrma": "Репозиторий қосу"},
+  "chat": {"turi": "chat", "bas": "Рилс монтажы", "asty": "kundyz-reels", "habarlar": [["men", "Мына видеоны монтажда: үзілістерді қиып, субтитр қос 🎬"], ["ol", "Видеоны жүктеп жатырмын…"], ["ol", "Дайын! Үзілістер қиылды, субтитр қосылды."]]},
+  "pikir": {"turi": "pikir", "stiker": "robot", "pikirler": [["1-адам", "КЛАУД 🙏"], ["2-адам", "КЛАУД 🔥"]], "jazu": "КЛАУД"}
+ },
+ "sahnalar": [
+  {"korinis": "artqy", "matin": "тек қана\n[ноутбукпен] бе?", "oqu": "Бәрі Клодта монтаж жасау тек ноутбукпен болады дейді.", "sub": "Бәрі Claude-та монтаж жасау тек ноутбукпен болады дейді.", "stiker": "noutbuk", "syzu": true, "uzaqtygy": 3.6},
+  {"korinis": "qyry", "ekran": "basty", "matin": "енді [телефонмен]", "oqu": "Бірақ енді мұны телефоннан-ақ жасай аласың.", "uzaqtygy": 2.9},
+  {"korinis": "karusel", "ekrandar": ["basty", "github", "chat", "pikir"], "matin": "қазір [көрсетемін]", "oqu": "Қалай екенін қазір көрсетемін.", "uzaqtygy": 2.1},
+  {"korinis": "ekran", "ekran": "basty", "usti": "1-қадам · қосымша", "matin": "[Claude Code]\nашасың", "oqu": "Қосымшадан Клод Код ашасың.", "sub": "Қосымшадан Claude Code ашасың.", "uzaqtygy": 2.2},
+  {"korinis": "jaqyn", "ekran": "basty", "belgi": "[Репозиторий қосу] батырмасын бас", "oqu": "Репозиторий қосу батырмасын бас.", "uzaqtygy": 2.4},
+  {"korinis": "ekran", "ekran": "github", "usti": "2-қадам · папка", "matin": "[GitHub] қосасың", "oqu": "ГитХаб папкаңды қосасың.", "sub": "GitHub папкаңды қосасың.", "uzaqtygy": 1.9},
+  {"korinis": "suraq", "matin": "[қиын] көріне ме?", "oqu": "Қиын сияқты көріне ме?", "uzaqtygy": 1.6},
+  {"korinis": "qadamdar", "matin": "бірақ [қорықпа]", "oqu": "Бар-жоғы бірнеше қадам.", "uzaqtygy": 2, "qadamdar": [["telefon", "Қосымша", "Claude Code"], ["papka", "GitHub", "папка"], ["bult", "Сілтеме", "Google Drive"], ["kamera", "Рилс", "дайын"]]},
+  {"korinis": "enkish", "ekran": "chat", "usti": "3-қадам · тапсырма", "matin": "[монтажда] деп жаз", "oqu": "Видеоның сілтемесін тастап, «монтажда» деп жазасың.", "uzaqtygy": 3.4},
+  {"korinis": "tizim", "usti": "Бұлт өзі монтаждайды", "matin": "үзілістер [қиылды]", "oqu": "Клод үзілістерді қиып, субтитрді өзі қосады.", "sub": "Claude үзілістерді қиып, субтитрді өзі қосады.", "uzaqtygy": 3.3, "tizim": {"ikonka": "qaishy", "bas": "монтаж", "asty": "бұлтта", "joldar": [["үзілістер", "қиылды"], ["субтитр", "қосылды"], ["өлшемі", "9:16"], ["сапасы", "1080p"]], "jolaq": true}},
+  {"korinis": "ekran", "ekran": "chat", "matin": "рилс [дайын]", "oqu": "Бірнеше минутта рилс дайын.", "uzaqtygy": 2.1, "zharq": true},
+  {"korinis": "ekran", "ekran": "chat", "matin": "кофеңді ішіп\n[үлгермейсің]", "oqu": "Кофеңді де ішіп үлгермейсің.", "stiker": "kofe", "uzaqtygy": 1.8},
+  {"korinis": "ekran", "ekran": "pikir", "usti": "пікірде", "matin": "[«КЛАУД»] деп жаз", "oqu": "Толық нұсқаулық керек пе? Пікірге «Клауд» деп жаз.", "sub": "Толық нұсқаулық керек пе? Пікірге «КЛАУД» деп жаз.", "uzaqtygy": 4.6}
+ ],
+ "oblozhka": {"matin": "рилсті\n[телефонмен] жаса", "sahna": 11}
+}
