@@ -1195,7 +1195,10 @@ def cmd_kadr(a):
         draft = os.path.join(tmp, "d.mp4")
         dur = build(plan, draft, preview=True)
         if plan.get("turi") == "matin":
-            times = [sc["_e"] - 0.15 for sc in plan["sahnalar"]]
+            # келесі сахна эффектпен ауысса, кадр ауысу басталғанға дейін алынады, әйтпесе жазу оқылмайды
+            sc = plan["sahnalar"]
+            times = [max((x["_s"] + x["_e"]) / 2, x["_e"] - (0.6 if y.get("otu") else 0.15))
+                     for x, y in zip(sc, sc[1:] + [{}])]
         else:
             times = [(i + 0.5) * dur / 8 for i in range(6)]
             times += [min(dur - 0.1, (j["s"] + j["e"]) / 2) for j in plan.get("jazu", []) + plan.get("art", [])]
