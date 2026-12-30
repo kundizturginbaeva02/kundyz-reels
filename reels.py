@@ -25,6 +25,7 @@ import sys
 import tempfile
 import threading
 import time
+import urllib.error
 import urllib.request
 import wave
 import zipfile
@@ -49,8 +50,9 @@ D3_ZAT = ("noutbuk", "telefon", "eki_telefon", "habar", "video", "pikir", "batyr
           "kundyz", "robot", "zymyran", "magnit", "voronka", "portal", "syilyq", "megafon", "laik", "galamshar", "domino",
           "almaz", "kubok", "lampa", "nlo", "saat", "mikrofon", "shar", "qulyp", "teledidar", "kamera")
 D3_FON = ("jasyl", "qara", "sary", "qyzyl", "kok", "aq", "kulgin")
-SUB_STYLES = ("qarapaiym", "plashka", "neon", "sozben", "zhumsaq")
+SUB_STYLES = ("qarapaiym", "plashka", "neon", "sozben", "zhumsaq", "laim", "aynek")
 GOLD = "#E9BE62"
+LAIM = "#C8FF2E"
 
 STYLE = {
     "ekpin": "#19D3B0", "qoyu": "#101820", "ashyq": "#FFFFFF",
@@ -82,6 +84,14 @@ def unpack_3d():
     if os.path.exists(z) and not os.path.exists(os.path.join(D3, "sahna.html")):
         with zipfile.ZipFile(z) as f:
             f.extractall(BASE)
+
+
+def bezeu():
+    """Иконка, терминал, батырма, тег және бетті тексеру: ush_d/bezeu.py."""
+    if D3 not in sys.path:
+        sys.path.insert(0, D3)
+    import bezeu as m
+    return m
 
 
 def run(cmd, **kw):
@@ -454,7 +464,7 @@ def styled_words(g, i, s, e, size, y, st):
         ww = text_width(w["t"], size)
         cx, on = x + ww / 2, j == i or w.get("a")
         x += ww + text_width(" ", size)
-        if kind == "sozben" and j > i:          # сөз айтылғанда ғана шығады
+        if kind in ("sozben", "aynek") and j > i:          # сөз айтылғанда ғана шығады
             continue
         col, tags = st["ashyq"], "\\bord7\\3c%s\\shad3" % ass_color(st["qoyu"])
         if kind == "plashka" and on:
@@ -462,6 +472,17 @@ def styled_words(g, i, s, e, size, y, st):
             ev.append((3, s, e, "{\\an7\\p1\\bord0\\shad0\\1c%s\\pos(%d,%d)}%s" % (
                 ass_color(st["ekpin"]), cx - bw / 2, y - bh / 2, round_rect(bw, bh, 20))))
             col, tags = readable_on(st["ekpin"]), "\\bord0\\shad0"
+        elif kind == "laim" and on:             # қисық жапсырма, астында ақ қабаты
+            bw, bh = ww + 40, size * 1.24
+            for lay, col, off in ((2, "#FFFFFF", 9), (3, LAIM, 0)):
+                ev.append((lay, s, e, "{\\an5\\p1\\bord0\\shad0\\1c%s\\frz2.5\\pos(%d,%d)}%s" % (
+                    ass_color(col), cx + off, y + off, round_rect(bw, bh, 12))))
+            col, tags = "#101820", "\\bord0\\shad0\\frz2.5"
+        elif kind == "aynek" and on:            # мөлдір плашка, жіңішке ақ жиек
+            bw, bh = ww + 40, size * 1.3
+            ev.append((3, s, e, "{\\an5\\p1\\bord3\\3c&HFFFFFF&\\3a&H50&\\shad0\\1c%s\\1a&H60&\\pos(%d,%d)%s}%s" % (
+                ass_color(st["ekpin"]), cx, y, "\\fad(90,0)" if j == i else "", round_rect(bw, bh, 26))))
+            col, tags = "#FFFFFF", "\\bord3\\3c&H000000&\\3a&H80&\\blur3\\shad0"
         elif kind == "neon" and on:
             ev.append((3, s, e, "{\\an5\\pos(%d,%d)\\fs%d\\1c%s\\bord14\\3c%s\\blur16\\shad0}%s" % (
                 cx, y, ass_size(size), ass_color(st["ekpin"]), ass_color(st["ekpin"]), esc(w["t"]))))
@@ -472,7 +493,7 @@ def styled_words(g, i, s, e, size, y, st):
         elif on:
             col = st["ekpin"]
         place = "\\pos(%d,%d)" % (cx, y)
-        if kind == "sozben" and j == i:
+        if kind in ("sozben", "aynek") and j == i:
             place = "\\move(%d,%d,%d,%d,0,130)\\fad(90,0)" % (cx, y + 30, cx, y)
         ev.append((4, s, e, "{\\an5%s\\fs%d\\1c%s%s}%s" % (place, ass_size(size), ass_color(col), tags, esc(w["t"]))))
     return ev
@@ -523,6 +544,8 @@ def overlay_events(plan, st, dur):
     c = plan.get("shaqyru") or {}
     if c.get("matin"):
         ev += plaque(c["matin"], max(0, dur - c.get("uzaqtygy", 3)), dur, H * 0.56, st, 74, True)
+    if c.get("batyrma"):
+        ev += bezeu().batyrma(sys.modules[__name__], c["batyrma"], max(0, dur - c.get("uzaqtygy", 3)), dur, st)
     if st["instagram"]:
         ev.append((2, 0, dur, "{\\an5\\pos(%d,%d)\\fs%d\\1a&H50&\\bord2\\3a&H90&\\3c&H000000&}%s" % (
             W / 2, H * 0.115, ass_size(32), esc("@" + st["instagram"].lstrip("@")))))
@@ -582,9 +605,11 @@ def audio_graph(plan, st, dur, base_label, inputs, tmp):
         marks = [("swish", j["s"]) for j in plan.get("jazu", [])]
         if plan.get("turi") == "matin":
             marks += [("swish", sc["_s"]) for sc in plan["sahnalar"][1:] if sc.get("tema", plan.get("tema")) == "3d"]
+            marks += [("swish", sc["_s"] + 0.15) for sc in plan["sahnalar"] if bezeu().bar(sc)]
+            marks += [("ding", sc["_s"] + 0.35) for sc in plan["sahnalar"] if sc.get("batyrma")]
         marks += effekt.belgiler(plan)
         c = plan.get("shaqyru") or {}
-        if c.get("matin"):
+        if c.get("matin") or c.get("batyrma"):
             marks.append(("ding", max(0, dur - c.get("uzaqtygy", 3))))
         for n, (kind, t) in enumerate(marks):
             p = os.path.join(tmp, kind + ".wav")
@@ -670,7 +695,7 @@ def theme_look(theme, st):
     }[theme]
 
 
-def background(theme, idx, st, path):
+def background(theme, idx, st, path, orta=0.45):
     import random
     from PIL import Image, ImageDraw, ImageFilter
     base, fg, acc = theme_look(theme, st)
@@ -719,23 +744,25 @@ def background(theme, idx, st, path):
             img.paste(sh, (x + 8, y + 14), sh)
             img.paste(piece, (x, y), piece)
         # Жазу тұратын қағаз
-        paper = Image.new("RGBA", (W - 60, 960), (0, 0, 0, 0))
+        paper = Image.new("RGBA", (W - 60, 960 if orta == 0.45 else 700), (0, 0, 0, 0))
         pw, ph = paper.size
-        edge = [(20 + (pw - 40) * i / 30, rnd.randrange(8, 30)) for i in range(31)]
-        edge += [(20 + (pw - 40) * i / 30, ph - rnd.randrange(8, 30)) for i in range(30, -1, -1)]
+        edge = [(20 + (pw - 40) * i / 30, rnd.randrange(34, 56)) for i in range(31)]
+        edge += [(20 + (pw - 40) * i / 30, ph - rnd.randrange(34, 56)) for i in range(30, -1, -1)]
         ImageDraw.Draw(paper).polygon(edge, fill=rgb("#FBF6EA") + (255,))
         paper = paper.rotate([-1.6, 1.4][idx % 2], resample=Image.BICUBIC)
         sh = Image.new("RGBA", paper.size, (0, 0, 0, 0))
         sh.putalpha(paper.getchannel("A").point(lambda v: v * 0.45).filter(ImageFilter.GaussianBlur(14)))
-        y = int(H * 0.45 - 480)
+        y = int(H * orta - ph / 2)
         img.paste(sh, (38, y + 20), sh)
         img.paste(paper, (30, y), paper)
     elif theme == "mult":
         d.ellipse([W * 0.62, 250, W * 0.62 + 300, 550], fill=rgb("#FFC24B"))
         d.ellipse([-300, H - 640, W * 0.75, H + 500], fill=rgb("#9CCB86"))
         d.ellipse([W * 0.35, H - 560, W + 420, H + 500], fill=rgb("#7DB86C"))
-        d.rounded_rectangle([60, H * 0.45 - 370, W - 60, H * 0.45 + 330], 70, fill=rgb("#FFFFFF"))
-        d.polygon([(W / 2 - 60, H * 0.45 + 322), (W / 2 + 60, H * 0.45 + 322), (W / 2, H * 0.45 + 420)],
+        up = 370 if orta == 0.45 else 290
+        low = up - 40
+        d.rounded_rectangle([60, H * orta - up, W - 60, H * orta + low], 70, fill=rgb("#FFFFFF"))
+        d.polygon([(W / 2 - 60, H * orta + low - 8), (W / 2 + 60, H * orta + low - 8), (W / 2, H * orta + low + 90)],
                   fill=rgb("#FFFFFF"))
     img.save(path)
     return fg
@@ -793,8 +820,10 @@ def mascot(path, talking, blink=False):
     im.resize((560, 640), Image.LANCZOS).save(path)
 
 
-def scene_events(sc, s, e, fg, st, theme):
+def scene_events(sc, s, e, fg, st, theme, orta=0.45):
     box = {"kollazh": (104, 5), "mult": (92, 5), "altyn": (108, 6)}.get(theme, (118, 7))
+    if orta != 0.45:
+        box = (min(100, box[0]), 4)
     size, lines = fit(sc["matin"], box[0], W - (240 if theme in ("kollazh", "mult", "altyn") else 170), box[1])
     marks = {re.sub(r"\W", "", m).lower() for m in sc.get("ekpin_soz", [])}
     words = [w for ln in lines for w in ln.split()]
@@ -802,7 +831,7 @@ def scene_events(sc, s, e, fg, st, theme):
     ev, k = [], 0
     accent = theme_look(theme, st)[2]
     for i, ln in enumerate(lines):
-        y = H * 0.45 + (i - (len(lines) - 1) / 2) * size * 1.24
+        y = H * orta + (i - (len(lines) - 1) / 2) * size * 1.24
         x = W / 2 - text_width(ln, size) / 2
         for w in ln.split():
             ww = text_width(w, size)
@@ -968,6 +997,8 @@ def build(plan, out, preview=False, max_mb=None):
             for i, sc in enumerate(scenes):
                 th = sc.get("tema", theme)
                 n = max(1, int(round(sc["_e"] * FPS)) - int(round(sc["_s"] * FPS)))
+                if sc.get("batyrma"):
+                    events += bezeu().batyrma(sys.modules[__name__], sc["batyrma"], sc["_s"], sc["_e"], st, th)
                 if plan.get("subtitr", th == "3d"):
                     events += oqu_events(sc, st)
                 if i in clips and not preview:
@@ -979,10 +1010,12 @@ def build(plan, out, preview=False, max_mb=None):
                     from PIL import Image
                     Image.open(clips[i]).resize((W, H)).save(bg)
                 else:
-                    fg = background(th, i, st, bg)
-                    if sc.get("ulken"):
+                    orta = bezeu().MATIN if bezeu().bar(sc) else 0.45
+                    fg = background(th, i, st, bg, orta)
+                    if sc.get("ulken") and orta == 0.45:
                         outline_word(bg, str(sc["ulken"]), st)
-                    events += scene_events(sc, sc["_s"], sc["_e"], fg, st, th)
+                    events += scene_events(sc, sc["_s"], sc["_e"], fg, st, th, orta)
+                    events += bezeu().sahna(sys.modules[__name__], sc, sc["_s"], sc["_e"], st, th)
                 inputs += ["-loop", "1", "-framerate", str(FPS), "-t", "%.4f" % (n / FPS), "-i", bg]
                 vparts.append("[%d:v]fps=%d,setsar=1,scale=out_color_matrix=bt709:out_range=tv,format=yuv420p,setpts=PTS-STARTPTS[s%d]" % (i, FPS, i))
             dur = t
@@ -1116,6 +1149,10 @@ def cmd_render(a):
     print("дайын: %s (%.1f с, %.1f МБ)" % (out, dur, os.path.getsize(out) / 1e6))
 
 
+# Бетті іздегенде бұл қабаттар салынбайды
+KADR_JOQ = ("sozder", "jazu", "art", "zat3d", "shaqyru", "effekt", "muzyka")
+
+
 def cmd_kadr(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
@@ -1130,6 +1167,13 @@ def cmd_kadr(a):
             times = [(i + 0.5) * dur / 8 for i in range(6)]
             times += [min(dur - 0.1, (j["s"] + j["e"]) / 2) for j in plan.get("jazu", []) + plan.get("art", [])]
             times.append(dur - 0.5)
+        warn = []
+        if plan.get("turi") != "matin":
+            clean, st = os.path.join(tmp, "c.mp4"), load_style(plan)
+            build({**{k: v for k, v in plan.items() if k not in KADR_JOQ}, "stil": {
+                **plan.get("stil", {}), "progress": False, "instagram": "", "dybys_effekt": False}}, clean, preview=True)
+            warn = bezeu().tekser(sys.modules[__name__], clean, plan, st, dur)
+            times += [t for t, _ in warn or []]
         times += [(x["s"] + x["e"]) / 2 for x in effekt.tizim(plan)]
         times += [min(float(z.get("e", z["s"] + 2.5)), dur) - 0.4 for z in plan.get("zat3d", [])]
         times = sorted({round(min(max(0, t), dur - 0.1), 2) for t in times})[:24]
@@ -1144,10 +1188,20 @@ def cmd_kadr(a):
             run(["ffmpeg", "-y", "-v", "error", "-ss", "%.2f" % t, "-i", draft, "-frames:v", "1", p])
             x, y = pad + i % cols * (cw + pad), pad + i // cols * (ch + 44 + pad)
             sheet.paste(Image.open(p).resize((cw, ch)), (x, y))
-            d.text((x, y + ch + 8), "%.1f с" % t, font=f, fill="#101820")
+            bad = any(abs(t - q) < 0.26 for q, _ in warn or [])
+            if bad:
+                d.rectangle([x - 6, y - 6, x + cw + 5, y + ch + 5], outline="#E5252A", width=6)
+            d.text((x, y + ch + 8), "%.1f с%s" % (t, "  БЕТТЕ ЖАЗУ" if bad else ""), font=f,
+                   fill="#E5252A" if bad else "#101820")
         out = os.path.join(OUT, plan["_name"] + "_kadr.jpg")
         sheet.save(out, quality=90)
         print("раскадровка: " + out)
+        if warn is None:
+            print("ескерту: бет табылмады, жазудың бетке тимейтінін көзбен тексеріңіз")
+        for t, m in warn or []:
+            print("ТҮЗЕТУ КЕРЕК, %.1f с: %s" % (t, m))
+        if warn == [] and plan.get("turi") != "matin":
+            print("✓ жазу бетті жаппайды")
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
@@ -1223,6 +1277,10 @@ def cmd_oblozhka(a):
             b.setup(cfg, cfg.get("stiker", W), H)
             with open(out, "wb") as f:
                 f.write(b.frame(2.6))
+        if ob.get("teg"):
+            img = Image.open(out).convert("RGB")
+            bezeu().teg(sys.modules[__name__], img, ob["teg"], st)
+            img.save(out, quality=93)
         print("обложка: " + out)
         return
     if plan.get("turi") == "matin":
@@ -1262,6 +1320,8 @@ def cmd_oblozhka(a):
             os.remove(m)
     x0 = 130 if framed else 75
     d.rounded_rectangle([x0, y - 46, x0 + 160, y - 30], 8, fill=acc)
+    if ob.get("teg"):
+        bezeu().teg(sys.modules[__name__], img, ob["teg"], st, x0, y - 160)
     for ln in lines:
         d.text((x0, y), ln, font=f, fill=fg)
         y += int(size * 1.18)
@@ -1279,8 +1339,30 @@ def voice_model():
     return model
 
 
+def eleven(path, body=None):
+    """ElevenLabs сұранысы. Кілт тек ELEVENLABS_API_KEY айнымалысынан алынады, файлға жазылмайды."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip() or die(
+        "ElevenLabs кілті жоқ. Оны сессия ортасының баптауына ELEVENLABS_API_KEY деген атпен қосыңыз")
+    rq = urllib.request.Request("https://api.elevenlabs.io/v1/" + path, headers={
+        "xi-api-key": key, "Content-Type": "application/json"},
+        data=json.dumps(body).encode("utf-8") if body is not None else None)
+    try:
+        with urllib.request.urlopen(rq, timeout=180) as f:
+            return f.read()
+    except urllib.error.HTTPError as e:
+        why = {401: "кілт қате не рұқсаты жетпейді", 402: "жазылым не қаражат жетпейді", 404: "мұндай дауыс жоқ",
+               429: "лимит таусылды не сұраныс тым көп"}.get(e.code, "")
+        die("ElevenLabs %d: %s %s" % (e.code, why, e.read().decode("utf-8", "replace")[:300]))
+    except OSError as e:
+        die("ElevenLabs-қа қосыла алмады, желіге рұқсатты (толық) тексеріңіз: %s" % e)
+
+
 def cmd_dauystar(a):
     """Әр дауыспен қысқа үлгі жазады."""
+    if a.elevenlabs:
+        for v in json.loads(eleven("voices"))["voices"]:
+            print("%s: %s (%s) %s" % (v["voice_id"], v["name"], v.get("category", ""), v.get("preview_url") or ""))
+        return
     model = voice_model()
     with open(model + ".json", encoding="utf-8") as f:
         names = json.load(f).get("speaker_id_map") or {"0": 0}
@@ -1296,9 +1378,10 @@ def cmd_dauys(a):
     plan = load_plan(a.jospar)
     if plan.get("turi") != "matin":
         die("dauys командасы тек «matin» түріне арналған")
-    model = voice_model()
+    el = plan.get("elevenlabs")
+    model = None if el else voice_model()
     for i, sc in enumerate(plan["sahnalar"]):
-        name = "%s_dauys%d.wav" % (plan["_name"], i + 1)
+        name = "%s_dauys%d.%s" % (plan["_name"], i + 1, "mp3" if el else "wav")
         path = os.path.join(plan["_dir"], name)
         text = sc.get("oqu") or sc["matin"].replace("\n", " ")
         cmd = [sys.executable, "-m", "piper", "-m", model, "-f", path]
@@ -1306,7 +1389,17 @@ def cmd_dauys(a):
             cmd += ["-s", str(plan["dauys_nomiri"])]
         if plan.get("dauys_jyldam"):
             cmd += ["--length-scale", "%.3f" % (1 / float(plan["dauys_jyldam"]))]
-        run(cmd, input=text.encode("utf-8"))
+        if el:
+            data = eleven("text-to-speech/%s?output_format=mp3_44100_128" % el, {
+                "text": text, "model_id": plan.get("elevenlabs_model", "eleven_v3")})
+            with open(path, "wb") as f:
+                f.write(data)
+            if plan.get("dauys_jyldam"):
+                run(["ffmpeg", "-y", "-v", "error", "-i", path, "-af", "atempo=%.3f" % float(plan["dauys_jyldam"]),
+                     path + ".tmp.mp3"])
+                os.replace(path + ".tmp.mp3", path)
+        else:
+            run(cmd, input=text.encode("utf-8"))
         sc["dauys"] = name
         sc["uzaqtygy"] = round(probe(path)["dur"] + 0.45, 2)
         print("%d: %.1f с, %s" % (i + 1, sc["uzaqtygy"], text))
@@ -1344,6 +1437,7 @@ def main():
     sub.add_parser("tekseru").set_defaults(fn=cmd_tekseru)
     q = sub.add_parser("dauystar")
     q.add_argument("--matin", default="Сәлеметсіз бе! Бұл менің дауысымның үлгісі.")
+    q.add_argument("--elevenlabs", action="store_true", help="ElevenLabs аккаунтындағы дауыстар тізімі")
     q.set_defaults(fn=cmd_dauystar)
     q = sub.add_parser("pauza")
     q.add_argument("video")
