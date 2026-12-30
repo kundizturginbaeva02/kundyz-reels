@@ -1,0 +1,15 @@
+{
+ "turi": "matin", "tema": "altyn",
+ "sahnalar": [
+  {"tema": "altyn", "matin": "Телефонмен монтаж үйреніңіз", "ekpin_soz": ["монтаж"], "uzaqtygy": 3,
+   "kartochka": [{"ikonka": "telefon", "matin": "Телефон"}, {"ikonka": "video", "matin": "Видео"}, {"ikonka": "osu", "matin": "Өсу"}]},
+  {"tema": "tech", "matin": "Бір сөйлем жазасыз, қалғанын ИИ жасайды", "ekpin_soz": ["ИИ"], "uzaqtygy": 3.5,
+   "terminal": ["видеомды монтажда", "субтитр қосылды", "обложка дайын", "видео дайын ✓"]},
+  {"tema": "kollazh", "matin": "Клиент неге жазбайды?", "ekpin_soz": ["жазбайды"], "uzaqtygy": 3, "qiyndy": "ТАРГЕТ"},
+  {"tema": "kollazh", "matin": "Екі нәрсені тексеріңіз", "ekpin_soz": ["Екі"], "uzaqtygy": 3,
+   "kartochka": [{"ikonka": "adam", "matin": "Аудитория"}, {"ikonka": "habar", "matin": "Жауап"}]},
+  {"tema": "altyn", "matin": "Орын алу үшін басыңыз", "ekpin_soz": ["басыңыз"], "uzaqtygy": 3.5, "batyrma": "Толығырақ",
+   "kartochka": [{"ikonka": "almaz"}]}
+ ],
+ "oblozhka": {"matin": "Телефонмен монтаж", "teg": "1-бөлім"}
+}
