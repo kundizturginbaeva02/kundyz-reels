@@ -11,6 +11,7 @@
   render JOSPAR                   дайын видео
   oblozhka JOSPAR                 обложка суреті
   bet    VIDEO                    обложкаға лайық кадрларды көрсету
+  ulgi   VIDEO                    үлгі рилстің стилін талдау
 """
 import argparse
 import base64
@@ -1300,6 +1301,77 @@ def cmd_bet(a):
     print("кадрлар: " + out)
 
 
+def cmd_ulgi(a):
+    """Үлгі рилстің стилін талдайды: кадрлары уақытымен, кесілген жерлері, негізгі түстері, екпіні."""
+    import cv2
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFont
+    if not os.path.exists(a.video):
+        die("файл табылмады: " + a.video)
+    info, cap = probe(a.video), cv2.VideoCapture(a.video)
+    fps = cap.get(cv2.CAP_PROP_FPS) or 30
+    step, prev, cuts, pal, n = max(1, int(round(fps / 12))), None, [], [], 0
+    while True:
+        if not cap.grab():
+            break
+        if n % step == 0:
+            ok, fr = cap.retrieve()
+            if not ok:
+                break
+            sm = cv2.resize(fr, (48, 84), interpolation=cv2.INTER_AREA)
+            hs = cv2.calcHist([cv2.cvtColor(sm, cv2.COLOR_BGR2HSV)], [0, 1, 2], None, [8, 4, 6], [0, 180, 0, 256, 0, 256])
+            hs = cv2.normalize(hs, None, norm_type=cv2.NORM_L1)
+            if prev is not None and cv2.compareHist(prev, hs, cv2.HISTCMP_BHATTACHARYYA) > 0.42:
+                t = n / fps
+                if not cuts or t - cuts[-1] > 0.3:
+                    cuts.append(round(t, 2))
+            prev = hs
+            pal.append(sm.reshape(-1, 3)[::7])
+        n += 1
+    dur = n / fps
+    if not pal:
+        die("видеодан кадр алынбады")
+    px = np.concatenate(pal).astype(np.float32)[:, ::-1]
+    _, lab, cen = cv2.kmeans(px.copy(), 6, None, (cv2.TERM_CRITERIA_EPS + cv2.TERM_CRITERIA_MAX_ITER, 30, 1.0), 2, cv2.KMEANS_PP_CENTERS)
+    cnt = np.bincount(lab.ravel(), minlength=6)
+    cols = ["#%02X%02X%02X %d%%" % (*[int(v) for v in cen[i]], round(100 * cnt[i] / cnt.sum())) for i in np.argsort(-cnt)]
+    edge = [0.0] + cuts + [dur]
+    times = [(x + y) / 2 for x, y in zip(edge, edge[1:])]
+    if len(times) < 20:
+        times += [dur * (k + 0.5) / 24 for k in range(24)]
+    times = sorted(times)
+    times = [t for i, t in enumerate(times) if i == 0 or t - times[i - 1] > 0.2]
+    if len(times) > 40:
+        times = [times[int(i * len(times) / 40)] for i in range(40)]
+    os.makedirs(OUT, exist_ok=True)
+    base = os.path.join(OUT, os.path.splitext(os.path.basename(a.video))[0])
+    f = ImageFont.truetype(FONT, 24)
+    for part in range(0, len(times), 10):
+        got = []
+        for t in times[part:part + 10]:
+            cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000)
+            ok, fr = cap.read()
+            if ok:
+                got.append((t, Image.fromarray(cv2.cvtColor(fr, cv2.COLOR_BGR2RGB))))
+        if not got:
+            continue
+        cw = 360
+        ch = int(cw * got[0][1].height / got[0][1].width)
+        sheet = Image.new("RGB", (5 * (cw + 12) + 12, math.ceil(len(got) / 5) * (ch + 48) + 12), "#FFFFFF")
+        d = ImageDraw.Draw(sheet)
+        for i, (t, im) in enumerate(got):
+            x, y = 12 + i % 5 * (cw + 12), 12 + i // 5 * (ch + 48)
+            sheet.paste(im.resize((cw, ch)), (x, y))
+            d.text((x, y + ch + 8), "%.1f с" % t, font=f, fill="#101820")
+        out = "%s_ulgi%d.jpg" % (base, part // 10 + 1)
+        sheet.save(out, quality=90)
+        print("кадрлар: " + out)
+    cap.release()
+    print("ұзақтығы: %.1f с, дыбысы: %s" % (dur, "бар" if info["audio"] else "жоқ"))
+    print("кесілген жерлері (%d, орташа %.1f с сайын): %s" % (len(cuts), dur / (len(cuts) + 1), ", ".join("%.1f" % c for c in cuts) or "жоқ"))
+    print("негізгі түстері: " + ", ".join(cols))
+
+
 def cmd_oblozhka(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
@@ -1502,6 +1574,9 @@ def main():
     q = sub.add_parser("bet")
     q.add_argument("video")
     q.set_defaults(fn=cmd_bet)
+    q = sub.add_parser("ulgi")
+    q.add_argument("video")
+    q.set_defaults(fn=cmd_ulgi)
     a = p.parse_args()
     unpack_3d()
     fetch(FONT_URL, FONT, "шрифт")
