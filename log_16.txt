@@ -1,0 +1,405 @@
+Time: 00:42.89 (Saving: 00:00.21)
+
+FRAME suraq 0 42.9
+Time: 00:42.49 (Saving: 00:00.11)
+
+FRAME suraq 1 42.5
+Time: 00:42.21 (Saving: 00:00.11)
+
+FRAME suraq 2 42.2
+Time: 00:42.61 (Saving: 00:00.11)
+
+FRAME suraq 3 42.6
+Time: 00:42.67 (Saving: 00:00.11)
+
+FRAME suraq 4 42.7
+Time: 00:42.56 (Saving: 00:00.11)
+
+FRAME suraq 5 42.6
+Time: 00:42.67 (Saving: 00:00.10)
+
+FRAME suraq 6 42.7
+Time: 00:44.26 (Saving: 00:00.10)
+
+FRAME suraq 7 44.3
+Time: 00:44.81 (Saving: 00:00.10)
+
+FRAME suraq 8 44.8
+Time: 00:44.93 (Saving: 00:00.11)
+
+FRAME suraq 9 44.9
+Time: 00:44.84 (Saving: 00:00.10)
+
+FRAME suraq 10 44.9
+Time: 00:45.06 (Saving: 00:00.10)
+
+FRAME suraq 11 45.1
+Time: 00:45.04 (Saving: 00:00.10)
+
+FRAME suraq 12 45.1
+Time: 00:44.72 (Saving: 00:00.11)
+
+FRAME suraq 13 44.7
+Time: 00:44.43 (Saving: 00:00.10)
+
+FRAME suraq 14 44.4
+Time: 00:44.80 (Saving: 00:00.10)
+
+FRAME suraq 15 44.8
+Time: 00:44.97 (Saving: 00:00.10)
+
+FRAME suraq 16 45.0
+Time: 00:44.89 (Saving: 00:00.14)
+
+FRAME suraq 17 44.9
+Time: 00:45.26 (Saving: 00:00.10)
+
+FRAME suraq 18 45.3
+Time: 00:45.62 (Saving: 00:00.10)
+
+FRAME suraq 19 45.6
+Time: 00:45.93 (Saving: 00:00.10)
+
+FRAME suraq 20 45.9
+Time: 00:46.05 (Saving: 00:00.10)
+
+FRAME suraq 21 46.1
+Time: 00:46.08 (Saving: 00:00.10)
+
+FRAME suraq 22 46.1
+Time: 00:46.60 (Saving: 00:00.10)
+
+FRAME suraq 23 46.6
+Time: 00:46.63 (Saving: 00:00.10)
+
+FRAME suraq 24 46.6
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME suraq 25 46.3
+Time: 00:46.02 (Saving: 00:00.10)
+
+FRAME suraq 26 46.0
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME suraq 27 46.2
+Time: 00:46.67 (Saving: 00:00.10)
+
+FRAME suraq 28 46.7
+Time: 00:46.59 (Saving: 00:00.10)
+
+FRAME suraq 29 46.6
+Time: 00:46.16 (Saving: 00:00.10)
+
+FRAME suraq 30 46.2
+Time: 00:46.15 (Saving: 00:00.10)
+
+FRAME suraq 31 46.2
+Time: 00:46.68 (Saving: 00:00.10)
+
+FRAME suraq 32 46.7
+Time: 00:46.71 (Saving: 00:00.10)
+
+FRAME suraq 33 46.7
+Time: 00:46.55 (Saving: 00:00.10)
+
+FRAME suraq 34 46.6
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME suraq 35 46.5
+Time: 00:46.72 (Saving: 00:00.10)
+
+FRAME suraq 36 46.7
+Time: 00:46.42 (Saving: 00:00.10)
+
+FRAME suraq 37 46.4
+Time: 00:46.33 (Saving: 00:00.10)
+
+FRAME suraq 38 46.3
+Time: 00:46.15 (Saving: 00:00.14)
+
+FRAME suraq 39 46.2
+Time: 00:46.23 (Saving: 00:00.10)
+
+FRAME suraq 40 46.2
+Time: 00:46.35 (Saving: 00:00.11)
+
+FRAME suraq 41 46.4
+Time: 00:46.34 (Saving: 00:00.10)
+
+FRAME suraq 42 46.4
+Time: 00:46.13 (Saving: 00:00.10)
+
+FRAME suraq 43 46.1
+Time: 00:46.11 (Saving: 00:00.10)
+
+FRAME suraq 44 46.1
+Time: 00:46.31 (Saving: 00:00.10)
+
+FRAME suraq 45 46.3
+Time: 00:46.36 (Saving: 00:00.10)
+
+FRAME suraq 46 46.4
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME suraq 47 46.2
+Time: 00:46.01 (Saving: 00:00.10)
+
+FRAME suraq 48 46.0
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME suraq 49 46.3
+Time: 00:46.33 (Saving: 00:00.10)
+
+FRAME suraq 50 46.3
+Time: 00:46.23 (Saving: 00:00.10)
+
+FRAME suraq 51 46.2
+Time: 00:46.10 (Saving: 00:00.11)
+
+FRAME suraq 52 46.1
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME suraq 53 45.9
+Time: 00:45.82 (Saving: 00:00.10)
+
+FRAME suraq 54 45.8
+Time: 00:45.83 (Saving: 00:00.10)
+
+FRAME suraq 55 45.8
+Time: 00:45.57 (Saving: 00:00.10)
+
+FRAME suraq 56 45.6
+Time: 00:45.54 (Saving: 00:00.10)
+
+FRAME suraq 57 45.5
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME suraq 58 45.9
+Time: 00:45.81 (Saving: 00:00.10)
+
+FRAME suraq 59 45.8
+Time: 00:45.64 (Saving: 00:00.10)
+
+FRAME suraq 60 45.7
+Time: 00:45.62 (Saving: 00:00.10)
+
+FRAME suraq 61 45.6
+Time: 00:45.86 (Saving: 00:00.10)
+
+FRAME suraq 62 45.9
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME suraq 63 46.2
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME suraq 64 45.9
+Time: 00:45.63 (Saving: 00:00.10)
+
+FRAME suraq 65 45.6
+Time: 00:45.95 (Saving: 00:00.10)
+
+FRAME suraq 66 46.0
+Time: 00:45.95 (Saving: 00:00.10)
+
+FRAME suraq 67 46.0
+Time: 00:46.06 (Saving: 00:00.10)
+
+FRAME suraq 68 46.1
+Time: 00:45.86 (Saving: 00:00.11)
+
+FRAME suraq 69 45.9
+Time: 00:45.96 (Saving: 00:00.10)
+
+FRAME suraq 70 46.0
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME suraq 71 46.2
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME suraq 72 46.3
+Time: 00:46.07 (Saving: 00:00.10)
+
+FRAME suraq 73 46.1
+Time: 00:46.25 (Saving: 00:00.10)
+
+FRAME suraq 74 46.3
+Time: 00:46.32 (Saving: 00:00.10)
+
+FRAME suraq 75 46.3
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME suraq 76 46.3
+Time: 00:46.21 (Saving: 00:00.10)
+
+FRAME suraq 77 46.2
+Time: 00:46.04 (Saving: 00:00.10)
+
+FRAME suraq 78 46.0
+Time: 00:46.32 (Saving: 00:00.10)
+
+FRAME suraq 79 46.3
+Time: 00:46.52 (Saving: 00:00.10)
+
+FRAME suraq 80 46.5
+Time: 00:46.27 (Saving: 00:00.10)
+
+FRAME suraq 81 46.3
+Time: 00:46.07 (Saving: 00:00.11)
+
+FRAME suraq 82 46.1
+Time: 00:45.98 (Saving: 00:00.10)
+
+FRAME suraq 83 46.0
+Time: 00:46.27 (Saving: 00:00.10)
+
+FRAME suraq 84 46.3
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME suraq 85 46.3
+Time: 00:45.92 (Saving: 00:00.10)
+
+FRAME suraq 86 45.9
+Time: 00:45.83 (Saving: 00:00.10)
+
+FRAME suraq 87 45.8
+Time: 00:46.10 (Saving: 00:00.10)
+
+FRAME suraq 88 46.1
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME suraq 89 46.3
+Time: 00:45.98 (Saving: 00:00.10)
+
+FRAME suraq 90 46.0
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME suraq 91 45.9
+Time: 00:46.39 (Saving: 00:00.10)
+
+FRAME suraq 92 46.4
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME suraq 93 46.3
+Time: 00:46.37 (Saving: 00:00.10)
+
+FRAME suraq 94 46.4
+Time: 00:46.19 (Saving: 00:00.11)
+
+FRAME suraq 95 46.2
+Time: 00:46.14 (Saving: 00:00.10)
+
+FRAME suraq 96 46.2
+Time: 00:46.48 (Saving: 00:00.10)
+
+FRAME suraq 97 46.5
+Time: 00:46.38 (Saving: 00:00.10)
+
+FRAME suraq 98 46.4
+Time: 00:45.91 (Saving: 00:00.10)
+
+FRAME suraq 99 45.9
+Time: 00:45.68 (Saving: 00:00.10)
+
+FRAME suraq 100 45.7
+Time: 00:45.93 (Saving: 00:00.10)
+
+FRAME suraq 101 45.9
+Time: 00:46.05 (Saving: 00:00.10)
+
+FRAME suraq 102 46.1
+Time: 00:45.83 (Saving: 00:00.10)
+
+FRAME suraq 103 45.8
+Time: 00:45.56 (Saving: 00:00.10)
+
+FRAME suraq 104 45.6
+Time: 00:46.02 (Saving: 00:00.10)
+
+FRAME suraq 105 46.0
+Time: 00:46.06 (Saving: 00:00.10)
+
+FRAME suraq 106 46.1
+Time: 00:46.06 (Saving: 00:00.10)
+
+FRAME suraq 107 46.1
+Time: 00:45.81 (Saving: 00:00.10)
+
+FRAME suraq 108 45.8
+Time: 00:46.19 (Saving: 00:00.10)
+
+FRAME suraq 109 46.2
+Time: 00:46.08 (Saving: 00:00.10)
+
+FRAME suraq 110 46.1
+Time: 00:46.24 (Saving: 00:00.10)
+
+FRAME suraq 111 46.3
+Time: 00:46.07 (Saving: 00:00.10)
+
+FRAME suraq 112 46.1
+Time: 00:45.82 (Saving: 00:00.10)
+
+FRAME suraq 113 45.8
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME suraq 114 46.2
+Time: 00:46.15 (Saving: 00:00.10)
+
+FRAME suraq 115 46.2
+Time: 00:46.45 (Saving: 00:00.10)
+
+FRAME suraq 116 46.5
+Time: 00:46.37 (Saving: 00:00.10)
+
+FRAME suraq 117 46.4
+Time: 00:46.78 (Saving: 00:00.10)
+
+FRAME suraq 118 46.8
+Time: 00:46.45 (Saving: 00:00.10)
+
+FRAME suraq 119 46.5
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME suraq 120 46.5
+Time: 00:46.17 (Saving: 00:00.12)
+
+FRAME suraq 121 46.2
+Time: 00:46.02 (Saving: 00:00.10)
+
+FRAME suraq 122 46.0
+Time: 00:46.35 (Saving: 00:00.10)
+
+FRAME suraq 123 46.4
+Time: 00:46.31 (Saving: 00:00.10)
+
+FRAME suraq 124 46.3
+Time: 00:46.13 (Saving: 00:00.10)
+
+FRAME suraq 125 46.1
+Time: 00:46.01 (Saving: 00:00.10)
+
+FRAME suraq 126 46.0
+Time: 00:46.29 (Saving: 00:00.10)
+
+FRAME suraq 127 46.3
+Time: 00:46.34 (Saving: 00:00.10)
+
+FRAME suraq 128 46.4
+Time: 00:46.35 (Saving: 00:00.10)
+
+FRAME suraq 129 46.4
+Time: 00:46.10 (Saving: 00:00.10)
+
+FRAME suraq 130 46.1
+Time: 00:46.28 (Saving: 00:00.11)
+
+FRAME suraq 131 46.3
+Time: 00:46.29 (Saving: 00:00.10)
+
+FRAME suraq 132 46.3
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME suraq 133 46.3
+Time: 00:46.08 (Saving: 00:00.10)
+
+FRAME suraq 134 46.1

@@ -1,0 +1,405 @@
+Time: 00:21.73 (Saving: 00:00.13)
+
+FRAME telefon 0 21.8
+Time: 00:20.71 (Saving: 00:00.07)
+
+FRAME telefon 1 20.7
+Time: 00:21.04 (Saving: 00:00.07)
+
+FRAME telefon 2 21.1
+Time: 00:21.68 (Saving: 00:00.07)
+
+FRAME telefon 3 21.7
+Time: 00:21.05 (Saving: 00:00.06)
+
+FRAME telefon 4 21.1
+Time: 00:22.32 (Saving: 00:00.07)
+
+FRAME telefon 5 22.4
+Time: 00:22.50 (Saving: 00:00.07)
+
+FRAME telefon 6 22.5
+Time: 00:23.04 (Saving: 00:00.07)
+
+FRAME telefon 7 23.1
+Time: 00:23.83 (Saving: 00:00.07)
+
+FRAME telefon 8 23.9
+Time: 00:22.97 (Saving: 00:00.07)
+
+FRAME telefon 9 23.0
+Time: 00:23.10 (Saving: 00:00.07)
+
+FRAME telefon 10 23.1
+Time: 00:23.44 (Saving: 00:00.06)
+
+FRAME telefon 11 23.5
+Time: 00:22.70 (Saving: 00:00.07)
+
+FRAME telefon 12 22.7
+Time: 00:23.13 (Saving: 00:00.07)
+
+FRAME telefon 13 23.2
+Time: 00:22.67 (Saving: 00:00.07)
+
+FRAME telefon 14 22.7
+Time: 00:22.97 (Saving: 00:00.07)
+
+FRAME telefon 15 23.0
+Time: 00:23.90 (Saving: 00:00.07)
+
+FRAME telefon 16 23.9
+Time: 00:23.19 (Saving: 00:00.07)
+
+FRAME telefon 17 23.2
+Time: 00:24.00 (Saving: 00:00.07)
+
+FRAME telefon 18 24.0
+Time: 00:23.90 (Saving: 00:00.07)
+
+FRAME telefon 19 23.9
+Time: 00:24.55 (Saving: 00:00.07)
+
+FRAME telefon 20 24.6
+Time: 00:25.23 (Saving: 00:00.07)
+
+FRAME telefon 21 25.3
+Time: 00:25.31 (Saving: 00:00.07)
+
+FRAME telefon 22 25.3
+Time: 00:25.95 (Saving: 00:00.07)
+
+FRAME telefon 23 26.0
+Time: 00:24.49 (Saving: 00:00.07)
+
+FRAME telefon 24 24.5
+Time: 00:24.98 (Saving: 00:00.07)
+
+FRAME telefon 25 25.0
+Time: 00:25.09 (Saving: 00:00.07)
+
+FRAME telefon 26 25.1
+Time: 00:25.36 (Saving: 00:00.07)
+
+FRAME telefon 27 25.4
+Time: 00:25.41 (Saving: 00:00.07)
+
+FRAME telefon 28 25.4
+Time: 00:24.03 (Saving: 00:00.06)
+
+FRAME telefon 29 24.1
+Time: 00:24.67 (Saving: 00:00.07)
+
+FRAME telefon 30 24.7
+Time: 00:24.39 (Saving: 00:00.06)
+
+FRAME telefon 31 24.4
+Time: 00:24.21 (Saving: 00:00.07)
+
+FRAME telefon 32 24.2
+Time: 00:24.83 (Saving: 00:00.07)
+
+FRAME telefon 33 24.9
+Time: 00:23.72 (Saving: 00:00.07)
+
+FRAME telefon 34 23.7
+Time: 00:24.86 (Saving: 00:00.07)
+
+FRAME telefon 35 24.9
+Time: 00:24.03 (Saving: 00:00.07)
+
+FRAME telefon 36 24.1
+Time: 00:24.10 (Saving: 00:00.07)
+
+FRAME telefon 37 24.1
+Time: 00:24.73 (Saving: 00:00.06)
+
+FRAME telefon 38 24.8
+Time: 00:23.63 (Saving: 00:00.07)
+
+FRAME telefon 39 23.7
+Time: 00:25.06 (Saving: 00:00.07)
+
+FRAME telefon 40 25.1
+Time: 00:23.99 (Saving: 00:00.06)
+
+FRAME telefon 41 24.0
+Time: 00:24.72 (Saving: 00:00.07)
+
+FRAME telefon 42 24.8
+Time: 00:25.75 (Saving: 00:00.07)
+
+FRAME telefon 43 25.8
+Time: 00:24.31 (Saving: 00:00.07)
+
+FRAME telefon 44 24.3
+Time: 00:24.77 (Saving: 00:00.06)
+
+FRAME telefon 45 24.8
+Time: 00:23.56 (Saving: 00:00.07)
+
+FRAME telefon 46 23.6
+Time: 00:24.37 (Saving: 00:00.07)
+
+FRAME telefon 47 24.4
+Time: 00:24.51 (Saving: 00:00.07)
+
+FRAME telefon 48 24.5
+Time: 00:24.52 (Saving: 00:00.07)
+
+FRAME telefon 49 24.6
+Time: 00:25.50 (Saving: 00:00.07)
+
+FRAME telefon 50 25.5
+Time: 00:24.60 (Saving: 00:00.06)
+
+FRAME telefon 51 24.6
+Time: 00:25.05 (Saving: 00:00.07)
+
+FRAME telefon 52 25.1
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME telefon 53 25.2
+Time: 00:23.95 (Saving: 00:00.07)
+
+FRAME telefon 54 24.0
+Time: 00:25.12 (Saving: 00:00.06)
+
+FRAME telefon 55 25.2
+Time: 00:24.04 (Saving: 00:00.07)
+
+FRAME telefon 56 24.1
+Time: 00:25.02 (Saving: 00:00.07)
+
+FRAME telefon 57 25.0
+Time: 00:24.59 (Saving: 00:00.07)
+
+FRAME telefon 58 24.6
+Time: 00:25.12 (Saving: 00:00.07)
+
+FRAME telefon 59 25.2
+Time: 00:26.16 (Saving: 00:00.07)
+
+FRAME telefon 60 26.2
+Time: 00:26.08 (Saving: 00:00.07)
+
+FRAME telefon 61 26.1
+Time: 00:26.10 (Saving: 00:00.07)
+
+FRAME telefon 62 26.1
+Time: 00:25.41 (Saving: 00:00.07)
+
+FRAME telefon 63 25.4
+Time: 00:27.50 (Saving: 00:00.07)
+
+FRAME telefon 64 27.5
+Time: 00:25.91 (Saving: 00:00.07)
+
+FRAME telefon 65 25.9
+Time: 00:25.72 (Saving: 00:00.07)
+
+FRAME telefon 66 25.7
+Time: 00:25.90 (Saving: 00:00.08)
+
+FRAME telefon 67 25.9
+Time: 00:24.83 (Saving: 00:00.06)
+
+FRAME telefon 68 24.9
+Time: 00:25.33 (Saving: 00:00.07)
+
+FRAME telefon 69 25.4
+Time: 00:24.02 (Saving: 00:00.06)
+
+FRAME telefon 70 24.1
+Time: 00:25.22 (Saving: 00:00.07)
+
+FRAME telefon 71 25.3
+Time: 00:24.56 (Saving: 00:00.06)
+
+FRAME telefon 72 24.6
+Time: 00:25.27 (Saving: 00:00.07)
+
+FRAME telefon 73 25.3
+Time: 00:25.50 (Saving: 00:00.07)
+
+FRAME telefon 74 25.5
+Time: 00:24.78 (Saving: 00:00.07)
+
+FRAME telefon 75 24.8
+Time: 00:26.05 (Saving: 00:00.07)
+
+FRAME telefon 76 26.1
+Time: 00:26.14 (Saving: 00:00.07)
+
+FRAME telefon 77 26.2
+Time: 00:26.95 (Saving: 00:00.08)
+
+FRAME telefon 78 27.0
+Time: 00:26.65 (Saving: 00:00.07)
+
+FRAME telefon 79 26.7
+Time: 00:26.42 (Saving: 00:00.07)
+
+FRAME telefon 80 26.5
+Time: 00:25.99 (Saving: 00:00.07)
+
+FRAME telefon 81 26.0
+Time: 00:25.41 (Saving: 00:00.07)
+
+FRAME telefon 82 25.4
+Time: 00:26.94 (Saving: 00:00.07)
+
+FRAME telefon 83 27.0
+Time: 00:25.87 (Saving: 00:00.07)
+
+FRAME telefon 84 25.9
+Time: 00:27.19 (Saving: 00:00.07)
+
+FRAME telefon 85 27.2
+Time: 00:26.27 (Saving: 00:00.07)
+
+FRAME telefon 86 26.3
+Time: 00:25.56 (Saving: 00:00.07)
+
+FRAME telefon 87 25.6
+Time: 00:25.73 (Saving: 00:00.07)
+
+FRAME telefon 88 25.8
+Time: 00:25.67 (Saving: 00:00.07)
+
+FRAME telefon 89 25.7
+Time: 00:26.28 (Saving: 00:00.07)
+
+FRAME telefon 90 26.3
+Time: 00:24.72 (Saving: 00:00.07)
+
+FRAME telefon 91 24.7
+Time: 00:25.48 (Saving: 00:00.07)
+
+FRAME telefon 92 25.5
+Time: 00:25.30 (Saving: 00:00.07)
+
+FRAME telefon 93 25.3
+Time: 00:25.25 (Saving: 00:00.07)
+
+FRAME telefon 94 25.3
+Time: 00:25.30 (Saving: 00:00.06)
+
+FRAME telefon 95 25.3
+Time: 00:24.84 (Saving: 00:00.07)
+
+FRAME telefon 96 24.9
+Time: 00:26.27 (Saving: 00:00.07)
+
+FRAME telefon 97 26.3
+Time: 00:24.94 (Saving: 00:00.06)
+
+FRAME telefon 98 25.0
+Time: 00:25.91 (Saving: 00:00.07)
+
+FRAME telefon 99 25.9
+Time: 00:24.70 (Saving: 00:00.06)
+
+FRAME telefon 100 24.7
+Time: 00:25.33 (Saving: 00:00.07)
+
+FRAME telefon 101 25.4
+Time: 00:25.88 (Saving: 00:00.07)
+
+FRAME telefon 102 25.9
+Time: 00:25.25 (Saving: 00:00.07)
+
+FRAME telefon 103 25.3
+Time: 00:25.81 (Saving: 00:00.07)
+
+FRAME telefon 104 25.8
+Time: 00:25.46 (Saving: 00:00.06)
+
+FRAME telefon 105 25.5
+Time: 00:25.57 (Saving: 00:00.07)
+
+FRAME telefon 106 25.6
+Time: 00:24.90 (Saving: 00:00.06)
+
+FRAME telefon 107 24.9
+Time: 00:24.49 (Saving: 00:00.07)
+
+FRAME telefon 108 24.5
+Time: 00:24.80 (Saving: 00:00.06)
+
+FRAME telefon 109 24.8
+Time: 00:23.69 (Saving: 00:00.07)
+
+FRAME telefon 110 23.7
+Time: 00:25.36 (Saving: 00:00.07)
+
+FRAME telefon 111 25.4
+Time: 00:24.48 (Saving: 00:00.07)
+
+FRAME telefon 112 24.5
+Time: 00:24.68 (Saving: 00:00.07)
+
+FRAME telefon 113 24.7
+Time: 00:25.28 (Saving: 00:00.06)
+
+FRAME telefon 114 25.3
+Time: 00:25.20 (Saving: 00:00.07)
+
+FRAME telefon 115 25.2
+Time: 00:26.29 (Saving: 00:00.07)
+
+FRAME telefon 116 26.3
+Time: 00:25.52 (Saving: 00:00.07)
+
+FRAME telefon 117 25.6
+Time: 00:25.99 (Saving: 00:00.07)
+
+FRAME telefon 118 26.0
+Time: 00:25.39 (Saving: 00:00.07)
+
+FRAME telefon 119 25.4
+Time: 00:25.20 (Saving: 00:00.07)
+
+FRAME telefon 120 25.2
+Time: 00:24.86 (Saving: 00:00.06)
+
+FRAME telefon 121 24.9
+Time: 00:24.19 (Saving: 00:00.06)
+
+FRAME telefon 122 24.2
+Time: 00:25.42 (Saving: 00:00.07)
+
+FRAME telefon 123 25.4
+Time: 00:24.76 (Saving: 00:00.06)
+
+FRAME telefon 124 24.8
+Time: 00:25.76 (Saving: 00:00.07)
+
+FRAME telefon 125 25.8
+Time: 00:25.73 (Saving: 00:00.06)
+
+FRAME telefon 126 25.8
+Time: 00:25.45 (Saving: 00:00.07)
+
+FRAME telefon 127 25.5
+Time: 00:25.89 (Saving: 00:00.07)
+
+FRAME telefon 128 25.9
+Time: 00:24.89 (Saving: 00:00.07)
+
+FRAME telefon 129 24.9
+Time: 00:25.41 (Saving: 00:00.07)
+
+FRAME telefon 130 25.4
+Time: 00:24.84 (Saving: 00:00.07)
+
+FRAME telefon 131 24.9
+Time: 00:24.79 (Saving: 00:00.07)
+
+FRAME telefon 132 24.8
+Time: 00:24.93 (Saving: 00:00.06)
+
+FRAME telefon 133 25.0
+Time: 00:24.66 (Saving: 00:00.07)
+
+FRAME telefon 134 24.7

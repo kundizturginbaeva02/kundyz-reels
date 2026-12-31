@@ -1,0 +1,405 @@
+Time: 00:23.92 (Saving: 00:00.15)
+
+FRAME silteme 0 23.9
+Time: 00:23.87 (Saving: 00:00.08)
+
+FRAME silteme 1 23.9
+Time: 00:23.65 (Saving: 00:00.08)
+
+FRAME silteme 2 23.7
+Time: 00:23.58 (Saving: 00:00.08)
+
+FRAME silteme 3 23.6
+Time: 00:23.85 (Saving: 00:00.08)
+
+FRAME silteme 4 23.9
+Time: 00:23.98 (Saving: 00:00.08)
+
+FRAME silteme 5 24.0
+Time: 00:24.30 (Saving: 00:00.08)
+
+FRAME silteme 6 24.3
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME silteme 7 25.2
+Time: 00:25.24 (Saving: 00:00.08)
+
+FRAME silteme 8 25.2
+Time: 00:25.59 (Saving: 00:00.08)
+
+FRAME silteme 9 25.6
+Time: 00:25.61 (Saving: 00:00.08)
+
+FRAME silteme 10 25.6
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME silteme 11 25.5
+Time: 00:25.40 (Saving: 00:00.08)
+
+FRAME silteme 12 25.4
+Time: 00:25.30 (Saving: 00:00.08)
+
+FRAME silteme 13 25.3
+Time: 00:25.34 (Saving: 00:00.08)
+
+FRAME silteme 14 25.4
+Time: 00:25.52 (Saving: 00:00.08)
+
+FRAME silteme 15 25.5
+Time: 00:25.48 (Saving: 00:00.08)
+
+FRAME silteme 16 25.5
+Time: 00:25.55 (Saving: 00:00.08)
+
+FRAME silteme 17 25.6
+Time: 00:25.57 (Saving: 00:00.08)
+
+FRAME silteme 18 25.6
+Time: 00:25.67 (Saving: 00:00.08)
+
+FRAME silteme 19 25.7
+Time: 00:25.99 (Saving: 00:00.08)
+
+FRAME silteme 20 26.0
+Time: 00:26.33 (Saving: 00:00.08)
+
+FRAME silteme 21 26.3
+Time: 00:26.22 (Saving: 00:00.08)
+
+FRAME silteme 22 26.2
+Time: 00:26.03 (Saving: 00:00.08)
+
+FRAME silteme 23 26.0
+Time: 00:26.06 (Saving: 00:00.08)
+
+FRAME silteme 24 26.1
+Time: 00:26.15 (Saving: 00:00.08)
+
+FRAME silteme 25 26.2
+Time: 00:26.10 (Saving: 00:00.08)
+
+FRAME silteme 26 26.1
+Time: 00:25.92 (Saving: 00:00.08)
+
+FRAME silteme 27 25.9
+Time: 00:26.30 (Saving: 00:00.08)
+
+FRAME silteme 28 26.3
+Time: 00:26.29 (Saving: 00:00.08)
+
+FRAME silteme 29 26.3
+Time: 00:26.21 (Saving: 00:00.08)
+
+FRAME silteme 30 26.2
+Time: 00:26.36 (Saving: 00:00.08)
+
+FRAME silteme 31 26.4
+Time: 00:26.27 (Saving: 00:00.08)
+
+FRAME silteme 32 26.3
+Time: 00:26.20 (Saving: 00:00.08)
+
+FRAME silteme 33 26.2
+Time: 00:26.13 (Saving: 00:00.08)
+
+FRAME silteme 34 26.1
+Time: 00:26.24 (Saving: 00:00.08)
+
+FRAME silteme 35 26.2
+Time: 00:26.35 (Saving: 00:00.08)
+
+FRAME silteme 36 26.4
+Time: 00:26.38 (Saving: 00:00.08)
+
+FRAME silteme 37 26.4
+Time: 00:26.27 (Saving: 00:00.08)
+
+FRAME silteme 38 26.3
+Time: 00:26.27 (Saving: 00:00.08)
+
+FRAME silteme 39 26.3
+Time: 00:26.21 (Saving: 00:00.08)
+
+FRAME silteme 40 26.2
+Time: 00:26.23 (Saving: 00:00.08)
+
+FRAME silteme 41 26.2
+Time: 00:26.23 (Saving: 00:00.08)
+
+FRAME silteme 42 26.2
+Time: 00:26.23 (Saving: 00:00.08)
+
+FRAME silteme 43 26.2
+Time: 00:26.24 (Saving: 00:00.08)
+
+FRAME silteme 44 26.3
+Time: 00:26.30 (Saving: 00:00.08)
+
+FRAME silteme 45 26.3
+Time: 00:26.20 (Saving: 00:00.08)
+
+FRAME silteme 46 26.2
+Time: 00:26.14 (Saving: 00:00.08)
+
+FRAME silteme 47 26.2
+Time: 00:26.09 (Saving: 00:00.08)
+
+FRAME silteme 48 26.1
+Time: 00:26.24 (Saving: 00:00.08)
+
+FRAME silteme 49 26.3
+Time: 00:26.18 (Saving: 00:00.08)
+
+FRAME silteme 50 26.2
+Time: 00:26.13 (Saving: 00:00.08)
+
+FRAME silteme 51 26.1
+Time: 00:26.03 (Saving: 00:00.08)
+
+FRAME silteme 52 26.0
+Time: 00:26.10 (Saving: 00:00.08)
+
+FRAME silteme 53 26.1
+Time: 00:25.80 (Saving: 00:00.08)
+
+FRAME silteme 54 25.8
+Time: 00:25.75 (Saving: 00:00.08)
+
+FRAME silteme 55 25.8
+Time: 00:25.93 (Saving: 00:00.08)
+
+FRAME silteme 56 25.9
+Time: 00:25.70 (Saving: 00:00.08)
+
+FRAME silteme 57 25.7
+Time: 00:25.70 (Saving: 00:00.08)
+
+FRAME silteme 58 25.7
+Time: 00:25.84 (Saving: 00:00.08)
+
+FRAME silteme 59 25.9
+Time: 00:25.70 (Saving: 00:00.08)
+
+FRAME silteme 60 25.7
+Time: 00:25.69 (Saving: 00:00.08)
+
+FRAME silteme 61 25.7
+Time: 00:25.69 (Saving: 00:00.08)
+
+FRAME silteme 62 25.7
+Time: 00:25.66 (Saving: 00:00.08)
+
+FRAME silteme 63 25.7
+Time: 00:25.62 (Saving: 00:00.08)
+
+FRAME silteme 64 25.6
+Time: 00:25.83 (Saving: 00:00.08)
+
+FRAME silteme 65 25.8
+Time: 00:25.87 (Saving: 00:00.08)
+
+FRAME silteme 66 25.9
+Time: 00:25.84 (Saving: 00:00.08)
+
+FRAME silteme 67 25.8
+Time: 00:25.97 (Saving: 00:00.08)
+
+FRAME silteme 68 26.0
+Time: 00:25.97 (Saving: 00:00.08)
+
+FRAME silteme 69 26.0
+Time: 00:25.74 (Saving: 00:00.08)
+
+FRAME silteme 70 25.7
+Time: 00:25.69 (Saving: 00:00.08)
+
+FRAME silteme 71 25.7
+Time: 00:25.81 (Saving: 00:00.08)
+
+FRAME silteme 72 25.8
+Time: 00:25.73 (Saving: 00:00.08)
+
+FRAME silteme 73 25.7
+Time: 00:26.04 (Saving: 00:00.08)
+
+FRAME silteme 74 26.1
+Time: 00:25.84 (Saving: 00:00.08)
+
+FRAME silteme 75 25.9
+Time: 00:25.88 (Saving: 00:00.08)
+
+FRAME silteme 76 25.9
+Time: 00:26.00 (Saving: 00:00.08)
+
+FRAME silteme 77 26.0
+Time: 00:25.85 (Saving: 00:00.08)
+
+FRAME silteme 78 25.9
+Time: 00:25.95 (Saving: 00:00.08)
+
+FRAME silteme 79 26.0
+Time: 00:25.84 (Saving: 00:00.08)
+
+FRAME silteme 80 25.9
+Time: 00:25.98 (Saving: 00:00.08)
+
+FRAME silteme 81 26.0
+Time: 00:26.04 (Saving: 00:00.08)
+
+FRAME silteme 82 26.1
+Time: 00:25.93 (Saving: 00:00.08)
+
+FRAME silteme 83 25.9
+Time: 00:26.00 (Saving: 00:00.08)
+
+FRAME silteme 84 26.0
+Time: 00:26.09 (Saving: 00:00.08)
+
+FRAME silteme 85 26.1
+Time: 00:26.11 (Saving: 00:00.08)
+
+FRAME silteme 86 26.1
+Time: 00:26.21 (Saving: 00:00.08)
+
+FRAME silteme 87 26.2
+Time: 00:26.11 (Saving: 00:00.08)
+
+FRAME silteme 88 26.1
+Time: 00:25.99 (Saving: 00:00.08)
+
+FRAME silteme 89 26.0
+Time: 00:26.08 (Saving: 00:00.08)
+
+FRAME silteme 90 26.1
+Time: 00:25.95 (Saving: 00:00.08)
+
+FRAME silteme 91 26.0
+Time: 00:25.93 (Saving: 00:00.08)
+
+FRAME silteme 92 25.9
+Time: 00:25.87 (Saving: 00:00.08)
+
+FRAME silteme 93 25.9
+Time: 00:25.91 (Saving: 00:00.08)
+
+FRAME silteme 94 25.9
+Time: 00:25.99 (Saving: 00:00.08)
+
+FRAME silteme 95 26.0
+Time: 00:26.05 (Saving: 00:00.08)
+
+FRAME silteme 96 26.1
+Time: 00:26.09 (Saving: 00:00.08)
+
+FRAME silteme 97 26.1
+Time: 00:25.98 (Saving: 00:00.08)
+
+FRAME silteme 98 26.0
+Time: 00:25.89 (Saving: 00:00.08)
+
+FRAME silteme 99 25.9
+Time: 00:26.00 (Saving: 00:00.08)
+
+FRAME silteme 100 26.0
+Time: 00:26.17 (Saving: 00:00.08)
+
+FRAME silteme 101 26.2
+Time: 00:26.18 (Saving: 00:00.08)
+
+FRAME silteme 102 26.2
+Time: 00:26.13 (Saving: 00:00.08)
+
+FRAME silteme 103 26.1
+Time: 00:26.02 (Saving: 00:00.08)
+
+FRAME silteme 104 26.0
+Time: 00:26.07 (Saving: 00:00.08)
+
+FRAME silteme 105 26.1
+Time: 00:26.10 (Saving: 00:00.08)
+
+FRAME silteme 106 26.1
+Time: 00:26.09 (Saving: 00:00.08)
+
+FRAME silteme 107 26.1
+Time: 00:26.13 (Saving: 00:00.08)
+
+FRAME silteme 108 26.1
+Time: 00:26.12 (Saving: 00:00.08)
+
+FRAME silteme 109 26.1
+Time: 00:26.03 (Saving: 00:00.08)
+
+FRAME silteme 110 26.0
+Time: 00:26.16 (Saving: 00:00.08)
+
+FRAME silteme 111 26.2
+Time: 00:26.27 (Saving: 00:00.08)
+
+FRAME silteme 112 26.3
+Time: 00:26.28 (Saving: 00:00.08)
+
+FRAME silteme 113 26.3
+Time: 00:26.13 (Saving: 00:00.08)
+
+FRAME silteme 114 26.1
+Time: 00:26.06 (Saving: 00:00.08)
+
+FRAME silteme 115 26.1
+Time: 00:26.37 (Saving: 00:00.08)
+
+FRAME silteme 116 26.4
+Time: 00:26.22 (Saving: 00:00.08)
+
+FRAME silteme 117 26.2
+Time: 00:26.29 (Saving: 00:00.08)
+
+FRAME silteme 118 26.3
+Time: 00:26.23 (Saving: 00:00.08)
+
+FRAME silteme 119 26.2
+Time: 00:26.40 (Saving: 00:00.08)
+
+FRAME silteme 120 26.4
+Time: 00:26.21 (Saving: 00:00.08)
+
+FRAME silteme 121 26.2
+Time: 00:26.29 (Saving: 00:00.08)
+
+FRAME silteme 122 26.3
+Time: 00:26.29 (Saving: 00:00.08)
+
+FRAME silteme 123 26.3
+Time: 00:26.26 (Saving: 00:00.08)
+
+FRAME silteme 124 26.3
+Time: 00:26.48 (Saving: 00:00.08)
+
+FRAME silteme 125 26.5
+Time: 00:26.41 (Saving: 00:00.08)
+
+FRAME silteme 126 26.4
+Time: 00:26.32 (Saving: 00:00.08)
+
+FRAME silteme 127 26.3
+Time: 00:26.17 (Saving: 00:00.08)
+
+FRAME silteme 128 26.2
+Time: 00:26.19 (Saving: 00:00.08)
+
+FRAME silteme 129 26.2
+Time: 00:26.10 (Saving: 00:00.08)
+
+FRAME silteme 130 26.1
+Time: 00:26.51 (Saving: 00:00.08)
+
+FRAME silteme 131 26.5
+Time: 00:26.33 (Saving: 00:00.08)
+
+FRAME silteme 132 26.3
+Time: 00:26.24 (Saving: 00:00.08)
+
+FRAME silteme 133 26.2
+Time: 00:26.23 (Saving: 00:00.08)
+
+FRAME silteme 134 26.2

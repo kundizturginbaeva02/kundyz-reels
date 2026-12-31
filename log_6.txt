@@ -1,0 +1,405 @@
+Time: 00:32.32 (Saving: 00:00.20)
+
+FRAME koshiru 0 32.3
+Time: 00:31.98 (Saving: 00:00.11)
+
+FRAME koshiru 1 32.0
+Time: 00:32.18 (Saving: 00:00.10)
+
+FRAME koshiru 2 32.2
+Time: 00:31.96 (Saving: 00:00.10)
+
+FRAME koshiru 3 32.0
+Time: 00:32.21 (Saving: 00:00.10)
+
+FRAME koshiru 4 32.2
+Time: 00:32.33 (Saving: 00:00.10)
+
+FRAME koshiru 5 32.3
+Time: 00:32.92 (Saving: 00:00.10)
+
+FRAME koshiru 6 32.9
+Time: 00:33.59 (Saving: 00:00.10)
+
+FRAME koshiru 7 33.6
+Time: 00:34.00 (Saving: 00:00.10)
+
+FRAME koshiru 8 34.0
+Time: 00:34.31 (Saving: 00:00.10)
+
+FRAME koshiru 9 34.3
+Time: 00:34.28 (Saving: 00:00.10)
+
+FRAME koshiru 10 34.3
+Time: 00:34.24 (Saving: 00:00.10)
+
+FRAME koshiru 11 34.3
+Time: 00:34.06 (Saving: 00:00.10)
+
+FRAME koshiru 12 34.1
+Time: 00:34.15 (Saving: 00:00.10)
+
+FRAME koshiru 13 34.2
+Time: 00:34.02 (Saving: 00:00.10)
+
+FRAME koshiru 14 34.0
+Time: 00:34.20 (Saving: 00:00.10)
+
+FRAME koshiru 15 34.2
+Time: 00:34.15 (Saving: 00:00.10)
+
+FRAME koshiru 16 34.2
+Time: 00:34.05 (Saving: 00:00.10)
+
+FRAME koshiru 17 34.1
+Time: 00:34.48 (Saving: 00:00.10)
+
+FRAME koshiru 18 34.5
+Time: 00:34.56 (Saving: 00:00.10)
+
+FRAME koshiru 19 34.6
+Time: 00:34.94 (Saving: 00:00.10)
+
+FRAME koshiru 20 35.0
+Time: 00:34.93 (Saving: 00:00.10)
+
+FRAME koshiru 21 34.9
+Time: 00:35.07 (Saving: 00:00.10)
+
+FRAME koshiru 22 35.1
+Time: 00:35.67 (Saving: 00:00.10)
+
+FRAME koshiru 23 35.7
+Time: 00:35.77 (Saving: 00:00.10)
+
+FRAME koshiru 24 35.8
+Time: 00:36.00 (Saving: 00:00.10)
+
+FRAME koshiru 25 36.0
+Time: 00:36.01 (Saving: 00:00.10)
+
+FRAME koshiru 26 36.0
+Time: 00:36.38 (Saving: 00:00.10)
+
+FRAME koshiru 27 36.4
+Time: 00:36.41 (Saving: 00:00.10)
+
+FRAME koshiru 28 36.4
+Time: 00:36.31 (Saving: 00:00.11)
+
+FRAME koshiru 29 36.3
+Time: 00:36.28 (Saving: 00:00.10)
+
+FRAME koshiru 30 36.3
+Time: 00:36.24 (Saving: 00:00.10)
+
+FRAME koshiru 31 36.3
+Time: 00:36.15 (Saving: 00:00.10)
+
+FRAME koshiru 32 36.2
+Time: 00:36.39 (Saving: 00:00.10)
+
+FRAME koshiru 33 36.4
+Time: 00:35.81 (Saving: 00:00.10)
+
+FRAME koshiru 34 35.8
+Time: 00:35.86 (Saving: 00:00.10)
+
+FRAME koshiru 35 35.9
+Time: 00:35.69 (Saving: 00:00.11)
+
+FRAME koshiru 36 35.7
+Time: 00:35.88 (Saving: 00:00.10)
+
+FRAME koshiru 37 35.9
+Time: 00:35.75 (Saving: 00:00.10)
+
+FRAME koshiru 38 35.8
+Time: 00:35.46 (Saving: 00:00.10)
+
+FRAME koshiru 39 35.5
+Time: 00:35.59 (Saving: 00:00.10)
+
+FRAME koshiru 40 35.6
+Time: 00:35.60 (Saving: 00:00.11)
+
+FRAME koshiru 41 35.6
+Time: 00:35.66 (Saving: 00:00.10)
+
+FRAME koshiru 42 35.7
+Time: 00:35.70 (Saving: 00:00.10)
+
+FRAME koshiru 43 35.7
+Time: 00:35.58 (Saving: 00:00.10)
+
+FRAME koshiru 44 35.6
+Time: 00:35.70 (Saving: 00:00.10)
+
+FRAME koshiru 45 35.7
+Time: 00:35.54 (Saving: 00:00.10)
+
+FRAME koshiru 46 35.6
+Time: 00:35.56 (Saving: 00:00.10)
+
+FRAME koshiru 47 35.6
+Time: 00:35.51 (Saving: 00:00.11)
+
+FRAME koshiru 48 35.5
+Time: 00:35.44 (Saving: 00:00.10)
+
+FRAME koshiru 49 35.5
+Time: 00:35.57 (Saving: 00:00.10)
+
+FRAME koshiru 50 35.6
+Time: 00:35.47 (Saving: 00:00.11)
+
+FRAME koshiru 51 35.5
+Time: 00:35.54 (Saving: 00:00.10)
+
+FRAME koshiru 52 35.6
+Time: 00:35.52 (Saving: 00:00.10)
+
+FRAME koshiru 53 35.5
+Time: 00:35.73 (Saving: 00:00.10)
+
+FRAME koshiru 54 35.7
+Time: 00:35.56 (Saving: 00:00.10)
+
+FRAME koshiru 55 35.6
+Time: 00:35.71 (Saving: 00:00.10)
+
+FRAME koshiru 56 35.7
+Time: 00:35.50 (Saving: 00:00.11)
+
+FRAME koshiru 57 35.5
+Time: 00:35.33 (Saving: 00:00.10)
+
+FRAME koshiru 58 35.3
+Time: 00:35.51 (Saving: 00:00.10)
+
+FRAME koshiru 59 35.5
+Time: 00:35.49 (Saving: 00:00.10)
+
+FRAME koshiru 60 35.5
+Time: 00:35.43 (Saving: 00:00.10)
+
+FRAME koshiru 61 35.4
+Time: 00:35.57 (Saving: 00:00.10)
+
+FRAME koshiru 62 35.6
+Time: 00:35.30 (Saving: 00:00.10)
+
+FRAME koshiru 63 35.3
+Time: 00:35.25 (Saving: 00:00.10)
+
+FRAME koshiru 64 35.3
+Time: 00:35.37 (Saving: 00:00.10)
+
+FRAME koshiru 65 35.4
+Time: 00:35.19 (Saving: 00:00.10)
+
+FRAME koshiru 66 35.2
+Time: 00:35.27 (Saving: 00:00.10)
+
+FRAME koshiru 67 35.3
+Time: 00:35.06 (Saving: 00:00.10)
+
+FRAME koshiru 68 35.1
+Time: 00:35.09 (Saving: 00:00.10)
+
+FRAME koshiru 69 35.1
+Time: 00:35.10 (Saving: 00:00.10)
+
+FRAME koshiru 70 35.1
+Time: 00:35.25 (Saving: 00:00.10)
+
+FRAME koshiru 71 35.3
+Time: 00:35.27 (Saving: 00:00.10)
+
+FRAME koshiru 72 35.3
+Time: 00:35.34 (Saving: 00:00.10)
+
+FRAME koshiru 73 35.4
+Time: 00:35.13 (Saving: 00:00.10)
+
+FRAME koshiru 74 35.1
+Time: 00:34.88 (Saving: 00:00.10)
+
+FRAME koshiru 75 34.9
+Time: 00:35.02 (Saving: 00:00.10)
+
+FRAME koshiru 76 35.0
+Time: 00:34.83 (Saving: 00:00.10)
+
+FRAME koshiru 77 34.8
+Time: 00:34.80 (Saving: 00:00.10)
+
+FRAME koshiru 78 34.8
+Time: 00:34.94 (Saving: 00:00.10)
+
+FRAME koshiru 79 35.0
+Time: 00:34.72 (Saving: 00:00.10)
+
+FRAME koshiru 80 34.7
+Time: 00:34.88 (Saving: 00:00.10)
+
+FRAME koshiru 81 34.9
+Time: 00:35.06 (Saving: 00:00.10)
+
+FRAME koshiru 82 35.1
+Time: 00:34.72 (Saving: 00:00.10)
+
+FRAME koshiru 83 34.7
+Time: 00:35.03 (Saving: 00:00.10)
+
+FRAME koshiru 84 35.0
+Time: 00:34.96 (Saving: 00:00.10)
+
+FRAME koshiru 85 35.0
+Time: 00:34.93 (Saving: 00:00.10)
+
+FRAME koshiru 86 34.9
+Time: 00:34.90 (Saving: 00:00.10)
+
+FRAME koshiru 87 34.9
+Time: 00:34.88 (Saving: 00:00.10)
+
+FRAME koshiru 88 34.9
+Time: 00:35.08 (Saving: 00:00.10)
+
+FRAME koshiru 89 35.1
+Time: 00:35.03 (Saving: 00:00.10)
+
+FRAME koshiru 90 35.0
+Time: 00:34.93 (Saving: 00:00.10)
+
+FRAME koshiru 91 34.9
+Time: 00:34.86 (Saving: 00:00.10)
+
+FRAME koshiru 92 34.9
+Time: 00:35.13 (Saving: 00:00.10)
+
+FRAME koshiru 93 35.1
+Time: 00:34.95 (Saving: 00:00.10)
+
+FRAME koshiru 94 35.0
+Time: 00:34.95 (Saving: 00:00.10)
+
+FRAME koshiru 95 35.0
+Time: 00:35.07 (Saving: 00:00.10)
+
+FRAME koshiru 96 35.1
+Time: 00:35.06 (Saving: 00:00.10)
+
+FRAME koshiru 97 35.1
+Time: 00:35.30 (Saving: 00:00.10)
+
+FRAME koshiru 98 35.3
+Time: 00:35.19 (Saving: 00:00.10)
+
+FRAME koshiru 99 35.2
+Time: 00:35.48 (Saving: 00:00.10)
+
+FRAME koshiru 100 35.5
+Time: 00:35.37 (Saving: 00:00.10)
+
+FRAME koshiru 101 35.4
+Time: 00:35.32 (Saving: 00:00.10)
+
+FRAME koshiru 102 35.3
+Time: 00:35.41 (Saving: 00:00.10)
+
+FRAME koshiru 103 35.4
+Time: 00:35.41 (Saving: 00:00.10)
+
+FRAME koshiru 104 35.4
+Time: 00:35.62 (Saving: 00:00.10)
+
+FRAME koshiru 105 35.6
+Time: 00:35.69 (Saving: 00:00.11)
+
+FRAME koshiru 106 35.7
+Time: 00:35.62 (Saving: 00:00.10)
+
+FRAME koshiru 107 35.6
+Time: 00:35.81 (Saving: 00:00.10)
+
+FRAME koshiru 108 35.8
+Time: 00:35.87 (Saving: 00:00.10)
+
+FRAME koshiru 109 35.9
+Time: 00:35.86 (Saving: 00:00.10)
+
+FRAME koshiru 110 35.9
+Time: 00:35.95 (Saving: 00:00.10)
+
+FRAME koshiru 111 36.0
+Time: 00:35.72 (Saving: 00:00.10)
+
+FRAME koshiru 112 35.7
+Time: 00:35.89 (Saving: 00:00.10)
+
+FRAME koshiru 113 35.9
+Time: 00:35.83 (Saving: 00:00.10)
+
+FRAME koshiru 114 35.8
+Time: 00:35.63 (Saving: 00:00.10)
+
+FRAME koshiru 115 35.6
+Time: 00:35.68 (Saving: 00:00.10)
+
+FRAME koshiru 116 35.7
+Time: 00:35.51 (Saving: 00:00.10)
+
+FRAME koshiru 117 35.5
+Time: 00:35.46 (Saving: 00:00.10)
+
+FRAME koshiru 118 35.5
+Time: 00:35.49 (Saving: 00:00.10)
+
+FRAME koshiru 119 35.5
+Time: 00:35.60 (Saving: 00:00.10)
+
+FRAME koshiru 120 35.6
+Time: 00:35.59 (Saving: 00:00.13)
+
+FRAME koshiru 121 35.6
+Time: 00:35.38 (Saving: 00:00.10)
+
+FRAME koshiru 122 35.4
+Time: 00:35.49 (Saving: 00:00.10)
+
+FRAME koshiru 123 35.5
+Time: 00:35.45 (Saving: 00:00.10)
+
+FRAME koshiru 124 35.5
+Time: 00:35.50 (Saving: 00:00.10)
+
+FRAME koshiru 125 35.5
+Time: 00:35.41 (Saving: 00:00.10)
+
+FRAME koshiru 126 35.4
+Time: 00:35.47 (Saving: 00:00.10)
+
+FRAME koshiru 127 35.5
+Time: 00:35.52 (Saving: 00:00.10)
+
+FRAME koshiru 128 35.5
+Time: 00:35.30 (Saving: 00:00.10)
+
+FRAME koshiru 129 35.3
+Time: 00:35.55 (Saving: 00:00.10)
+
+FRAME koshiru 130 35.6
+Time: 00:35.49 (Saving: 00:00.10)
+
+FRAME koshiru 131 35.5
+Time: 00:35.40 (Saving: 00:00.10)
+
+FRAME koshiru 132 35.4
+Time: 00:35.47 (Saving: 00:00.10)
+
+FRAME koshiru 133 35.5
+Time: 00:35.32 (Saving: 00:00.10)
+
+FRAME koshiru 134 35.3

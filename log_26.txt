@@ -1,0 +1,405 @@
+Time: 00:42.80 (Saving: 00:00.21)
+
+FRAME sebet 0 42.8
+Time: 00:42.10 (Saving: 00:00.12)
+
+FRAME sebet 1 42.1
+Time: 00:42.20 (Saving: 00:00.10)
+
+FRAME sebet 2 42.2
+Time: 00:42.46 (Saving: 00:00.10)
+
+FRAME sebet 3 42.5
+Time: 00:42.48 (Saving: 00:00.10)
+
+FRAME sebet 4 42.5
+Time: 00:42.67 (Saving: 00:00.10)
+
+FRAME sebet 5 42.7
+Time: 00:43.78 (Saving: 00:00.10)
+
+FRAME sebet 6 43.8
+Time: 00:45.39 (Saving: 00:00.10)
+
+FRAME sebet 7 45.4
+Time: 00:45.68 (Saving: 00:00.10)
+
+FRAME sebet 8 45.7
+Time: 00:45.60 (Saving: 00:00.10)
+
+FRAME sebet 9 45.6
+Time: 00:46.23 (Saving: 00:00.10)
+
+FRAME sebet 10 46.2
+Time: 00:46.12 (Saving: 00:00.11)
+
+FRAME sebet 11 46.1
+Time: 00:45.78 (Saving: 00:00.10)
+
+FRAME sebet 12 45.8
+Time: 00:45.71 (Saving: 00:00.10)
+
+FRAME sebet 13 45.7
+Time: 00:45.98 (Saving: 00:00.10)
+
+FRAME sebet 14 46.0
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME sebet 15 45.9
+Time: 00:45.76 (Saving: 00:00.10)
+
+FRAME sebet 16 45.8
+Time: 00:45.50 (Saving: 00:00.11)
+
+FRAME sebet 17 45.5
+Time: 00:46.03 (Saving: 00:00.10)
+
+FRAME sebet 18 46.0
+Time: 00:46.07 (Saving: 00:00.10)
+
+FRAME sebet 19 46.1
+Time: 00:46.35 (Saving: 00:00.10)
+
+FRAME sebet 20 46.4
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME sebet 21 46.2
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME sebet 22 46.2
+Time: 00:46.55 (Saving: 00:00.11)
+
+FRAME sebet 23 46.6
+Time: 00:46.53 (Saving: 00:00.10)
+
+FRAME sebet 24 46.5
+Time: 00:46.39 (Saving: 00:00.10)
+
+FRAME sebet 25 46.4
+Time: 00:46.18 (Saving: 00:00.11)
+
+FRAME sebet 26 46.2
+Time: 00:46.54 (Saving: 00:00.10)
+
+FRAME sebet 27 46.6
+Time: 00:46.89 (Saving: 00:00.10)
+
+FRAME sebet 28 46.9
+Time: 00:46.83 (Saving: 00:00.10)
+
+FRAME sebet 29 46.8
+Time: 00:46.70 (Saving: 00:00.11)
+
+FRAME sebet 30 46.7
+Time: 00:46.45 (Saving: 00:00.10)
+
+FRAME sebet 31 46.5
+Time: 00:46.95 (Saving: 00:00.10)
+
+FRAME sebet 32 47.0
+Time: 00:46.89 (Saving: 00:00.10)
+
+FRAME sebet 33 46.9
+Time: 00:46.67 (Saving: 00:00.10)
+
+FRAME sebet 34 46.7
+Time: 00:46.49 (Saving: 00:00.10)
+
+FRAME sebet 35 46.5
+Time: 00:46.81 (Saving: 00:00.10)
+
+FRAME sebet 36 46.8
+Time: 00:46.74 (Saving: 00:00.10)
+
+FRAME sebet 37 46.8
+Time: 00:46.73 (Saving: 00:00.10)
+
+FRAME sebet 38 46.7
+Time: 00:46.46 (Saving: 00:00.11)
+
+FRAME sebet 39 46.5
+Time: 00:46.27 (Saving: 00:00.10)
+
+FRAME sebet 40 46.3
+Time: 00:46.68 (Saving: 00:00.10)
+
+FRAME sebet 41 46.7
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME sebet 42 46.5
+Time: 00:46.27 (Saving: 00:00.10)
+
+FRAME sebet 43 46.3
+Time: 00:45.90 (Saving: 00:00.10)
+
+FRAME sebet 44 45.9
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME sebet 45 46.2
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME sebet 46 46.3
+Time: 00:46.25 (Saving: 00:00.10)
+
+FRAME sebet 47 46.3
+Time: 00:45.81 (Saving: 00:00.10)
+
+FRAME sebet 48 45.8
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME sebet 49 46.2
+Time: 00:46.12 (Saving: 00:00.10)
+
+FRAME sebet 50 46.1
+Time: 00:46.23 (Saving: 00:00.10)
+
+FRAME sebet 51 46.2
+Time: 00:45.92 (Saving: 00:00.10)
+
+FRAME sebet 52 45.9
+Time: 00:45.71 (Saving: 00:00.10)
+
+FRAME sebet 53 45.7
+Time: 00:45.68 (Saving: 00:00.10)
+
+FRAME sebet 54 45.7
+Time: 00:45.70 (Saving: 00:00.10)
+
+FRAME sebet 55 45.7
+Time: 00:45.48 (Saving: 00:00.10)
+
+FRAME sebet 56 45.5
+Time: 00:45.22 (Saving: 00:00.10)
+
+FRAME sebet 57 45.2
+Time: 00:45.61 (Saving: 00:00.10)
+
+FRAME sebet 58 45.6
+Time: 00:45.61 (Saving: 00:00.10)
+
+FRAME sebet 59 45.6
+Time: 00:45.40 (Saving: 00:00.10)
+
+FRAME sebet 60 45.4
+Time: 00:45.17 (Saving: 00:00.10)
+
+FRAME sebet 61 45.2
+Time: 00:45.70 (Saving: 00:00.10)
+
+FRAME sebet 62 45.7
+Time: 00:45.65 (Saving: 00:00.10)
+
+FRAME sebet 63 45.7
+Time: 00:45.54 (Saving: 00:00.10)
+
+FRAME sebet 64 45.6
+Time: 00:45.28 (Saving: 00:00.10)
+
+FRAME sebet 65 45.3
+Time: 00:45.62 (Saving: 00:00.10)
+
+FRAME sebet 66 45.6
+Time: 00:45.56 (Saving: 00:00.10)
+
+FRAME sebet 67 45.6
+Time: 00:45.59 (Saving: 00:00.10)
+
+FRAME sebet 68 45.6
+Time: 00:45.22 (Saving: 00:00.10)
+
+FRAME sebet 69 45.2
+Time: 00:45.62 (Saving: 00:00.10)
+
+FRAME sebet 70 45.6
+Time: 00:45.57 (Saving: 00:00.10)
+
+FRAME sebet 71 45.6
+Time: 00:45.63 (Saving: 00:00.10)
+
+FRAME sebet 72 45.6
+Time: 00:45.29 (Saving: 00:00.11)
+
+FRAME sebet 73 45.3
+Time: 00:45.60 (Saving: 00:00.10)
+
+FRAME sebet 74 45.6
+Time: 00:45.58 (Saving: 00:00.10)
+
+FRAME sebet 75 45.6
+Time: 00:45.69 (Saving: 00:00.10)
+
+FRAME sebet 76 45.7
+Time: 00:45.44 (Saving: 00:00.12)
+
+FRAME sebet 77 45.5
+Time: 00:45.34 (Saving: 00:00.10)
+
+FRAME sebet 78 45.4
+Time: 00:45.56 (Saving: 00:00.10)
+
+FRAME sebet 79 45.6
+Time: 00:45.64 (Saving: 00:00.10)
+
+FRAME sebet 80 45.7
+Time: 00:45.39 (Saving: 00:00.10)
+
+FRAME sebet 81 45.4
+Time: 00:45.34 (Saving: 00:00.10)
+
+FRAME sebet 82 45.4
+Time: 00:45.68 (Saving: 00:00.10)
+
+FRAME sebet 83 45.7
+Time: 00:45.84 (Saving: 00:00.10)
+
+FRAME sebet 84 45.9
+Time: 00:45.56 (Saving: 00:00.10)
+
+FRAME sebet 85 45.6
+Time: 00:45.40 (Saving: 00:00.10)
+
+FRAME sebet 86 45.4
+Time: 00:45.86 (Saving: 00:00.10)
+
+FRAME sebet 87 45.9
+Time: 00:45.89 (Saving: 00:00.11)
+
+FRAME sebet 88 45.9
+Time: 00:45.60 (Saving: 00:00.10)
+
+FRAME sebet 89 45.6
+Time: 00:45.42 (Saving: 00:00.10)
+
+FRAME sebet 90 45.4
+Time: 00:45.99 (Saving: 00:00.10)
+
+FRAME sebet 91 46.0
+Time: 00:45.99 (Saving: 00:00.10)
+
+FRAME sebet 92 46.0
+Time: 00:46.05 (Saving: 00:00.10)
+
+FRAME sebet 93 46.1
+Time: 00:45.77 (Saving: 00:00.10)
+
+FRAME sebet 94 45.8
+Time: 00:46.18 (Saving: 00:00.10)
+
+FRAME sebet 95 46.2
+Time: 00:46.29 (Saving: 00:00.10)
+
+FRAME sebet 96 46.3
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME sebet 97 46.2
+Time: 00:46.07 (Saving: 00:00.10)
+
+FRAME sebet 98 46.1
+Time: 00:45.92 (Saving: 00:00.10)
+
+FRAME sebet 99 45.9
+Time: 00:46.42 (Saving: 00:00.10)
+
+FRAME sebet 100 46.4
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME sebet 101 46.5
+Time: 00:46.25 (Saving: 00:00.10)
+
+FRAME sebet 102 46.3
+Time: 00:46.14 (Saving: 00:00.11)
+
+FRAME sebet 103 46.2
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME sebet 104 46.5
+Time: 00:46.49 (Saving: 00:00.10)
+
+FRAME sebet 105 46.5
+Time: 00:46.43 (Saving: 00:00.10)
+
+FRAME sebet 106 46.4
+Time: 00:46.06 (Saving: 00:00.10)
+
+FRAME sebet 107 46.1
+Time: 00:46.34 (Saving: 00:00.11)
+
+FRAME sebet 108 46.4
+Time: 00:46.46 (Saving: 00:00.10)
+
+FRAME sebet 109 46.5
+Time: 00:46.39 (Saving: 00:00.11)
+
+FRAME sebet 110 46.4
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME sebet 111 46.3
+Time: 00:45.90 (Saving: 00:00.10)
+
+FRAME sebet 112 45.9
+Time: 00:46.36 (Saving: 00:00.10)
+
+FRAME sebet 113 46.4
+Time: 00:46.38 (Saving: 00:00.10)
+
+FRAME sebet 114 46.4
+Time: 00:46.27 (Saving: 00:00.10)
+
+FRAME sebet 115 46.3
+Time: 00:46.48 (Saving: 00:00.10)
+
+FRAME sebet 116 46.5
+Time: 00:46.86 (Saving: 00:00.10)
+
+FRAME sebet 117 46.9
+Time: 00:46.90 (Saving: 00:00.10)
+
+FRAME sebet 118 46.9
+Time: 00:46.86 (Saving: 00:00.10)
+
+FRAME sebet 119 46.9
+Time: 00:46.72 (Saving: 00:00.10)
+
+FRAME sebet 120 46.7
+Time: 00:46.50 (Saving: 00:00.10)
+
+FRAME sebet 121 46.5
+Time: 00:46.96 (Saving: 00:00.10)
+
+FRAME sebet 122 47.0
+Time: 00:46.84 (Saving: 00:00.10)
+
+FRAME sebet 123 46.9
+Time: 00:46.83 (Saving: 00:00.10)
+
+FRAME sebet 124 46.8
+Time: 00:46.63 (Saving: 00:00.10)
+
+FRAME sebet 125 46.6
+Time: 00:46.88 (Saving: 00:00.10)
+
+FRAME sebet 126 46.9
+Time: 00:46.78 (Saving: 00:00.10)
+
+FRAME sebet 127 46.8
+Time: 00:46.75 (Saving: 00:00.10)
+
+FRAME sebet 128 46.8
+Time: 00:46.45 (Saving: 00:00.10)
+
+FRAME sebet 129 46.5
+Time: 00:46.33 (Saving: 00:00.10)
+
+FRAME sebet 130 46.3
+Time: 00:46.56 (Saving: 00:00.10)
+
+FRAME sebet 131 46.6
+Time: 00:46.44 (Saving: 00:00.10)
+
+FRAME sebet 132 46.5
+Time: 00:46.35 (Saving: 00:00.10)
+
+FRAME sebet 133 46.4
+Time: 00:45.91 (Saving: 00:00.10)
+
+FRAME sebet 134 45.9

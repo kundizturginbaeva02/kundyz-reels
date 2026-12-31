@@ -1,0 +1,405 @@
+Time: 00:32.67 (Saving: 00:00.20)
+
+FRAME dybys 0 32.7
+Time: 00:32.51 (Saving: 00:00.11)
+
+FRAME dybys 1 32.5
+Time: 00:32.32 (Saving: 00:00.11)
+
+FRAME dybys 2 32.3
+Time: 00:32.34 (Saving: 00:00.10)
+
+FRAME dybys 3 32.4
+Time: 00:32.57 (Saving: 00:00.10)
+
+FRAME dybys 4 32.6
+Time: 00:32.90 (Saving: 00:00.10)
+
+FRAME dybys 5 32.9
+Time: 00:32.72 (Saving: 00:00.10)
+
+FRAME dybys 6 32.7
+Time: 00:33.61 (Saving: 00:00.10)
+
+FRAME dybys 7 33.6
+Time: 00:33.93 (Saving: 00:00.11)
+
+FRAME dybys 8 33.9
+Time: 00:34.02 (Saving: 00:00.11)
+
+FRAME dybys 9 34.0
+Time: 00:34.20 (Saving: 00:00.10)
+
+FRAME dybys 10 34.2
+Time: 00:34.64 (Saving: 00:00.11)
+
+FRAME dybys 11 34.7
+Time: 00:34.80 (Saving: 00:00.11)
+
+FRAME dybys 12 34.8
+Time: 00:35.04 (Saving: 00:00.11)
+
+FRAME dybys 13 35.1
+Time: 00:35.20 (Saving: 00:00.11)
+
+FRAME dybys 14 35.2
+Time: 00:35.06 (Saving: 00:00.11)
+
+FRAME dybys 15 35.1
+Time: 00:35.09 (Saving: 00:00.11)
+
+FRAME dybys 16 35.1
+Time: 00:35.71 (Saving: 00:00.11)
+
+FRAME dybys 17 35.7
+Time: 00:36.27 (Saving: 00:00.11)
+
+FRAME dybys 18 36.3
+Time: 00:37.08 (Saving: 00:00.11)
+
+FRAME dybys 19 37.1
+Time: 00:37.50 (Saving: 00:00.11)
+
+FRAME dybys 20 37.5
+Time: 00:37.69 (Saving: 00:00.11)
+
+FRAME dybys 21 37.7
+Time: 00:37.67 (Saving: 00:00.11)
+
+FRAME dybys 22 37.7
+Time: 00:37.41 (Saving: 00:00.11)
+
+FRAME dybys 23 37.4
+Time: 00:37.77 (Saving: 00:00.11)
+
+FRAME dybys 24 37.8
+Time: 00:37.80 (Saving: 00:00.11)
+
+FRAME dybys 25 37.8
+Time: 00:37.61 (Saving: 00:00.11)
+
+FRAME dybys 26 37.6
+Time: 00:37.31 (Saving: 00:00.11)
+
+FRAME dybys 27 37.3
+Time: 00:37.74 (Saving: 00:00.11)
+
+FRAME dybys 28 37.8
+Time: 00:37.64 (Saving: 00:00.11)
+
+FRAME dybys 29 37.7
+Time: 00:37.72 (Saving: 00:00.11)
+
+FRAME dybys 30 37.7
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 31 37.6
+Time: 00:37.34 (Saving: 00:00.11)
+
+FRAME dybys 32 37.4
+Time: 00:37.58 (Saving: 00:00.12)
+
+FRAME dybys 33 37.6
+Time: 00:37.91 (Saving: 00:00.11)
+
+FRAME dybys 34 37.9
+Time: 00:37.99 (Saving: 00:00.11)
+
+FRAME dybys 35 38.0
+Time: 00:37.94 (Saving: 00:00.11)
+
+FRAME dybys 36 38.0
+Time: 00:37.98 (Saving: 00:00.12)
+
+FRAME dybys 37 38.0
+Time: 00:38.22 (Saving: 00:00.11)
+
+FRAME dybys 38 38.2
+Time: 00:37.98 (Saving: 00:00.11)
+
+FRAME dybys 39 38.0
+Time: 00:37.87 (Saving: 00:00.11)
+
+FRAME dybys 40 37.9
+Time: 00:38.08 (Saving: 00:00.11)
+
+FRAME dybys 41 38.1
+Time: 00:37.81 (Saving: 00:00.11)
+
+FRAME dybys 42 37.8
+Time: 00:37.83 (Saving: 00:00.11)
+
+FRAME dybys 43 37.8
+Time: 00:37.94 (Saving: 00:00.11)
+
+FRAME dybys 44 38.0
+Time: 00:37.90 (Saving: 00:00.11)
+
+FRAME dybys 45 37.9
+Time: 00:38.01 (Saving: 00:00.11)
+
+FRAME dybys 46 38.0
+Time: 00:38.12 (Saving: 00:00.12)
+
+FRAME dybys 47 38.1
+Time: 00:39.03 (Saving: 00:00.12)
+
+FRAME dybys 48 39.0
+Time: 00:38.19 (Saving: 00:00.11)
+
+FRAME dybys 49 38.2
+Time: 00:38.10 (Saving: 00:00.11)
+
+FRAME dybys 50 38.1
+Time: 00:38.21 (Saving: 00:00.11)
+
+FRAME dybys 51 38.2
+Time: 00:38.14 (Saving: 00:00.11)
+
+FRAME dybys 52 38.2
+Time: 00:38.02 (Saving: 00:00.11)
+
+FRAME dybys 53 38.0
+Time: 00:37.51 (Saving: 00:00.11)
+
+FRAME dybys 54 37.5
+Time: 00:37.64 (Saving: 00:00.11)
+
+FRAME dybys 55 37.6
+Time: 00:37.50 (Saving: 00:00.11)
+
+FRAME dybys 56 37.5
+Time: 00:37.56 (Saving: 00:00.11)
+
+FRAME dybys 57 37.6
+Time: 00:37.60 (Saving: 00:00.11)
+
+FRAME dybys 58 37.6
+Time: 00:37.52 (Saving: 00:00.11)
+
+FRAME dybys 59 37.5
+Time: 00:37.64 (Saving: 00:00.11)
+
+FRAME dybys 60 37.6
+Time: 00:37.53 (Saving: 00:00.10)
+
+FRAME dybys 61 37.5
+Time: 00:37.54 (Saving: 00:00.11)
+
+FRAME dybys 62 37.5
+Time: 00:37.63 (Saving: 00:00.11)
+
+FRAME dybys 63 37.6
+Time: 00:37.46 (Saving: 00:00.11)
+
+FRAME dybys 64 37.5
+Time: 00:37.50 (Saving: 00:00.11)
+
+FRAME dybys 65 37.5
+Time: 00:37.56 (Saving: 00:00.11)
+
+FRAME dybys 66 37.6
+Time: 00:37.42 (Saving: 00:00.11)
+
+FRAME dybys 67 37.4
+Time: 00:37.47 (Saving: 00:00.11)
+
+FRAME dybys 68 37.5
+Time: 00:37.50 (Saving: 00:00.11)
+
+FRAME dybys 69 37.5
+Time: 00:37.57 (Saving: 00:00.11)
+
+FRAME dybys 70 37.6
+Time: 00:37.61 (Saving: 00:00.11)
+
+FRAME dybys 71 37.6
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 72 37.6
+Time: 00:37.53 (Saving: 00:00.11)
+
+FRAME dybys 73 37.5
+Time: 00:37.51 (Saving: 00:00.11)
+
+FRAME dybys 74 37.5
+Time: 00:37.53 (Saving: 00:00.11)
+
+FRAME dybys 75 37.5
+Time: 00:37.65 (Saving: 00:00.11)
+
+FRAME dybys 76 37.7
+Time: 00:37.66 (Saving: 00:00.11)
+
+FRAME dybys 77 37.7
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 78 37.6
+Time: 00:37.63 (Saving: 00:00.10)
+
+FRAME dybys 79 37.6
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 80 37.6
+Time: 00:37.78 (Saving: 00:00.11)
+
+FRAME dybys 81 37.8
+Time: 00:37.67 (Saving: 00:00.11)
+
+FRAME dybys 82 37.7
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 83 37.6
+Time: 00:37.60 (Saving: 00:00.11)
+
+FRAME dybys 84 37.6
+Time: 00:37.61 (Saving: 00:00.10)
+
+FRAME dybys 85 37.6
+Time: 00:37.67 (Saving: 00:00.11)
+
+FRAME dybys 86 37.7
+Time: 00:37.51 (Saving: 00:00.11)
+
+FRAME dybys 87 37.5
+Time: 00:37.46 (Saving: 00:00.11)
+
+FRAME dybys 88 37.5
+Time: 00:37.49 (Saving: 00:00.11)
+
+FRAME dybys 89 37.5
+Time: 00:37.53 (Saving: 00:00.11)
+
+FRAME dybys 90 37.5
+Time: 00:37.44 (Saving: 00:00.10)
+
+FRAME dybys 91 37.5
+Time: 00:37.71 (Saving: 00:00.10)
+
+FRAME dybys 92 37.7
+Time: 00:37.61 (Saving: 00:00.11)
+
+FRAME dybys 93 37.6
+Time: 00:37.53 (Saving: 00:00.10)
+
+FRAME dybys 94 37.5
+Time: 00:37.55 (Saving: 00:00.11)
+
+FRAME dybys 95 37.6
+Time: 00:37.59 (Saving: 00:00.11)
+
+FRAME dybys 96 37.6
+Time: 00:37.49 (Saving: 00:00.11)
+
+FRAME dybys 97 37.5
+Time: 00:37.52 (Saving: 00:00.11)
+
+FRAME dybys 98 37.5
+Time: 00:37.39 (Saving: 00:00.11)
+
+FRAME dybys 99 37.4
+Time: 00:37.42 (Saving: 00:00.10)
+
+FRAME dybys 100 37.4
+Time: 00:37.46 (Saving: 00:00.10)
+
+FRAME dybys 101 37.5
+Time: 00:37.39 (Saving: 00:00.11)
+
+FRAME dybys 102 37.4
+Time: 00:37.40 (Saving: 00:00.10)
+
+FRAME dybys 103 37.4
+Time: 00:37.34 (Saving: 00:00.11)
+
+FRAME dybys 104 37.4
+Time: 00:37.41 (Saving: 00:00.10)
+
+FRAME dybys 105 37.4
+Time: 00:37.39 (Saving: 00:00.11)
+
+FRAME dybys 106 37.4
+Time: 00:37.16 (Saving: 00:00.11)
+
+FRAME dybys 107 37.2
+Time: 00:37.29 (Saving: 00:00.11)
+
+FRAME dybys 108 37.3
+Time: 00:37.31 (Saving: 00:00.11)
+
+FRAME dybys 109 37.3
+Time: 00:37.21 (Saving: 00:00.11)
+
+FRAME dybys 110 37.2
+Time: 00:37.33 (Saving: 00:00.10)
+
+FRAME dybys 111 37.3
+Time: 00:37.23 (Saving: 00:00.10)
+
+FRAME dybys 112 37.2
+Time: 00:37.34 (Saving: 00:00.10)
+
+FRAME dybys 113 37.3
+Time: 00:37.20 (Saving: 00:00.11)
+
+FRAME dybys 114 37.2
+Time: 00:37.27 (Saving: 00:00.11)
+
+FRAME dybys 115 37.3
+Time: 00:37.85 (Saving: 00:00.11)
+
+FRAME dybys 116 37.9
+Time: 00:37.95 (Saving: 00:00.11)
+
+FRAME dybys 117 38.0
+Time: 00:37.97 (Saving: 00:00.10)
+
+FRAME dybys 118 38.0
+Time: 00:38.06 (Saving: 00:00.11)
+
+FRAME dybys 119 38.1
+Time: 00:38.12 (Saving: 00:00.10)
+
+FRAME dybys 120 38.1
+Time: 00:38.03 (Saving: 00:00.11)
+
+FRAME dybys 121 38.0
+Time: 00:38.01 (Saving: 00:00.11)
+
+FRAME dybys 122 38.0
+Time: 00:37.97 (Saving: 00:00.11)
+
+FRAME dybys 123 38.0
+Time: 00:38.10 (Saving: 00:00.11)
+
+FRAME dybys 124 38.1
+Time: 00:38.07 (Saving: 00:00.11)
+
+FRAME dybys 125 38.1
+Time: 00:37.92 (Saving: 00:00.10)
+
+FRAME dybys 126 37.9
+Time: 00:38.02 (Saving: 00:00.10)
+
+FRAME dybys 127 38.0
+Time: 00:37.88 (Saving: 00:00.10)
+
+FRAME dybys 128 37.9
+Time: 00:37.99 (Saving: 00:00.11)
+
+FRAME dybys 129 38.0
+Time: 00:38.00 (Saving: 00:00.10)
+
+FRAME dybys 130 38.0
+Time: 00:37.81 (Saving: 00:00.11)
+
+FRAME dybys 131 37.8
+Time: 00:37.92 (Saving: 00:00.11)
+
+FRAME dybys 132 37.9
+Time: 00:38.00 (Saving: 00:00.11)
+
+FRAME dybys 133 38.0
+Time: 00:37.98 (Saving: 00:00.11)
+
+FRAME dybys 134 38.0

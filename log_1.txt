@@ -1,0 +1,405 @@
+Time: 00:21.15 (Saving: 00:00.13)
+
+FRAME telefon_tolyq 0 21.2
+Time: 00:20.53 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 1 20.6
+Time: 00:20.50 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 2 20.5
+Time: 00:20.58 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 3 20.6
+Time: 00:20.68 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 4 20.7
+Time: 00:21.25 (Saving: 00:00.08)
+
+FRAME telefon_tolyq 5 21.3
+Time: 00:21.36 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 6 21.4
+Time: 00:22.37 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 7 22.4
+Time: 00:22.21 (Saving: 00:00.08)
+
+FRAME telefon_tolyq 8 22.2
+Time: 00:22.39 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 9 22.4
+Time: 00:22.36 (Saving: 00:00.06)
+
+FRAME telefon_tolyq 10 22.4
+Time: 00:22.49 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 11 22.5
+Time: 00:22.61 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 12 22.6
+Time: 00:22.72 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 13 22.8
+Time: 00:23.11 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 14 23.1
+Time: 00:23.53 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 15 23.6
+Time: 00:23.65 (Saving: 00:00.08)
+
+FRAME telefon_tolyq 16 23.7
+Time: 00:24.09 (Saving: 00:00.08)
+
+FRAME telefon_tolyq 17 24.1
+Time: 00:24.34 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 18 24.4
+Time: 00:24.60 (Saving: 00:00.08)
+
+FRAME telefon_tolyq 19 24.6
+Time: 00:24.30 (Saving: 00:00.06)
+
+FRAME telefon_tolyq 20 24.3
+Time: 00:24.28 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 21 24.3
+Time: 00:25.49 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 22 25.5
+Time: 00:25.26 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 23 25.3
+Time: 00:25.39 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 24 25.4
+Time: 00:25.49 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 25 25.5
+Time: 00:25.66 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 26 25.7
+Time: 00:26.11 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 27 26.1
+Time: 00:26.29 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 28 26.3
+Time: 00:26.56 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 29 26.6
+Time: 00:26.54 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 30 26.6
+Time: 00:26.62 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 31 26.7
+Time: 00:27.06 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 32 27.1
+Time: 00:26.80 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 33 26.8
+Time: 00:27.00 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 34 27.0
+Time: 00:26.08 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 35 26.1
+Time: 00:26.33 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 36 26.4
+Time: 00:26.51 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 37 26.5
+Time: 00:26.66 (Saving: 00:00.06)
+
+FRAME telefon_tolyq 38 26.7
+Time: 00:26.83 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 39 26.9
+Time: 00:26.67 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 40 26.7
+Time: 00:26.92 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 41 27.0
+Time: 00:26.96 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 42 27.0
+Time: 00:27.21 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 43 27.2
+Time: 00:27.10 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 44 27.1
+Time: 00:27.03 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 45 27.1
+Time: 00:26.47 (Saving: 00:00.06)
+
+FRAME telefon_tolyq 46 26.5
+Time: 00:26.79 (Saving: 00:00.09)
+
+FRAME telefon_tolyq 47 26.8
+Time: 00:27.24 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 48 27.3
+Time: 00:27.97 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 49 28.0
+Time: 00:28.79 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 50 28.8
+Time: 00:29.12 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 51 29.2
+Time: 00:29.02 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 52 29.1
+Time: 00:28.94 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 53 29.0
+Time: 00:28.69 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 54 28.7
+Time: 00:28.07 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 55 28.1
+Time: 00:28.17 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 56 28.2
+Time: 00:28.70 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 57 28.7
+Time: 00:28.86 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 58 28.9
+Time: 00:28.65 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 59 28.7
+Time: 00:28.36 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 60 28.4
+Time: 00:28.35 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 61 28.4
+Time: 00:28.63 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 62 28.7
+Time: 00:28.21 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 63 28.2
+Time: 00:28.39 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 64 28.4
+Time: 00:28.98 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 65 29.0
+Time: 00:28.84 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 66 28.9
+Time: 00:28.87 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 67 28.9
+Time: 00:28.79 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 68 28.8
+Time: 00:28.97 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 69 29.0
+Time: 00:29.32 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 70 29.4
+Time: 00:28.87 (Saving: 00:00.09)
+
+FRAME telefon_tolyq 71 28.9
+Time: 00:29.05 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 72 29.1
+Time: 00:29.58 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 73 29.6
+Time: 00:29.55 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 74 29.6
+Time: 00:29.66 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 75 29.7
+Time: 00:29.84 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 76 29.9
+Time: 00:29.64 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 77 29.7
+Time: 00:29.73 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 78 29.8
+Time: 00:29.87 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 79 29.9
+Time: 00:29.93 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 80 30.0
+Time: 00:29.63 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 81 29.7
+Time: 00:29.49 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 82 29.5
+Time: 00:28.83 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 83 28.9
+Time: 00:28.85 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 84 28.9
+Time: 00:28.86 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 85 28.9
+Time: 00:28.57 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 86 28.6
+Time: 00:28.51 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 87 28.5
+Time: 00:28.43 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 88 28.5
+Time: 00:28.48 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 89 28.5
+Time: 00:29.07 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 90 29.1
+Time: 00:29.20 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 91 29.2
+Time: 00:29.12 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 92 29.2
+Time: 00:28.99 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 93 29.0
+Time: 00:29.25 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 94 29.3
+Time: 00:28.83 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 95 28.9
+Time: 00:29.03 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 96 29.1
+Time: 00:28.65 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 97 28.7
+Time: 00:28.99 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 98 29.0
+Time: 00:28.44 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 99 28.5
+Time: 00:28.47 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 100 28.5
+Time: 00:28.46 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 101 28.5
+Time: 00:28.20 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 102 28.2
+Time: 00:28.55 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 103 28.6
+Time: 00:27.59 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 104 27.6
+Time: 00:27.75 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 105 27.8
+Time: 00:28.40 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 106 28.4
+Time: 00:28.01 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 107 28.0
+Time: 00:27.56 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 108 27.6
+Time: 00:27.39 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 109 27.4
+Time: 00:27.52 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 110 27.6
+Time: 00:27.87 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 111 27.9
+Time: 00:28.08 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 112 28.1
+Time: 00:28.60 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 113 28.6
+Time: 00:29.02 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 114 29.1
+Time: 00:28.96 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 115 29.0
+Time: 00:29.20 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 116 29.2
+Time: 00:29.44 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 117 29.5
+Time: 00:27.85 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 118 27.9
+Time: 00:28.65 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 119 28.7
+Time: 00:28.28 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 120 28.3
+Time: 00:28.24 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 121 28.3
+Time: 00:27.61 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 122 27.6
+Time: 00:27.15 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 123 27.2
+Time: 00:27.21 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 124 27.2
+Time: 00:27.03 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 125 27.1
+Time: 00:26.89 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 126 26.9
+Time: 00:26.50 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 127 26.5
+Time: 00:27.20 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 128 27.2
+Time: 00:27.35 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 129 27.4
+Time: 00:27.55 (Saving: 00:00.06)
+
+FRAME telefon_tolyq 130 27.6
+Time: 00:27.41 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 131 27.4
+Time: 00:27.44 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 132 27.5
+Time: 00:28.17 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 133 28.2
+Time: 00:28.06 (Saving: 00:00.07)
+
+FRAME telefon_tolyq 134 28.1

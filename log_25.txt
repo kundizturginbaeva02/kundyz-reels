@@ -1,0 +1,405 @@
+Time: 00:31.92 (Saving: 00:00.17)
+
+FRAME klient 0 31.9
+Time: 00:31.78 (Saving: 00:00.09)
+
+FRAME klient 1 31.8
+Time: 00:31.75 (Saving: 00:00.08)
+
+FRAME klient 2 31.8
+Time: 00:31.72 (Saving: 00:00.08)
+
+FRAME klient 3 31.7
+Time: 00:31.98 (Saving: 00:00.08)
+
+FRAME klient 4 32.0
+Time: 00:32.30 (Saving: 00:00.08)
+
+FRAME klient 5 32.3
+Time: 00:32.95 (Saving: 00:00.08)
+
+FRAME klient 6 33.0
+Time: 00:33.49 (Saving: 00:00.09)
+
+FRAME klient 7 33.5
+Time: 00:33.85 (Saving: 00:00.09)
+
+FRAME klient 8 33.9
+Time: 00:33.95 (Saving: 00:00.09)
+
+FRAME klient 9 34.0
+Time: 00:34.23 (Saving: 00:00.08)
+
+FRAME klient 10 34.2
+Time: 00:34.43 (Saving: 00:00.09)
+
+FRAME klient 11 34.4
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME klient 12 34.7
+Time: 00:34.78 (Saving: 00:00.09)
+
+FRAME klient 13 34.8
+Time: 00:34.96 (Saving: 00:00.09)
+
+FRAME klient 14 35.0
+Time: 00:35.08 (Saving: 00:00.09)
+
+FRAME klient 15 35.1
+Time: 00:35.34 (Saving: 00:00.09)
+
+FRAME klient 16 35.4
+Time: 00:35.49 (Saving: 00:00.09)
+
+FRAME klient 17 35.5
+Time: 00:35.40 (Saving: 00:00.09)
+
+FRAME klient 18 35.4
+Time: 00:35.39 (Saving: 00:00.08)
+
+FRAME klient 19 35.4
+Time: 00:35.50 (Saving: 00:00.09)
+
+FRAME klient 20 35.5
+Time: 00:35.49 (Saving: 00:00.09)
+
+FRAME klient 21 35.5
+Time: 00:35.59 (Saving: 00:00.09)
+
+FRAME klient 22 35.6
+Time: 00:35.24 (Saving: 00:00.09)
+
+FRAME klient 23 35.3
+Time: 00:35.35 (Saving: 00:00.09)
+
+FRAME klient 24 35.4
+Time: 00:35.34 (Saving: 00:00.09)
+
+FRAME klient 25 35.4
+Time: 00:35.48 (Saving: 00:00.09)
+
+FRAME klient 26 35.5
+Time: 00:35.54 (Saving: 00:00.09)
+
+FRAME klient 27 35.6
+Time: 00:35.55 (Saving: 00:00.09)
+
+FRAME klient 28 35.6
+Time: 00:35.51 (Saving: 00:00.09)
+
+FRAME klient 29 35.5
+Time: 00:35.55 (Saving: 00:00.09)
+
+FRAME klient 30 35.6
+Time: 00:35.27 (Saving: 00:00.09)
+
+FRAME klient 31 35.3
+Time: 00:35.31 (Saving: 00:00.09)
+
+FRAME klient 32 35.3
+Time: 00:35.20 (Saving: 00:00.09)
+
+FRAME klient 33 35.2
+Time: 00:35.15 (Saving: 00:00.09)
+
+FRAME klient 34 35.2
+Time: 00:35.14 (Saving: 00:00.09)
+
+FRAME klient 35 35.2
+Time: 00:35.25 (Saving: 00:00.09)
+
+FRAME klient 36 35.3
+Time: 00:35.13 (Saving: 00:00.09)
+
+FRAME klient 37 35.1
+Time: 00:35.12 (Saving: 00:00.09)
+
+FRAME klient 38 35.1
+Time: 00:35.12 (Saving: 00:00.09)
+
+FRAME klient 39 35.1
+Time: 00:35.15 (Saving: 00:00.09)
+
+FRAME klient 40 35.2
+Time: 00:35.06 (Saving: 00:00.09)
+
+FRAME klient 41 35.1
+Time: 00:35.11 (Saving: 00:00.09)
+
+FRAME klient 42 35.1
+Time: 00:35.09 (Saving: 00:00.09)
+
+FRAME klient 43 35.1
+Time: 00:35.29 (Saving: 00:00.09)
+
+FRAME klient 44 35.3
+Time: 00:35.10 (Saving: 00:00.09)
+
+FRAME klient 45 35.1
+Time: 00:35.10 (Saving: 00:00.09)
+
+FRAME klient 46 35.1
+Time: 00:35.01 (Saving: 00:00.09)
+
+FRAME klient 47 35.0
+Time: 00:35.03 (Saving: 00:00.09)
+
+FRAME klient 48 35.0
+Time: 00:35.17 (Saving: 00:00.09)
+
+FRAME klient 49 35.2
+Time: 00:35.08 (Saving: 00:00.09)
+
+FRAME klient 50 35.1
+Time: 00:35.23 (Saving: 00:00.09)
+
+FRAME klient 51 35.2
+Time: 00:35.09 (Saving: 00:00.09)
+
+FRAME klient 52 35.1
+Time: 00:34.99 (Saving: 00:00.09)
+
+FRAME klient 53 35.0
+Time: 00:35.16 (Saving: 00:00.09)
+
+FRAME klient 54 35.2
+Time: 00:35.19 (Saving: 00:00.09)
+
+FRAME klient 55 35.2
+Time: 00:35.25 (Saving: 00:00.09)
+
+FRAME klient 56 35.3
+Time: 00:35.08 (Saving: 00:00.09)
+
+FRAME klient 57 35.1
+Time: 00:35.29 (Saving: 00:00.09)
+
+FRAME klient 58 35.3
+Time: 00:35.31 (Saving: 00:00.09)
+
+FRAME klient 59 35.3
+Time: 00:35.45 (Saving: 00:00.09)
+
+FRAME klient 60 35.5
+Time: 00:35.37 (Saving: 00:00.09)
+
+FRAME klient 61 35.4
+Time: 00:35.36 (Saving: 00:00.09)
+
+FRAME klient 62 35.4
+Time: 00:35.27 (Saving: 00:00.09)
+
+FRAME klient 63 35.3
+Time: 00:35.25 (Saving: 00:00.09)
+
+FRAME klient 64 35.3
+Time: 00:35.31 (Saving: 00:00.09)
+
+FRAME klient 65 35.3
+Time: 00:35.27 (Saving: 00:00.09)
+
+FRAME klient 66 35.3
+Time: 00:35.26 (Saving: 00:00.09)
+
+FRAME klient 67 35.3
+Time: 00:35.23 (Saving: 00:00.09)
+
+FRAME klient 68 35.2
+Time: 00:35.17 (Saving: 00:00.09)
+
+FRAME klient 69 35.2
+Time: 00:35.24 (Saving: 00:00.09)
+
+FRAME klient 70 35.3
+Time: 00:35.26 (Saving: 00:00.09)
+
+FRAME klient 71 35.3
+Time: 00:35.18 (Saving: 00:00.09)
+
+FRAME klient 72 35.2
+Time: 00:35.26 (Saving: 00:00.09)
+
+FRAME klient 73 35.3
+Time: 00:35.39 (Saving: 00:00.09)
+
+FRAME klient 74 35.4
+Time: 00:35.43 (Saving: 00:00.09)
+
+FRAME klient 75 35.4
+Time: 00:35.21 (Saving: 00:00.09)
+
+FRAME klient 76 35.2
+Time: 00:35.21 (Saving: 00:00.09)
+
+FRAME klient 77 35.2
+Time: 00:35.21 (Saving: 00:00.09)
+
+FRAME klient 78 35.2
+Time: 00:35.26 (Saving: 00:00.09)
+
+FRAME klient 79 35.3
+Time: 00:35.29 (Saving: 00:00.09)
+
+FRAME klient 80 35.3
+Time: 00:35.16 (Saving: 00:00.09)
+
+FRAME klient 81 35.2
+Time: 00:35.03 (Saving: 00:00.09)
+
+FRAME klient 82 35.0
+Time: 00:35.12 (Saving: 00:00.09)
+
+FRAME klient 83 35.1
+Time: 00:35.18 (Saving: 00:00.09)
+
+FRAME klient 84 35.2
+Time: 00:35.16 (Saving: 00:00.09)
+
+FRAME klient 85 35.2
+Time: 00:35.10 (Saving: 00:00.09)
+
+FRAME klient 86 35.1
+Time: 00:35.19 (Saving: 00:00.09)
+
+FRAME klient 87 35.2
+Time: 00:35.22 (Saving: 00:00.09)
+
+FRAME klient 88 35.2
+Time: 00:35.15 (Saving: 00:00.09)
+
+FRAME klient 89 35.2
+Time: 00:35.14 (Saving: 00:00.09)
+
+FRAME klient 90 35.2
+Time: 00:35.11 (Saving: 00:00.09)
+
+FRAME klient 91 35.1
+Time: 00:35.12 (Saving: 00:00.09)
+
+FRAME klient 92 35.1
+Time: 00:35.16 (Saving: 00:00.09)
+
+FRAME klient 93 35.2
+Time: 00:35.20 (Saving: 00:00.09)
+
+FRAME klient 94 35.2
+Time: 00:35.19 (Saving: 00:00.09)
+
+FRAME klient 95 35.2
+Time: 00:35.31 (Saving: 00:00.09)
+
+FRAME klient 96 35.3
+Time: 00:35.22 (Saving: 00:00.09)
+
+FRAME klient 97 35.2
+Time: 00:35.13 (Saving: 00:00.09)
+
+FRAME klient 98 35.1
+Time: 00:35.15 (Saving: 00:00.09)
+
+FRAME klient 99 35.2
+Time: 00:35.35 (Saving: 00:00.09)
+
+FRAME klient 100 35.4
+Time: 00:35.22 (Saving: 00:00.09)
+
+FRAME klient 101 35.2
+Time: 00:35.34 (Saving: 00:00.09)
+
+FRAME klient 102 35.4
+Time: 00:35.24 (Saving: 00:00.09)
+
+FRAME klient 103 35.3
+Time: 00:35.24 (Saving: 00:00.09)
+
+FRAME klient 104 35.3
+Time: 00:35.40 (Saving: 00:00.09)
+
+FRAME klient 105 35.4
+Time: 00:35.37 (Saving: 00:00.09)
+
+FRAME klient 106 35.4
+Time: 00:35.60 (Saving: 00:00.09)
+
+FRAME klient 107 35.6
+Time: 00:35.30 (Saving: 00:00.09)
+
+FRAME klient 108 35.3
+Time: 00:35.36 (Saving: 00:00.09)
+
+FRAME klient 109 35.4
+Time: 00:35.46 (Saving: 00:00.09)
+
+FRAME klient 110 35.5
+Time: 00:35.38 (Saving: 00:00.09)
+
+FRAME klient 111 35.4
+Time: 00:35.36 (Saving: 00:00.09)
+
+FRAME klient 112 35.4
+Time: 00:35.35 (Saving: 00:00.09)
+
+FRAME klient 113 35.4
+Time: 00:35.33 (Saving: 00:00.09)
+
+FRAME klient 114 35.3
+Time: 00:35.34 (Saving: 00:00.09)
+
+FRAME klient 115 35.4
+Time: 00:35.40 (Saving: 00:00.09)
+
+FRAME klient 116 35.4
+Time: 00:35.31 (Saving: 00:00.09)
+
+FRAME klient 117 35.3
+Time: 00:35.41 (Saving: 00:00.09)
+
+FRAME klient 118 35.4
+Time: 00:35.37 (Saving: 00:00.09)
+
+FRAME klient 119 35.4
+Time: 00:35.36 (Saving: 00:00.09)
+
+FRAME klient 120 35.4
+Time: 00:35.28 (Saving: 00:00.09)
+
+FRAME klient 121 35.3
+Time: 00:35.20 (Saving: 00:00.09)
+
+FRAME klient 122 35.2
+Time: 00:35.16 (Saving: 00:00.09)
+
+FRAME klient 123 35.2
+Time: 00:35.33 (Saving: 00:00.09)
+
+FRAME klient 124 35.3
+Time: 00:35.14 (Saving: 00:00.09)
+
+FRAME klient 125 35.2
+Time: 00:35.19 (Saving: 00:00.09)
+
+FRAME klient 126 35.2
+Time: 00:35.28 (Saving: 00:00.09)
+
+FRAME klient 127 35.3
+Time: 00:35.10 (Saving: 00:00.09)
+
+FRAME klient 128 35.1
+Time: 00:35.14 (Saving: 00:00.09)
+
+FRAME klient 129 35.2
+Time: 00:35.08 (Saving: 00:00.09)
+
+FRAME klient 130 35.1
+Time: 00:35.15 (Saving: 00:00.09)
+
+FRAME klient 131 35.2
+Time: 00:35.08 (Saving: 00:00.09)
+
+FRAME klient 132 35.1
+Time: 00:35.00 (Saving: 00:00.09)
+
+FRAME klient 133 35.0
+Time: 00:34.99 (Saving: 00:00.09)
+
+FRAME klient 134 35.0

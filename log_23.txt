@@ -1,0 +1,405 @@
+Time: 00:33.94 (Saving: 00:00.16)
+
+FRAME ideya 0 33.9
+Time: 00:33.72 (Saving: 00:00.09)
+
+FRAME ideya 1 33.7
+Time: 00:33.74 (Saving: 00:00.08)
+
+FRAME ideya 2 33.7
+Time: 00:33.77 (Saving: 00:00.08)
+
+FRAME ideya 3 33.8
+Time: 00:34.08 (Saving: 00:00.08)
+
+FRAME ideya 4 34.1
+Time: 00:34.18 (Saving: 00:00.08)
+
+FRAME ideya 5 34.2
+Time: 00:35.09 (Saving: 00:00.08)
+
+FRAME ideya 6 35.1
+Time: 00:36.99 (Saving: 00:00.08)
+
+FRAME ideya 7 37.0
+Time: 00:37.79 (Saving: 00:00.08)
+
+FRAME ideya 8 37.8
+Time: 00:38.19 (Saving: 00:00.08)
+
+FRAME ideya 9 38.2
+Time: 00:38.17 (Saving: 00:00.08)
+
+FRAME ideya 10 38.2
+Time: 00:38.43 (Saving: 00:00.08)
+
+FRAME ideya 11 38.4
+Time: 00:38.07 (Saving: 00:00.09)
+
+FRAME ideya 12 38.1
+Time: 00:37.53 (Saving: 00:00.08)
+
+FRAME ideya 13 37.5
+Time: 00:37.32 (Saving: 00:00.08)
+
+FRAME ideya 14 37.3
+Time: 00:37.11 (Saving: 00:00.08)
+
+FRAME ideya 15 37.1
+Time: 00:37.03 (Saving: 00:00.08)
+
+FRAME ideya 16 37.0
+Time: 00:37.06 (Saving: 00:00.09)
+
+FRAME ideya 17 37.1
+Time: 00:36.89 (Saving: 00:00.08)
+
+FRAME ideya 18 36.9
+Time: 00:37.15 (Saving: 00:00.08)
+
+FRAME ideya 19 37.2
+Time: 00:37.18 (Saving: 00:00.08)
+
+FRAME ideya 20 37.2
+Time: 00:37.07 (Saving: 00:00.08)
+
+FRAME ideya 21 37.1
+Time: 00:39.26 (Saving: 00:00.08)
+
+FRAME ideya 22 39.3
+Time: 00:39.33 (Saving: 00:00.08)
+
+FRAME ideya 23 39.3
+Time: 00:39.23 (Saving: 00:00.08)
+
+FRAME ideya 24 39.2
+Time: 00:39.39 (Saving: 00:00.09)
+
+FRAME ideya 25 39.4
+Time: 00:39.33 (Saving: 00:00.09)
+
+FRAME ideya 26 39.3
+Time: 00:39.28 (Saving: 00:00.09)
+
+FRAME ideya 27 39.3
+Time: 00:39.42 (Saving: 00:00.08)
+
+FRAME ideya 28 39.4
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 29 39.4
+Time: 00:39.37 (Saving: 00:00.08)
+
+FRAME ideya 30 39.4
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 31 39.4
+Time: 00:39.49 (Saving: 00:00.08)
+
+FRAME ideya 32 39.5
+Time: 00:39.33 (Saving: 00:00.08)
+
+FRAME ideya 33 39.3
+Time: 00:39.43 (Saving: 00:00.09)
+
+FRAME ideya 34 39.4
+Time: 00:39.35 (Saving: 00:00.08)
+
+FRAME ideya 35 39.4
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 36 39.4
+Time: 00:39.46 (Saving: 00:00.08)
+
+FRAME ideya 37 39.5
+Time: 00:39.39 (Saving: 00:00.08)
+
+FRAME ideya 38 39.4
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 39 39.4
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 40 39.4
+Time: 00:39.36 (Saving: 00:00.08)
+
+FRAME ideya 41 39.4
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 42 39.4
+Time: 00:39.31 (Saving: 00:00.08)
+
+FRAME ideya 43 39.3
+Time: 00:39.35 (Saving: 00:00.08)
+
+FRAME ideya 44 39.4
+Time: 00:39.56 (Saving: 00:00.08)
+
+FRAME ideya 45 39.6
+Time: 00:39.47 (Saving: 00:00.08)
+
+FRAME ideya 46 39.5
+Time: 00:39.31 (Saving: 00:00.08)
+
+FRAME ideya 47 39.3
+Time: 00:39.47 (Saving: 00:00.09)
+
+FRAME ideya 48 39.5
+Time: 00:39.46 (Saving: 00:00.08)
+
+FRAME ideya 49 39.5
+Time: 00:39.52 (Saving: 00:00.08)
+
+FRAME ideya 50 39.5
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 51 39.4
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 52 39.4
+Time: 00:39.47 (Saving: 00:00.08)
+
+FRAME ideya 53 39.5
+Time: 00:39.40 (Saving: 00:00.08)
+
+FRAME ideya 54 39.4
+Time: 00:39.57 (Saving: 00:00.08)
+
+FRAME ideya 55 39.6
+Time: 00:39.53 (Saving: 00:00.08)
+
+FRAME ideya 56 39.5
+Time: 00:39.49 (Saving: 00:00.08)
+
+FRAME ideya 57 39.5
+Time: 00:39.52 (Saving: 00:00.09)
+
+FRAME ideya 58 39.5
+Time: 00:39.49 (Saving: 00:00.08)
+
+FRAME ideya 59 39.5
+Time: 00:39.53 (Saving: 00:00.08)
+
+FRAME ideya 60 39.5
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 61 39.4
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 62 39.5
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 63 39.4
+Time: 00:39.48 (Saving: 00:00.08)
+
+FRAME ideya 64 39.5
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 65 39.4
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 66 39.5
+Time: 00:39.33 (Saving: 00:00.08)
+
+FRAME ideya 67 39.3
+Time: 00:39.26 (Saving: 00:00.08)
+
+FRAME ideya 68 39.3
+Time: 00:39.36 (Saving: 00:00.08)
+
+FRAME ideya 69 39.4
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 70 39.4
+Time: 00:39.50 (Saving: 00:00.08)
+
+FRAME ideya 71 39.5
+Time: 00:39.53 (Saving: 00:00.09)
+
+FRAME ideya 72 39.5
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 73 39.4
+Time: 00:39.49 (Saving: 00:00.08)
+
+FRAME ideya 74 39.5
+Time: 00:39.39 (Saving: 00:00.09)
+
+FRAME ideya 75 39.4
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 76 39.4
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 77 39.5
+Time: 00:39.47 (Saving: 00:00.08)
+
+FRAME ideya 78 39.5
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 79 39.4
+Time: 00:39.57 (Saving: 00:00.08)
+
+FRAME ideya 80 39.6
+Time: 00:39.45 (Saving: 00:00.08)
+
+FRAME ideya 81 39.5
+Time: 00:39.42 (Saving: 00:00.09)
+
+FRAME ideya 82 39.4
+Time: 00:39.50 (Saving: 00:00.08)
+
+FRAME ideya 83 39.5
+Time: 00:39.29 (Saving: 00:00.08)
+
+FRAME ideya 84 39.3
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 85 39.5
+Time: 00:39.47 (Saving: 00:00.09)
+
+FRAME ideya 86 39.5
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 87 39.5
+Time: 00:39.40 (Saving: 00:00.08)
+
+FRAME ideya 88 39.4
+Time: 00:39.46 (Saving: 00:00.08)
+
+FRAME ideya 89 39.5
+Time: 00:39.46 (Saving: 00:00.08)
+
+FRAME ideya 90 39.5
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 91 39.4
+Time: 00:39.54 (Saving: 00:00.08)
+
+FRAME ideya 92 39.6
+Time: 00:39.41 (Saving: 00:00.09)
+
+FRAME ideya 93 39.4
+Time: 00:39.38 (Saving: 00:00.09)
+
+FRAME ideya 94 39.4
+Time: 00:39.61 (Saving: 00:00.08)
+
+FRAME ideya 95 39.6
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 96 39.4
+Time: 00:39.42 (Saving: 00:00.09)
+
+FRAME ideya 97 39.4
+Time: 00:39.37 (Saving: 00:00.09)
+
+FRAME ideya 98 39.4
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 99 39.4
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 100 39.4
+Time: 00:39.49 (Saving: 00:00.09)
+
+FRAME ideya 101 39.5
+Time: 00:39.46 (Saving: 00:00.09)
+
+FRAME ideya 102 39.5
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 103 39.4
+Time: 00:39.39 (Saving: 00:00.08)
+
+FRAME ideya 104 39.4
+Time: 00:39.42 (Saving: 00:00.09)
+
+FRAME ideya 105 39.4
+Time: 00:39.42 (Saving: 00:00.09)
+
+FRAME ideya 106 39.4
+Time: 00:39.55 (Saving: 00:00.09)
+
+FRAME ideya 107 39.6
+Time: 00:39.44 (Saving: 00:00.09)
+
+FRAME ideya 108 39.5
+Time: 00:39.53 (Saving: 00:00.08)
+
+FRAME ideya 109 39.5
+Time: 00:39.41 (Saving: 00:00.09)
+
+FRAME ideya 110 39.4
+Time: 00:39.35 (Saving: 00:00.08)
+
+FRAME ideya 111 39.4
+Time: 00:39.41 (Saving: 00:00.08)
+
+FRAME ideya 112 39.4
+Time: 00:39.39 (Saving: 00:00.08)
+
+FRAME ideya 113 39.4
+Time: 00:39.40 (Saving: 00:00.08)
+
+FRAME ideya 114 39.4
+Time: 00:39.54 (Saving: 00:00.09)
+
+FRAME ideya 115 39.6
+Time: 00:39.46 (Saving: 00:00.08)
+
+FRAME ideya 116 39.5
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 117 39.4
+Time: 00:39.47 (Saving: 00:00.08)
+
+FRAME ideya 118 39.5
+Time: 00:39.47 (Saving: 00:00.08)
+
+FRAME ideya 119 39.5
+Time: 00:39.41 (Saving: 00:00.09)
+
+FRAME ideya 120 39.4
+Time: 00:39.39 (Saving: 00:00.08)
+
+FRAME ideya 121 39.4
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 122 39.4
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 123 39.3
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 124 39.4
+Time: 00:39.44 (Saving: 00:00.08)
+
+FRAME ideya 125 39.5
+Time: 00:39.28 (Saving: 00:00.08)
+
+FRAME ideya 126 39.3
+Time: 00:39.38 (Saving: 00:00.08)
+
+FRAME ideya 127 39.4
+Time: 00:39.32 (Saving: 00:00.09)
+
+FRAME ideya 128 39.3
+Time: 00:39.50 (Saving: 00:00.08)
+
+FRAME ideya 129 39.5
+Time: 00:39.45 (Saving: 00:00.08)
+
+FRAME ideya 130 39.5
+Time: 00:39.40 (Saving: 00:00.08)
+
+FRAME ideya 131 39.4
+Time: 00:39.38 (Saving: 00:00.09)
+
+FRAME ideya 132 39.4
+Time: 00:39.34 (Saving: 00:00.08)
+
+FRAME ideya 133 39.4
+Time: 00:39.43 (Saving: 00:00.08)
+
+FRAME ideya 134 39.4

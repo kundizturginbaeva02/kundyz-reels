@@ -1,0 +1,405 @@
+Time: 00:36.59 (Saving: 00:00.18)
+
+FRAME saat 0 36.6
+Time: 00:36.21 (Saving: 00:00.11)
+
+FRAME saat 1 36.2
+Time: 00:36.26 (Saving: 00:00.10)
+
+FRAME saat 2 36.3
+Time: 00:36.45 (Saving: 00:00.10)
+
+FRAME saat 3 36.5
+Time: 00:36.21 (Saving: 00:00.11)
+
+FRAME saat 4 36.2
+Time: 00:37.16 (Saving: 00:00.11)
+
+FRAME saat 5 37.2
+Time: 00:37.33 (Saving: 00:00.09)
+
+FRAME saat 6 37.3
+Time: 00:38.99 (Saving: 00:00.09)
+
+FRAME saat 7 39.0
+Time: 00:38.79 (Saving: 00:00.09)
+
+FRAME saat 8 38.8
+Time: 00:39.86 (Saving: 00:00.09)
+
+FRAME saat 9 39.9
+Time: 00:38.28 (Saving: 00:00.09)
+
+FRAME saat 10 38.3
+Time: 00:39.62 (Saving: 00:00.10)
+
+FRAME saat 11 39.6
+Time: 00:40.29 (Saving: 00:00.10)
+
+FRAME saat 12 40.3
+Time: 00:40.27 (Saving: 00:00.10)
+
+FRAME saat 13 40.3
+Time: 00:41.34 (Saving: 00:00.10)
+
+FRAME saat 14 41.4
+Time: 00:40.09 (Saving: 00:00.10)
+
+FRAME saat 15 40.1
+Time: 00:39.79 (Saving: 00:00.10)
+
+FRAME saat 16 39.8
+Time: 00:39.72 (Saving: 00:00.09)
+
+FRAME saat 17 39.7
+Time: 00:39.99 (Saving: 00:00.10)
+
+FRAME saat 18 40.0
+Time: 00:40.15 (Saving: 00:00.10)
+
+FRAME saat 19 40.2
+Time: 00:39.69 (Saving: 00:00.11)
+
+FRAME saat 20 39.7
+Time: 00:39.54 (Saving: 00:00.11)
+
+FRAME saat 21 39.6
+Time: 00:40.50 (Saving: 00:00.10)
+
+FRAME saat 22 40.5
+Time: 00:40.82 (Saving: 00:00.11)
+
+FRAME saat 23 40.8
+Time: 00:40.89 (Saving: 00:00.11)
+
+FRAME saat 24 40.9
+Time: 00:41.35 (Saving: 00:00.10)
+
+FRAME saat 25 41.4
+Time: 00:40.77 (Saving: 00:00.10)
+
+FRAME saat 26 40.8
+Time: 00:40.98 (Saving: 00:00.10)
+
+FRAME saat 27 41.0
+Time: 00:40.92 (Saving: 00:00.10)
+
+FRAME saat 28 40.9
+Time: 00:40.94 (Saving: 00:00.10)
+
+FRAME saat 29 41.0
+Time: 00:41.14 (Saving: 00:00.10)
+
+FRAME saat 30 41.2
+Time: 00:40.16 (Saving: 00:00.10)
+
+FRAME saat 31 40.2
+Time: 00:41.90 (Saving: 00:00.11)
+
+FRAME saat 32 41.9
+Time: 00:41.66 (Saving: 00:00.10)
+
+FRAME saat 33 41.7
+Time: 00:41.08 (Saving: 00:00.10)
+
+FRAME saat 34 41.1
+Time: 00:39.72 (Saving: 00:00.10)
+
+FRAME saat 35 39.7
+Time: 00:39.82 (Saving: 00:00.09)
+
+FRAME saat 36 39.8
+Time: 00:39.79 (Saving: 00:00.10)
+
+FRAME saat 37 39.8
+Time: 00:40.86 (Saving: 00:00.10)
+
+FRAME saat 38 40.9
+Time: 00:41.29 (Saving: 00:00.10)
+
+FRAME saat 39 41.3
+Time: 00:41.66 (Saving: 00:00.10)
+
+FRAME saat 40 41.7
+Time: 00:41.62 (Saving: 00:00.10)
+
+FRAME saat 41 41.6
+Time: 00:40.59 (Saving: 00:00.09)
+
+FRAME saat 42 40.6
+Time: 00:40.15 (Saving: 00:00.10)
+
+FRAME saat 43 40.2
+Time: 00:41.26 (Saving: 00:00.10)
+
+FRAME saat 44 41.3
+Time: 00:40.78 (Saving: 00:00.10)
+
+FRAME saat 45 40.8
+Time: 00:41.23 (Saving: 00:00.10)
+
+FRAME saat 46 41.2
+Time: 00:40.80 (Saving: 00:00.10)
+
+FRAME saat 47 40.8
+Time: 00:41.08 (Saving: 00:00.10)
+
+FRAME saat 48 41.1
+Time: 00:40.05 (Saving: 00:00.11)
+
+FRAME saat 49 40.1
+Time: 00:41.05 (Saving: 00:00.09)
+
+FRAME saat 50 41.1
+Time: 00:40.46 (Saving: 00:00.09)
+
+FRAME saat 51 40.5
+Time: 00:40.35 (Saving: 00:00.10)
+
+FRAME saat 52 40.4
+Time: 00:41.62 (Saving: 00:00.10)
+
+FRAME saat 53 41.6
+Time: 00:40.50 (Saving: 00:00.10)
+
+FRAME saat 54 40.5
+Time: 00:40.90 (Saving: 00:00.10)
+
+FRAME saat 55 40.9
+Time: 00:40.60 (Saving: 00:00.10)
+
+FRAME saat 56 40.6
+Time: 00:40.95 (Saving: 00:00.10)
+
+FRAME saat 57 41.0
+Time: 00:42.31 (Saving: 00:00.10)
+
+FRAME saat 58 42.3
+Time: 00:41.66 (Saving: 00:00.10)
+
+FRAME saat 59 41.7
+Time: 00:40.38 (Saving: 00:00.10)
+
+FRAME saat 60 40.4
+Time: 00:40.54 (Saving: 00:00.10)
+
+FRAME saat 61 40.6
+Time: 00:41.13 (Saving: 00:00.10)
+
+FRAME saat 62 41.1
+Time: 00:41.09 (Saving: 00:00.11)
+
+FRAME saat 63 41.1
+Time: 00:41.98 (Saving: 00:00.11)
+
+FRAME saat 64 42.0
+Time: 00:41.05 (Saving: 00:00.10)
+
+FRAME saat 65 41.1
+Time: 00:41.07 (Saving: 00:00.10)
+
+FRAME saat 66 41.1
+Time: 00:40.99 (Saving: 00:00.10)
+
+FRAME saat 67 41.0
+Time: 00:40.73 (Saving: 00:00.11)
+
+FRAME saat 68 40.7
+Time: 00:40.39 (Saving: 00:00.11)
+
+FRAME saat 69 40.4
+Time: 00:41.77 (Saving: 00:00.11)
+
+FRAME saat 70 41.8
+Time: 00:42.10 (Saving: 00:00.10)
+
+FRAME saat 71 42.1
+Time: 00:41.89 (Saving: 00:00.10)
+
+FRAME saat 72 41.9
+Time: 00:42.21 (Saving: 00:00.10)
+
+FRAME saat 73 42.2
+Time: 00:42.76 (Saving: 00:00.10)
+
+FRAME saat 74 42.8
+Time: 00:42.07 (Saving: 00:00.11)
+
+FRAME saat 75 42.1
+Time: 00:41.53 (Saving: 00:00.10)
+
+FRAME saat 76 41.5
+Time: 00:42.38 (Saving: 00:00.10)
+
+FRAME saat 77 42.4
+Time: 00:42.82 (Saving: 00:00.13)
+
+FRAME saat 78 42.8
+Time: 00:43.10 (Saving: 00:00.11)
+
+FRAME saat 79 43.1
+Time: 00:42.57 (Saving: 00:00.10)
+
+FRAME saat 80 42.6
+Time: 00:41.78 (Saving: 00:00.10)
+
+FRAME saat 81 41.8
+Time: 00:41.24 (Saving: 00:00.10)
+
+FRAME saat 82 41.3
+Time: 00:41.18 (Saving: 00:00.10)
+
+FRAME saat 83 41.2
+Time: 00:40.80 (Saving: 00:00.10)
+
+FRAME saat 84 40.8
+Time: 00:40.99 (Saving: 00:00.10)
+
+FRAME saat 85 41.0
+Time: 00:41.40 (Saving: 00:00.10)
+
+FRAME saat 86 41.4
+Time: 00:40.34 (Saving: 00:00.10)
+
+FRAME saat 87 40.4
+Time: 00:40.55 (Saving: 00:00.10)
+
+FRAME saat 88 40.6
+Time: 00:40.77 (Saving: 00:00.10)
+
+FRAME saat 89 40.8
+Time: 00:41.99 (Saving: 00:00.10)
+
+FRAME saat 90 42.0
+Time: 00:41.84 (Saving: 00:00.10)
+
+FRAME saat 91 41.9
+Time: 00:41.99 (Saving: 00:00.10)
+
+FRAME saat 92 42.0
+Time: 00:41.60 (Saving: 00:00.10)
+
+FRAME saat 93 41.6
+Time: 00:41.53 (Saving: 00:00.10)
+
+FRAME saat 94 41.5
+Time: 00:41.15 (Saving: 00:00.10)
+
+FRAME saat 95 41.2
+Time: 00:40.06 (Saving: 00:00.09)
+
+FRAME saat 96 40.1
+Time: 00:39.01 (Saving: 00:00.09)
+
+FRAME saat 97 39.0
+Time: 00:38.86 (Saving: 00:00.10)
+
+FRAME saat 98 38.9
+Time: 00:38.59 (Saving: 00:00.10)
+
+FRAME saat 99 38.6
+Time: 00:40.03 (Saving: 00:00.11)
+
+FRAME saat 100 40.0
+Time: 00:40.79 (Saving: 00:00.10)
+
+FRAME saat 101 40.8
+Time: 00:40.70 (Saving: 00:00.10)
+
+FRAME saat 102 40.7
+Time: 00:40.69 (Saving: 00:00.10)
+
+FRAME saat 103 40.7
+Time: 00:40.71 (Saving: 00:00.10)
+
+FRAME saat 104 40.7
+Time: 00:40.61 (Saving: 00:00.09)
+
+FRAME saat 105 40.6
+Time: 00:40.84 (Saving: 00:00.10)
+
+FRAME saat 106 40.9
+Time: 00:39.68 (Saving: 00:00.09)
+
+FRAME saat 107 39.7
+Time: 00:39.67 (Saving: 00:00.09)
+
+FRAME saat 108 39.7
+Time: 00:39.93 (Saving: 00:00.10)
+
+FRAME saat 109 39.9
+Time: 00:39.84 (Saving: 00:00.09)
+
+FRAME saat 110 39.9
+Time: 00:38.92 (Saving: 00:00.10)
+
+FRAME saat 111 38.9
+Time: 00:39.23 (Saving: 00:00.09)
+
+FRAME saat 112 39.2
+Time: 00:40.29 (Saving: 00:00.10)
+
+FRAME saat 113 40.3
+Time: 00:40.61 (Saving: 00:00.09)
+
+FRAME saat 114 40.6
+Time: 00:40.50 (Saving: 00:00.10)
+
+FRAME saat 115 40.5
+Time: 00:41.27 (Saving: 00:00.10)
+
+FRAME saat 116 41.3
+Time: 00:40.66 (Saving: 00:00.10)
+
+FRAME saat 117 40.7
+Time: 00:38.95 (Saving: 00:00.09)
+
+FRAME saat 118 39.0
+Time: 00:38.71 (Saving: 00:00.09)
+
+FRAME saat 119 38.7
+Time: 00:39.94 (Saving: 00:00.09)
+
+FRAME saat 120 40.0
+Time: 00:39.48 (Saving: 00:00.10)
+
+FRAME saat 121 39.5
+Time: 00:39.89 (Saving: 00:00.10)
+
+FRAME saat 122 39.9
+Time: 00:40.21 (Saving: 00:00.09)
+
+FRAME saat 123 40.2
+Time: 00:40.31 (Saving: 00:00.10)
+
+FRAME saat 124 40.3
+Time: 00:39.76 (Saving: 00:00.09)
+
+FRAME saat 125 39.8
+Time: 00:39.57 (Saving: 00:00.09)
+
+FRAME saat 126 39.6
+Time: 00:39.42 (Saving: 00:00.09)
+
+FRAME saat 127 39.4
+Time: 00:39.14 (Saving: 00:00.09)
+
+FRAME saat 128 39.2
+Time: 00:37.93 (Saving: 00:00.09)
+
+FRAME saat 129 37.9
+Time: 00:37.95 (Saving: 00:00.09)
+
+FRAME saat 130 38.0
+Time: 00:38.65 (Saving: 00:00.09)
+
+FRAME saat 131 38.7
+Time: 00:38.59 (Saving: 00:00.10)
+
+FRAME saat 132 38.6
+Time: 00:39.21 (Saving: 00:00.09)
+
+FRAME saat 133 39.2
+Time: 00:39.54 (Saving: 00:00.11)
+
+FRAME saat 134 39.6

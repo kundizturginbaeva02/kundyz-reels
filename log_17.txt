@@ -1,0 +1,405 @@
+Time: 00:42.80 (Saving: 00:00.21)
+
+FRAME jurek 0 42.8
+Time: 00:42.36 (Saving: 00:00.11)
+
+FRAME jurek 1 42.4
+Time: 00:42.13 (Saving: 00:00.10)
+
+FRAME jurek 2 42.1
+Time: 00:42.62 (Saving: 00:00.10)
+
+FRAME jurek 3 42.6
+Time: 00:43.00 (Saving: 00:00.10)
+
+FRAME jurek 4 43.0
+Time: 00:42.65 (Saving: 00:00.10)
+
+FRAME jurek 5 42.7
+Time: 00:43.38 (Saving: 00:00.10)
+
+FRAME jurek 6 43.4
+Time: 00:44.80 (Saving: 00:00.10)
+
+FRAME jurek 7 44.8
+Time: 00:45.05 (Saving: 00:00.10)
+
+FRAME jurek 8 45.1
+Time: 00:44.98 (Saving: 00:00.10)
+
+FRAME jurek 9 45.0
+Time: 00:45.42 (Saving: 00:00.10)
+
+FRAME jurek 10 45.4
+Time: 00:45.46 (Saving: 00:00.10)
+
+FRAME jurek 11 45.5
+Time: 00:45.27 (Saving: 00:00.10)
+
+FRAME jurek 12 45.3
+Time: 00:44.72 (Saving: 00:00.10)
+
+FRAME jurek 13 44.7
+Time: 00:44.80 (Saving: 00:00.10)
+
+FRAME jurek 14 44.8
+Time: 00:44.73 (Saving: 00:00.10)
+
+FRAME jurek 15 44.7
+Time: 00:44.93 (Saving: 00:00.11)
+
+FRAME jurek 16 44.9
+Time: 00:44.37 (Saving: 00:00.10)
+
+FRAME jurek 17 44.4
+Time: 00:44.96 (Saving: 00:00.10)
+
+FRAME jurek 18 45.0
+Time: 00:45.03 (Saving: 00:00.10)
+
+FRAME jurek 19 45.0
+Time: 00:44.86 (Saving: 00:00.10)
+
+FRAME jurek 20 44.9
+Time: 00:44.53 (Saving: 00:00.10)
+
+FRAME jurek 21 44.5
+Time: 00:45.04 (Saving: 00:00.10)
+
+FRAME jurek 22 45.1
+Time: 00:45.24 (Saving: 00:00.11)
+
+FRAME jurek 23 45.3
+Time: 00:45.20 (Saving: 00:00.10)
+
+FRAME jurek 24 45.2
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME jurek 25 44.9
+Time: 00:45.19 (Saving: 00:00.10)
+
+FRAME jurek 26 45.2
+Time: 00:45.28 (Saving: 00:00.10)
+
+FRAME jurek 27 45.3
+Time: 00:45.12 (Saving: 00:00.10)
+
+FRAME jurek 28 45.1
+Time: 00:44.75 (Saving: 00:00.10)
+
+FRAME jurek 29 44.8
+Time: 00:45.10 (Saving: 00:00.10)
+
+FRAME jurek 30 45.1
+Time: 00:45.04 (Saving: 00:00.11)
+
+FRAME jurek 31 45.1
+Time: 00:45.03 (Saving: 00:00.10)
+
+FRAME jurek 32 45.0
+Time: 00:44.76 (Saving: 00:00.10)
+
+FRAME jurek 33 44.8
+Time: 00:45.07 (Saving: 00:00.10)
+
+FRAME jurek 34 45.1
+Time: 00:44.97 (Saving: 00:00.10)
+
+FRAME jurek 35 45.0
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME jurek 36 44.9
+Time: 00:44.51 (Saving: 00:00.10)
+
+FRAME jurek 37 44.5
+Time: 00:44.76 (Saving: 00:00.12)
+
+FRAME jurek 38 44.8
+Time: 00:44.73 (Saving: 00:00.11)
+
+FRAME jurek 39 44.7
+Time: 00:44.66 (Saving: 00:00.10)
+
+FRAME jurek 40 44.7
+Time: 00:44.31 (Saving: 00:00.10)
+
+FRAME jurek 41 44.3
+Time: 00:44.71 (Saving: 00:00.10)
+
+FRAME jurek 42 44.7
+Time: 00:44.69 (Saving: 00:00.10)
+
+FRAME jurek 43 44.7
+Time: 00:44.46 (Saving: 00:00.10)
+
+FRAME jurek 44 44.5
+Time: 00:44.08 (Saving: 00:00.10)
+
+FRAME jurek 45 44.1
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME jurek 46 44.6
+Time: 00:44.50 (Saving: 00:00.11)
+
+FRAME jurek 47 44.5
+Time: 00:44.35 (Saving: 00:00.10)
+
+FRAME jurek 48 44.4
+Time: 00:44.17 (Saving: 00:00.10)
+
+FRAME jurek 49 44.2
+Time: 00:44.62 (Saving: 00:00.10)
+
+FRAME jurek 50 44.6
+Time: 00:44.50 (Saving: 00:00.10)
+
+FRAME jurek 51 44.5
+Time: 00:44.27 (Saving: 00:00.10)
+
+FRAME jurek 52 44.3
+Time: 00:44.21 (Saving: 00:00.10)
+
+FRAME jurek 53 44.2
+Time: 00:44.58 (Saving: 00:00.10)
+
+FRAME jurek 54 44.6
+Time: 00:44.49 (Saving: 00:00.10)
+
+FRAME jurek 55 44.5
+Time: 00:44.33 (Saving: 00:00.10)
+
+FRAME jurek 56 44.3
+Time: 00:44.19 (Saving: 00:00.10)
+
+FRAME jurek 57 44.2
+Time: 00:44.64 (Saving: 00:00.10)
+
+FRAME jurek 58 44.7
+Time: 00:44.64 (Saving: 00:00.10)
+
+FRAME jurek 59 44.7
+Time: 00:44.09 (Saving: 00:00.10)
+
+FRAME jurek 60 44.1
+Time: 00:44.34 (Saving: 00:00.10)
+
+FRAME jurek 61 44.4
+Time: 00:44.51 (Saving: 00:00.10)
+
+FRAME jurek 62 44.5
+Time: 00:44.50 (Saving: 00:00.10)
+
+FRAME jurek 63 44.5
+Time: 00:44.13 (Saving: 00:00.10)
+
+FRAME jurek 64 44.1
+Time: 00:44.61 (Saving: 00:00.10)
+
+FRAME jurek 65 44.6
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME jurek 66 44.6
+Time: 00:44.58 (Saving: 00:00.10)
+
+FRAME jurek 67 44.6
+Time: 00:44.25 (Saving: 00:00.10)
+
+FRAME jurek 68 44.3
+Time: 00:44.62 (Saving: 00:00.10)
+
+FRAME jurek 69 44.6
+Time: 00:44.61 (Saving: 00:00.10)
+
+FRAME jurek 70 44.6
+Time: 00:44.47 (Saving: 00:00.10)
+
+FRAME jurek 71 44.5
+Time: 00:44.27 (Saving: 00:00.10)
+
+FRAME jurek 72 44.3
+Time: 00:44.71 (Saving: 00:00.10)
+
+FRAME jurek 73 44.7
+Time: 00:44.62 (Saving: 00:00.10)
+
+FRAME jurek 74 44.6
+Time: 00:44.45 (Saving: 00:00.10)
+
+FRAME jurek 75 44.5
+Time: 00:44.21 (Saving: 00:00.10)
+
+FRAME jurek 76 44.2
+Time: 00:44.74 (Saving: 00:00.10)
+
+FRAME jurek 77 44.7
+Time: 00:44.66 (Saving: 00:00.10)
+
+FRAME jurek 78 44.7
+Time: 00:44.48 (Saving: 00:00.10)
+
+FRAME jurek 79 44.5
+Time: 00:44.07 (Saving: 00:00.10)
+
+FRAME jurek 80 44.1
+Time: 00:44.46 (Saving: 00:00.10)
+
+FRAME jurek 81 44.5
+Time: 00:44.39 (Saving: 00:00.10)
+
+FRAME jurek 82 44.4
+Time: 00:44.21 (Saving: 00:00.10)
+
+FRAME jurek 83 44.2
+Time: 00:44.10 (Saving: 00:00.10)
+
+FRAME jurek 84 44.1
+Time: 00:44.35 (Saving: 00:00.10)
+
+FRAME jurek 85 44.4
+Time: 00:44.42 (Saving: 00:00.10)
+
+FRAME jurek 86 44.4
+Time: 00:44.14 (Saving: 00:00.10)
+
+FRAME jurek 87 44.2
+Time: 00:44.42 (Saving: 00:00.10)
+
+FRAME jurek 88 44.4
+Time: 00:44.51 (Saving: 00:00.10)
+
+FRAME jurek 89 44.5
+Time: 00:44.50 (Saving: 00:00.11)
+
+FRAME jurek 90 44.5
+Time: 00:44.16 (Saving: 00:00.10)
+
+FRAME jurek 91 44.2
+Time: 00:44.50 (Saving: 00:00.11)
+
+FRAME jurek 92 44.5
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME jurek 93 44.6
+Time: 00:44.62 (Saving: 00:00.10)
+
+FRAME jurek 94 44.6
+Time: 00:44.20 (Saving: 00:00.10)
+
+FRAME jurek 95 44.2
+Time: 00:44.75 (Saving: 00:00.11)
+
+FRAME jurek 96 44.8
+Time: 00:44.73 (Saving: 00:00.10)
+
+FRAME jurek 97 44.7
+Time: 00:44.60 (Saving: 00:00.10)
+
+FRAME jurek 98 44.6
+Time: 00:44.42 (Saving: 00:00.10)
+
+FRAME jurek 99 44.4
+Time: 00:45.08 (Saving: 00:00.10)
+
+FRAME jurek 100 45.1
+Time: 00:45.00 (Saving: 00:00.10)
+
+FRAME jurek 101 45.0
+Time: 00:44.79 (Saving: 00:00.10)
+
+FRAME jurek 102 44.8
+Time: 00:44.64 (Saving: 00:00.10)
+
+FRAME jurek 103 44.7
+Time: 00:45.10 (Saving: 00:00.10)
+
+FRAME jurek 104 45.1
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME jurek 105 44.9
+Time: 00:44.74 (Saving: 00:00.10)
+
+FRAME jurek 106 44.8
+Time: 00:44.50 (Saving: 00:00.10)
+
+FRAME jurek 107 44.5
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME jurek 108 45.0
+Time: 00:45.02 (Saving: 00:00.11)
+
+FRAME jurek 109 45.0
+Time: 00:44.73 (Saving: 00:00.10)
+
+FRAME jurek 110 44.7
+Time: 00:44.58 (Saving: 00:00.10)
+
+FRAME jurek 111 44.6
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME jurek 112 44.9
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME jurek 113 45.0
+Time: 00:44.74 (Saving: 00:00.10)
+
+FRAME jurek 114 44.8
+Time: 00:44.57 (Saving: 00:00.10)
+
+FRAME jurek 115 44.6
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME jurek 116 44.9
+Time: 00:45.00 (Saving: 00:00.10)
+
+FRAME jurek 117 45.0
+Time: 00:44.82 (Saving: 00:00.10)
+
+FRAME jurek 118 44.8
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME jurek 119 44.6
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME jurek 120 44.9
+Time: 00:44.90 (Saving: 00:00.10)
+
+FRAME jurek 121 44.9
+Time: 00:44.66 (Saving: 00:00.10)
+
+FRAME jurek 122 44.7
+Time: 00:44.70 (Saving: 00:00.10)
+
+FRAME jurek 123 44.7
+Time: 00:44.86 (Saving: 00:00.11)
+
+FRAME jurek 124 44.9
+Time: 00:45.03 (Saving: 00:00.11)
+
+FRAME jurek 125 45.0
+Time: 00:44.72 (Saving: 00:00.10)
+
+FRAME jurek 126 44.7
+Time: 00:44.44 (Saving: 00:00.10)
+
+FRAME jurek 127 44.5
+Time: 00:44.67 (Saving: 00:00.10)
+
+FRAME jurek 128 44.7
+Time: 00:44.69 (Saving: 00:00.11)
+
+FRAME jurek 129 44.7
+Time: 00:44.45 (Saving: 00:00.10)
+
+FRAME jurek 130 44.5
+Time: 00:44.18 (Saving: 00:00.11)
+
+FRAME jurek 131 44.2
+Time: 00:44.57 (Saving: 00:00.10)
+
+FRAME jurek 132 44.6
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME jurek 133 44.6
+Time: 00:44.12 (Saving: 00:00.11)
+
+FRAME jurek 134 44.1

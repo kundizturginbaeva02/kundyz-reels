@@ -1,0 +1,405 @@
+Time: 00:42.61 (Saving: 00:00.21)
+
+FRAME nysana 0 42.6
+Time: 00:42.25 (Saving: 00:00.11)
+
+FRAME nysana 1 42.3
+Time: 00:41.80 (Saving: 00:00.10)
+
+FRAME nysana 2 41.8
+Time: 00:42.36 (Saving: 00:00.10)
+
+FRAME nysana 3 42.4
+Time: 00:42.58 (Saving: 00:00.10)
+
+FRAME nysana 4 42.6
+Time: 00:42.62 (Saving: 00:00.11)
+
+FRAME nysana 5 42.6
+Time: 00:43.37 (Saving: 00:00.10)
+
+FRAME nysana 6 43.4
+Time: 00:46.34 (Saving: 00:00.10)
+
+FRAME nysana 7 46.3
+Time: 00:47.65 (Saving: 00:00.10)
+
+FRAME nysana 8 47.7
+Time: 00:48.08 (Saving: 00:00.10)
+
+FRAME nysana 9 48.1
+Time: 00:47.78 (Saving: 00:00.10)
+
+FRAME nysana 10 47.8
+Time: 00:48.05 (Saving: 00:00.10)
+
+FRAME nysana 11 48.1
+Time: 00:47.87 (Saving: 00:00.10)
+
+FRAME nysana 12 47.9
+Time: 00:47.07 (Saving: 00:00.10)
+
+FRAME nysana 13 47.1
+Time: 00:46.66 (Saving: 00:00.10)
+
+FRAME nysana 14 46.7
+Time: 00:46.21 (Saving: 00:00.10)
+
+FRAME nysana 15 46.2
+Time: 00:46.52 (Saving: 00:00.10)
+
+FRAME nysana 16 46.5
+Time: 00:46.55 (Saving: 00:00.11)
+
+FRAME nysana 17 46.6
+Time: 00:46.68 (Saving: 00:00.12)
+
+FRAME nysana 18 46.7
+Time: 00:46.38 (Saving: 00:00.10)
+
+FRAME nysana 19 46.4
+Time: 00:46.86 (Saving: 00:00.10)
+
+FRAME nysana 20 46.9
+Time: 00:46.89 (Saving: 00:00.11)
+
+FRAME nysana 21 46.9
+Time: 00:46.81 (Saving: 00:00.10)
+
+FRAME nysana 22 46.8
+Time: 00:46.83 (Saving: 00:00.10)
+
+FRAME nysana 23 46.8
+Time: 00:46.62 (Saving: 00:00.11)
+
+FRAME nysana 24 46.6
+Time: 00:46.99 (Saving: 00:00.10)
+
+FRAME nysana 25 47.0
+Time: 00:46.82 (Saving: 00:00.10)
+
+FRAME nysana 26 46.8
+Time: 00:47.08 (Saving: 00:00.10)
+
+FRAME nysana 27 47.1
+Time: 00:46.69 (Saving: 00:00.10)
+
+FRAME nysana 28 46.7
+Time: 00:47.23 (Saving: 00:00.10)
+
+FRAME nysana 29 47.2
+Time: 00:47.36 (Saving: 00:00.10)
+
+FRAME nysana 30 47.4
+Time: 00:47.47 (Saving: 00:00.11)
+
+FRAME nysana 31 47.5
+Time: 00:47.12 (Saving: 00:00.11)
+
+FRAME nysana 32 47.1
+Time: 00:47.01 (Saving: 00:00.10)
+
+FRAME nysana 33 47.0
+Time: 00:47.36 (Saving: 00:00.10)
+
+FRAME nysana 34 47.4
+Time: 00:47.53 (Saving: 00:00.11)
+
+FRAME nysana 35 47.5
+Time: 00:47.48 (Saving: 00:00.11)
+
+FRAME nysana 36 47.5
+Time: 00:47.11 (Saving: 00:00.10)
+
+FRAME nysana 37 47.1
+Time: 00:46.94 (Saving: 00:00.10)
+
+FRAME nysana 38 46.9
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME nysana 39 47.2
+Time: 00:47.39 (Saving: 00:00.10)
+
+FRAME nysana 40 47.4
+Time: 00:47.33 (Saving: 00:00.11)
+
+FRAME nysana 41 47.3
+Time: 00:47.06 (Saving: 00:00.11)
+
+FRAME nysana 42 47.1
+Time: 00:47.07 (Saving: 00:00.10)
+
+FRAME nysana 43 47.1
+Time: 00:47.52 (Saving: 00:00.10)
+
+FRAME nysana 44 47.5
+Time: 00:47.50 (Saving: 00:00.10)
+
+FRAME nysana 45 47.5
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME nysana 46 47.1
+Time: 00:46.83 (Saving: 00:00.10)
+
+FRAME nysana 47 46.8
+Time: 00:47.33 (Saving: 00:00.10)
+
+FRAME nysana 48 47.3
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME nysana 49 47.3
+Time: 00:47.16 (Saving: 00:00.10)
+
+FRAME nysana 50 47.2
+Time: 00:46.97 (Saving: 00:00.10)
+
+FRAME nysana 51 47.0
+Time: 00:46.92 (Saving: 00:00.10)
+
+FRAME nysana 52 46.9
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME nysana 53 47.2
+Time: 00:47.28 (Saving: 00:00.10)
+
+FRAME nysana 54 47.3
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME nysana 55 47.3
+Time: 00:46.97 (Saving: 00:00.11)
+
+FRAME nysana 56 47.0
+Time: 00:46.96 (Saving: 00:00.10)
+
+FRAME nysana 57 47.0
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME nysana 58 47.2
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME nysana 59 47.2
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME nysana 60 47.1
+Time: 00:46.87 (Saving: 00:00.10)
+
+FRAME nysana 61 46.9
+Time: 00:47.38 (Saving: 00:00.10)
+
+FRAME nysana 62 47.4
+Time: 00:47.49 (Saving: 00:00.10)
+
+FRAME nysana 63 47.5
+Time: 00:47.22 (Saving: 00:00.10)
+
+FRAME nysana 64 47.2
+Time: 00:47.07 (Saving: 00:00.10)
+
+FRAME nysana 65 47.1
+Time: 00:46.87 (Saving: 00:00.10)
+
+FRAME nysana 66 46.9
+Time: 00:47.20 (Saving: 00:00.10)
+
+FRAME nysana 67 47.2
+Time: 00:47.28 (Saving: 00:00.10)
+
+FRAME nysana 68 47.3
+Time: 00:47.18 (Saving: 00:00.10)
+
+FRAME nysana 69 47.2
+Time: 00:46.91 (Saving: 00:00.11)
+
+FRAME nysana 70 46.9
+Time: 00:46.89 (Saving: 00:00.10)
+
+FRAME nysana 71 46.9
+Time: 00:47.22 (Saving: 00:00.10)
+
+FRAME nysana 72 47.2
+Time: 00:47.17 (Saving: 00:00.10)
+
+FRAME nysana 73 47.2
+Time: 00:47.27 (Saving: 00:00.10)
+
+FRAME nysana 74 47.3
+Time: 00:46.88 (Saving: 00:00.11)
+
+FRAME nysana 75 46.9
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME nysana 76 47.3
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME nysana 77 47.3
+Time: 00:47.35 (Saving: 00:00.10)
+
+FRAME nysana 78 47.4
+Time: 00:46.97 (Saving: 00:00.10)
+
+FRAME nysana 79 47.0
+Time: 00:46.92 (Saving: 00:00.10)
+
+FRAME nysana 80 46.9
+Time: 00:47.35 (Saving: 00:00.10)
+
+FRAME nysana 81 47.4
+Time: 00:47.25 (Saving: 00:00.10)
+
+FRAME nysana 82 47.3
+Time: 00:47.04 (Saving: 00:00.10)
+
+FRAME nysana 83 47.0
+Time: 00:46.80 (Saving: 00:00.11)
+
+FRAME nysana 84 46.8
+Time: 00:47.01 (Saving: 00:00.10)
+
+FRAME nysana 85 47.0
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME nysana 86 47.2
+Time: 00:47.15 (Saving: 00:00.10)
+
+FRAME nysana 87 47.2
+Time: 00:46.94 (Saving: 00:00.10)
+
+FRAME nysana 88 47.0
+Time: 00:46.88 (Saving: 00:00.10)
+
+FRAME nysana 89 46.9
+Time: 00:47.09 (Saving: 00:00.10)
+
+FRAME nysana 90 47.1
+Time: 00:47.17 (Saving: 00:00.10)
+
+FRAME nysana 91 47.2
+Time: 00:47.27 (Saving: 00:00.10)
+
+FRAME nysana 92 47.3
+Time: 00:47.08 (Saving: 00:00.10)
+
+FRAME nysana 93 47.1
+Time: 00:46.90 (Saving: 00:00.10)
+
+FRAME nysana 94 46.9
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME nysana 95 47.4
+Time: 00:47.34 (Saving: 00:00.10)
+
+FRAME nysana 96 47.4
+Time: 00:47.16 (Saving: 00:00.10)
+
+FRAME nysana 97 47.2
+Time: 00:47.13 (Saving: 00:00.11)
+
+FRAME nysana 98 47.1
+Time: 00:46.92 (Saving: 00:00.10)
+
+FRAME nysana 99 46.9
+Time: 00:47.33 (Saving: 00:00.10)
+
+FRAME nysana 100 47.3
+Time: 00:47.36 (Saving: 00:00.10)
+
+FRAME nysana 101 47.4
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME nysana 102 47.2
+Time: 00:46.82 (Saving: 00:00.11)
+
+FRAME nysana 103 46.8
+Time: 00:47.27 (Saving: 00:00.12)
+
+FRAME nysana 104 47.3
+Time: 00:47.23 (Saving: 00:00.11)
+
+FRAME nysana 105 47.2
+Time: 00:47.31 (Saving: 00:00.12)
+
+FRAME nysana 106 47.3
+Time: 00:47.13 (Saving: 00:00.11)
+
+FRAME nysana 107 47.1
+Time: 00:46.89 (Saving: 00:00.11)
+
+FRAME nysana 108 46.9
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME nysana 109 47.2
+Time: 00:47.39 (Saving: 00:00.10)
+
+FRAME nysana 110 47.4
+Time: 00:47.35 (Saving: 00:00.10)
+
+FRAME nysana 111 47.4
+Time: 00:47.07 (Saving: 00:00.12)
+
+FRAME nysana 112 47.1
+Time: 00:47.00 (Saving: 00:00.10)
+
+FRAME nysana 113 47.0
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME nysana 114 47.3
+Time: 00:47.38 (Saving: 00:00.11)
+
+FRAME nysana 115 47.4
+Time: 00:47.11 (Saving: 00:00.10)
+
+FRAME nysana 116 47.1
+Time: 00:47.03 (Saving: 00:00.10)
+
+FRAME nysana 117 47.0
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME nysana 118 47.3
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME nysana 119 47.2
+Time: 00:47.11 (Saving: 00:00.10)
+
+FRAME nysana 120 47.1
+Time: 00:47.02 (Saving: 00:00.10)
+
+FRAME nysana 121 47.0
+Time: 00:46.88 (Saving: 00:00.10)
+
+FRAME nysana 122 46.9
+Time: 00:47.32 (Saving: 00:00.10)
+
+FRAME nysana 123 47.3
+Time: 00:47.18 (Saving: 00:00.10)
+
+FRAME nysana 124 47.2
+Time: 00:47.27 (Saving: 00:00.10)
+
+FRAME nysana 125 47.3
+Time: 00:46.97 (Saving: 00:00.10)
+
+FRAME nysana 126 47.0
+Time: 00:46.94 (Saving: 00:00.10)
+
+FRAME nysana 127 46.9
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME nysana 128 47.2
+Time: 00:47.25 (Saving: 00:00.10)
+
+FRAME nysana 129 47.3
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME nysana 130 47.2
+Time: 00:46.85 (Saving: 00:00.11)
+
+FRAME nysana 131 46.9
+Time: 00:47.20 (Saving: 00:00.11)
+
+FRAME nysana 132 47.2
+Time: 00:47.20 (Saving: 00:00.11)
+
+FRAME nysana 133 47.2
+Time: 00:47.24 (Saving: 00:00.11)
+
+FRAME nysana 134 47.3

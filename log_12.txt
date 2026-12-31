@@ -1,0 +1,405 @@
+Time: 00:23.79 (Saving: 00:00.15)
+
+FRAME juldyz 0 23.8
+Time: 00:23.63 (Saving: 00:00.08)
+
+FRAME juldyz 1 23.6
+Time: 00:23.54 (Saving: 00:00.08)
+
+FRAME juldyz 2 23.5
+Time: 00:23.56 (Saving: 00:00.08)
+
+FRAME juldyz 3 23.6
+Time: 00:23.73 (Saving: 00:00.08)
+
+FRAME juldyz 4 23.7
+Time: 00:23.69 (Saving: 00:00.08)
+
+FRAME juldyz 5 23.7
+Time: 00:23.64 (Saving: 00:00.08)
+
+FRAME juldyz 6 23.7
+Time: 00:24.38 (Saving: 00:00.08)
+
+FRAME juldyz 7 24.4
+Time: 00:24.41 (Saving: 00:00.08)
+
+FRAME juldyz 8 24.4
+Time: 00:24.64 (Saving: 00:00.08)
+
+FRAME juldyz 9 24.7
+Time: 00:24.59 (Saving: 00:00.08)
+
+FRAME juldyz 10 24.6
+Time: 00:24.50 (Saving: 00:00.08)
+
+FRAME juldyz 11 24.5
+Time: 00:24.46 (Saving: 00:00.08)
+
+FRAME juldyz 12 24.5
+Time: 00:24.45 (Saving: 00:00.08)
+
+FRAME juldyz 13 24.5
+Time: 00:24.53 (Saving: 00:00.08)
+
+FRAME juldyz 14 24.5
+Time: 00:24.43 (Saving: 00:00.08)
+
+FRAME juldyz 15 24.4
+Time: 00:24.41 (Saving: 00:00.08)
+
+FRAME juldyz 16 24.4
+Time: 00:24.47 (Saving: 00:00.08)
+
+FRAME juldyz 17 24.5
+Time: 00:24.53 (Saving: 00:00.08)
+
+FRAME juldyz 18 24.5
+Time: 00:24.62 (Saving: 00:00.08)
+
+FRAME juldyz 19 24.6
+Time: 00:24.59 (Saving: 00:00.08)
+
+FRAME juldyz 20 24.6
+Time: 00:24.91 (Saving: 00:00.08)
+
+FRAME juldyz 21 24.9
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 22 24.9
+Time: 00:24.92 (Saving: 00:00.08)
+
+FRAME juldyz 23 24.9
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 24 25.0
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 25 25.0
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME juldyz 26 25.1
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME juldyz 27 25.1
+Time: 00:24.99 (Saving: 00:00.08)
+
+FRAME juldyz 28 25.0
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 29 24.9
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 30 24.9
+Time: 00:25.01 (Saving: 00:00.08)
+
+FRAME juldyz 31 25.0
+Time: 00:25.02 (Saving: 00:00.08)
+
+FRAME juldyz 32 25.0
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 33 25.0
+Time: 00:25.10 (Saving: 00:00.08)
+
+FRAME juldyz 34 25.1
+Time: 00:24.97 (Saving: 00:00.08)
+
+FRAME juldyz 35 25.0
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 36 24.9
+Time: 00:24.95 (Saving: 00:00.08)
+
+FRAME juldyz 37 25.0
+Time: 00:24.93 (Saving: 00:00.08)
+
+FRAME juldyz 38 24.9
+Time: 00:24.84 (Saving: 00:00.08)
+
+FRAME juldyz 39 24.8
+Time: 00:24.91 (Saving: 00:00.08)
+
+FRAME juldyz 40 24.9
+Time: 00:24.87 (Saving: 00:00.08)
+
+FRAME juldyz 41 24.9
+Time: 00:24.92 (Saving: 00:00.08)
+
+FRAME juldyz 42 24.9
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 43 24.9
+Time: 00:24.99 (Saving: 00:00.08)
+
+FRAME juldyz 44 25.0
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME juldyz 45 25.1
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 46 25.0
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 47 25.0
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 48 25.0
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 49 25.0
+Time: 00:25.04 (Saving: 00:00.08)
+
+FRAME juldyz 50 25.0
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 51 25.0
+Time: 00:24.79 (Saving: 00:00.08)
+
+FRAME juldyz 52 24.8
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 53 24.9
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 54 24.9
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 55 24.9
+Time: 00:24.89 (Saving: 00:00.08)
+
+FRAME juldyz 56 24.9
+Time: 00:24.94 (Saving: 00:00.08)
+
+FRAME juldyz 57 25.0
+Time: 00:25.11 (Saving: 00:00.08)
+
+FRAME juldyz 58 25.1
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 59 25.0
+Time: 00:24.98 (Saving: 00:00.08)
+
+FRAME juldyz 60 25.0
+Time: 00:24.96 (Saving: 00:00.08)
+
+FRAME juldyz 61 25.0
+Time: 00:25.01 (Saving: 00:00.08)
+
+FRAME juldyz 62 25.0
+Time: 00:25.04 (Saving: 00:00.08)
+
+FRAME juldyz 63 25.1
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME juldyz 64 25.1
+Time: 00:24.94 (Saving: 00:00.08)
+
+FRAME juldyz 65 25.0
+Time: 00:25.02 (Saving: 00:00.09)
+
+FRAME juldyz 66 25.0
+Time: 00:25.05 (Saving: 00:00.08)
+
+FRAME juldyz 67 25.1
+Time: 00:25.03 (Saving: 00:00.08)
+
+FRAME juldyz 68 25.0
+Time: 00:25.05 (Saving: 00:00.08)
+
+FRAME juldyz 69 25.1
+Time: 00:25.03 (Saving: 00:00.08)
+
+FRAME juldyz 70 25.0
+Time: 00:25.03 (Saving: 00:00.08)
+
+FRAME juldyz 71 25.0
+Time: 00:25.02 (Saving: 00:00.08)
+
+FRAME juldyz 72 25.0
+Time: 00:25.02 (Saving: 00:00.08)
+
+FRAME juldyz 73 25.0
+Time: 00:25.09 (Saving: 00:00.08)
+
+FRAME juldyz 74 25.1
+Time: 00:25.10 (Saving: 00:00.08)
+
+FRAME juldyz 75 25.1
+Time: 00:25.06 (Saving: 00:00.08)
+
+FRAME juldyz 76 25.1
+Time: 00:25.05 (Saving: 00:00.08)
+
+FRAME juldyz 77 25.1
+Time: 00:25.02 (Saving: 00:00.08)
+
+FRAME juldyz 78 25.0
+Time: 00:24.81 (Saving: 00:00.08)
+
+FRAME juldyz 79 24.8
+Time: 00:24.98 (Saving: 00:00.08)
+
+FRAME juldyz 80 25.0
+Time: 00:25.03 (Saving: 00:00.08)
+
+FRAME juldyz 81 25.0
+Time: 00:25.01 (Saving: 00:00.08)
+
+FRAME juldyz 82 25.0
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 83 24.9
+Time: 00:24.81 (Saving: 00:00.08)
+
+FRAME juldyz 84 24.8
+Time: 00:24.75 (Saving: 00:00.08)
+
+FRAME juldyz 85 24.8
+Time: 00:24.82 (Saving: 00:00.08)
+
+FRAME juldyz 86 24.8
+Time: 00:24.97 (Saving: 00:00.08)
+
+FRAME juldyz 87 25.0
+Time: 00:24.90 (Saving: 00:00.08)
+
+FRAME juldyz 88 24.9
+Time: 00:24.85 (Saving: 00:00.08)
+
+FRAME juldyz 89 24.9
+Time: 00:24.87 (Saving: 00:00.08)
+
+FRAME juldyz 90 24.9
+Time: 00:24.84 (Saving: 00:00.08)
+
+FRAME juldyz 91 24.8
+Time: 00:24.78 (Saving: 00:00.08)
+
+FRAME juldyz 92 24.8
+Time: 00:24.76 (Saving: 00:00.08)
+
+FRAME juldyz 93 24.8
+Time: 00:24.86 (Saving: 00:00.08)
+
+FRAME juldyz 94 24.9
+Time: 00:24.85 (Saving: 00:00.08)
+
+FRAME juldyz 95 24.9
+Time: 00:24.87 (Saving: 00:00.08)
+
+FRAME juldyz 96 24.9
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 97 25.0
+Time: 00:24.88 (Saving: 00:00.08)
+
+FRAME juldyz 98 24.9
+Time: 00:24.88 (Saving: 00:00.08)
+
+FRAME juldyz 99 24.9
+Time: 00:24.91 (Saving: 00:00.08)
+
+FRAME juldyz 100 24.9
+Time: 00:24.95 (Saving: 00:00.08)
+
+FRAME juldyz 101 25.0
+Time: 00:24.88 (Saving: 00:00.08)
+
+FRAME juldyz 102 24.9
+Time: 00:25.02 (Saving: 00:00.08)
+
+FRAME juldyz 103 25.0
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME juldyz 104 25.1
+Time: 00:25.12 (Saving: 00:00.09)
+
+FRAME juldyz 105 25.1
+Time: 00:25.21 (Saving: 00:00.08)
+
+FRAME juldyz 106 25.2
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME juldyz 107 25.3
+Time: 00:25.30 (Saving: 00:00.08)
+
+FRAME juldyz 108 25.3
+Time: 00:25.48 (Saving: 00:00.08)
+
+FRAME juldyz 109 25.5
+Time: 00:25.25 (Saving: 00:00.08)
+
+FRAME juldyz 110 25.3
+Time: 00:25.17 (Saving: 00:00.08)
+
+FRAME juldyz 111 25.2
+Time: 00:25.09 (Saving: 00:00.08)
+
+FRAME juldyz 112 25.1
+Time: 00:25.21 (Saving: 00:00.08)
+
+FRAME juldyz 113 25.2
+Time: 00:25.24 (Saving: 00:00.08)
+
+FRAME juldyz 114 25.2
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME juldyz 115 25.2
+Time: 00:25.15 (Saving: 00:00.08)
+
+FRAME juldyz 116 25.2
+Time: 00:25.36 (Saving: 00:00.08)
+
+FRAME juldyz 117 25.4
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME juldyz 118 25.1
+Time: 00:25.19 (Saving: 00:00.08)
+
+FRAME juldyz 119 25.2
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME juldyz 120 25.2
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME juldyz 121 25.2
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME juldyz 122 25.1
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME juldyz 123 25.2
+Time: 00:25.15 (Saving: 00:00.08)
+
+FRAME juldyz 124 25.2
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME juldyz 125 25.2
+Time: 00:25.27 (Saving: 00:00.08)
+
+FRAME juldyz 126 25.3
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME juldyz 127 25.2
+Time: 00:25.00 (Saving: 00:00.08)
+
+FRAME juldyz 128 25.0
+Time: 00:25.12 (Saving: 00:00.08)
+
+FRAME juldyz 129 25.1
+Time: 00:25.24 (Saving: 00:00.08)
+
+FRAME juldyz 130 25.2
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME juldyz 131 25.2
+Time: 00:25.11 (Saving: 00:00.08)
+
+FRAME juldyz 132 25.1
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME juldyz 133 25.1
+Time: 00:25.10 (Saving: 00:00.08)
+
+FRAME juldyz 134 25.1

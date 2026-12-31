@@ -1,0 +1,405 @@
+Time: 00:42.51 (Saving: 00:00.21)
+
+FRAME habar 0 42.5
+Time: 00:42.41 (Saving: 00:00.11)
+
+FRAME habar 1 42.4
+Time: 00:42.48 (Saving: 00:00.10)
+
+FRAME habar 2 42.5
+Time: 00:42.16 (Saving: 00:00.10)
+
+FRAME habar 3 42.2
+Time: 00:41.99 (Saving: 00:00.10)
+
+FRAME habar 4 42.0
+Time: 00:42.46 (Saving: 00:00.10)
+
+FRAME habar 5 42.5
+Time: 00:43.26 (Saving: 00:00.10)
+
+FRAME habar 6 43.3
+Time: 00:44.34 (Saving: 00:00.10)
+
+FRAME habar 7 44.4
+Time: 00:44.93 (Saving: 00:00.11)
+
+FRAME habar 8 44.9
+Time: 00:45.36 (Saving: 00:00.11)
+
+FRAME habar 9 45.4
+Time: 00:45.24 (Saving: 00:00.10)
+
+FRAME habar 10 45.2
+Time: 00:44.99 (Saving: 00:00.10)
+
+FRAME habar 11 45.0
+Time: 00:45.09 (Saving: 00:00.10)
+
+FRAME habar 12 45.1
+Time: 00:45.09 (Saving: 00:00.10)
+
+FRAME habar 13 45.1
+Time: 00:45.33 (Saving: 00:00.10)
+
+FRAME habar 14 45.3
+Time: 00:45.17 (Saving: 00:00.10)
+
+FRAME habar 15 45.2
+Time: 00:45.57 (Saving: 00:00.10)
+
+FRAME habar 16 45.6
+Time: 00:45.79 (Saving: 00:00.10)
+
+FRAME habar 17 45.8
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME habar 18 45.9
+Time: 00:45.57 (Saving: 00:00.10)
+
+FRAME habar 19 45.6
+Time: 00:45.88 (Saving: 00:00.10)
+
+FRAME habar 20 45.9
+Time: 00:45.58 (Saving: 00:00.10)
+
+FRAME habar 21 45.6
+Time: 00:45.80 (Saving: 00:00.10)
+
+FRAME habar 22 45.8
+Time: 00:45.80 (Saving: 00:00.11)
+
+FRAME habar 23 45.8
+Time: 00:45.83 (Saving: 00:00.10)
+
+FRAME habar 24 45.8
+Time: 00:46.42 (Saving: 00:00.11)
+
+FRAME habar 25 46.4
+Time: 00:46.49 (Saving: 00:00.11)
+
+FRAME habar 26 46.5
+Time: 00:46.35 (Saving: 00:00.10)
+
+FRAME habar 27 46.4
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME habar 28 46.2
+Time: 00:46.41 (Saving: 00:00.10)
+
+FRAME habar 29 46.4
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME habar 30 46.3
+Time: 00:46.31 (Saving: 00:00.10)
+
+FRAME habar 31 46.3
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME habar 32 45.9
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME habar 33 46.3
+Time: 00:46.28 (Saving: 00:00.10)
+
+FRAME habar 34 46.3
+Time: 00:46.36 (Saving: 00:00.10)
+
+FRAME habar 35 46.4
+Time: 00:46.12 (Saving: 00:00.10)
+
+FRAME habar 36 46.1
+Time: 00:45.96 (Saving: 00:00.10)
+
+FRAME habar 37 46.0
+Time: 00:46.36 (Saving: 00:00.10)
+
+FRAME habar 38 46.4
+Time: 00:46.39 (Saving: 00:00.10)
+
+FRAME habar 39 46.4
+Time: 00:45.96 (Saving: 00:00.10)
+
+FRAME habar 40 46.0
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME habar 41 45.9
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME habar 42 46.3
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME habar 43 46.2
+Time: 00:46.12 (Saving: 00:00.10)
+
+FRAME habar 44 46.1
+Time: 00:45.92 (Saving: 00:00.10)
+
+FRAME habar 45 45.9
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME habar 46 46.2
+Time: 00:46.23 (Saving: 00:00.10)
+
+FRAME habar 47 46.2
+Time: 00:46.11 (Saving: 00:00.10)
+
+FRAME habar 48 46.1
+Time: 00:45.98 (Saving: 00:00.10)
+
+FRAME habar 49 46.0
+Time: 00:45.81 (Saving: 00:00.10)
+
+FRAME habar 50 45.8
+Time: 00:46.09 (Saving: 00:00.10)
+
+FRAME habar 51 46.1
+Time: 00:46.25 (Saving: 00:00.10)
+
+FRAME habar 52 46.3
+Time: 00:45.97 (Saving: 00:00.10)
+
+FRAME habar 53 46.0
+Time: 00:45.76 (Saving: 00:00.10)
+
+FRAME habar 54 45.8
+Time: 00:46.14 (Saving: 00:00.10)
+
+FRAME habar 55 46.2
+Time: 00:46.12 (Saving: 00:00.11)
+
+FRAME habar 56 46.1
+Time: 00:46.12 (Saving: 00:00.11)
+
+FRAME habar 57 46.1
+Time: 00:45.77 (Saving: 00:00.12)
+
+FRAME habar 58 45.8
+Time: 00:46.13 (Saving: 00:00.12)
+
+FRAME habar 59 46.1
+Time: 00:46.10 (Saving: 00:00.12)
+
+FRAME habar 60 46.1
+Time: 00:46.05 (Saving: 00:00.12)
+
+FRAME habar 61 46.1
+Time: 00:45.74 (Saving: 00:00.12)
+
+FRAME habar 62 45.8
+Time: 00:45.86 (Saving: 00:00.10)
+
+FRAME habar 63 45.9
+Time: 00:46.07 (Saving: 00:00.11)
+
+FRAME habar 64 46.1
+Time: 00:46.07 (Saving: 00:00.12)
+
+FRAME habar 65 46.1
+Time: 00:45.88 (Saving: 00:00.11)
+
+FRAME habar 66 45.9
+Time: 00:45.65 (Saving: 00:00.10)
+
+FRAME habar 67 45.7
+Time: 00:45.95 (Saving: 00:00.10)
+
+FRAME habar 68 46.0
+Time: 00:46.01 (Saving: 00:00.10)
+
+FRAME habar 69 46.0
+Time: 00:45.93 (Saving: 00:00.11)
+
+FRAME habar 70 45.9
+Time: 00:45.64 (Saving: 00:00.11)
+
+FRAME habar 71 45.6
+Time: 00:45.98 (Saving: 00:00.11)
+
+FRAME habar 72 46.0
+Time: 00:45.87 (Saving: 00:00.10)
+
+FRAME habar 73 45.9
+Time: 00:45.91 (Saving: 00:00.11)
+
+FRAME habar 74 45.9
+Time: 00:45.52 (Saving: 00:00.11)
+
+FRAME habar 75 45.5
+Time: 00:45.86 (Saving: 00:00.10)
+
+FRAME habar 76 45.9
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME habar 77 45.9
+Time: 00:45.92 (Saving: 00:00.10)
+
+FRAME habar 78 45.9
+Time: 00:45.52 (Saving: 00:00.12)
+
+FRAME habar 79 45.5
+Time: 00:45.64 (Saving: 00:00.11)
+
+FRAME habar 80 45.6
+Time: 00:45.80 (Saving: 00:00.10)
+
+FRAME habar 81 45.8
+Time: 00:45.78 (Saving: 00:00.11)
+
+FRAME habar 82 45.8
+Time: 00:45.56 (Saving: 00:00.11)
+
+FRAME habar 83 45.6
+Time: 00:45.48 (Saving: 00:00.10)
+
+FRAME habar 84 45.5
+Time: 00:46.05 (Saving: 00:00.10)
+
+FRAME habar 85 46.1
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME habar 86 45.9
+Time: 00:45.63 (Saving: 00:00.11)
+
+FRAME habar 87 45.6
+Time: 00:45.58 (Saving: 00:00.11)
+
+FRAME habar 88 45.6
+Time: 00:45.83 (Saving: 00:00.10)
+
+FRAME habar 89 45.8
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME habar 90 45.9
+Time: 00:45.82 (Saving: 00:00.10)
+
+FRAME habar 91 45.8
+Time: 00:45.56 (Saving: 00:00.10)
+
+FRAME habar 92 45.6
+Time: 00:45.95 (Saving: 00:00.10)
+
+FRAME habar 93 46.0
+Time: 00:45.97 (Saving: 00:00.11)
+
+FRAME habar 94 46.0
+Time: 00:46.05 (Saving: 00:00.11)
+
+FRAME habar 95 46.1
+Time: 00:45.61 (Saving: 00:00.10)
+
+FRAME habar 96 45.6
+Time: 00:46.04 (Saving: 00:00.10)
+
+FRAME habar 97 46.1
+Time: 00:45.98 (Saving: 00:00.10)
+
+FRAME habar 98 46.0
+Time: 00:46.01 (Saving: 00:00.10)
+
+FRAME habar 99 46.0
+Time: 00:45.85 (Saving: 00:00.10)
+
+FRAME habar 100 45.9
+Time: 00:45.74 (Saving: 00:00.10)
+
+FRAME habar 101 45.7
+Time: 00:46.14 (Saving: 00:00.10)
+
+FRAME habar 102 46.2
+Time: 00:46.10 (Saving: 00:00.10)
+
+FRAME habar 103 46.1
+Time: 00:45.93 (Saving: 00:00.10)
+
+FRAME habar 104 45.9
+Time: 00:45.73 (Saving: 00:00.11)
+
+FRAME habar 105 45.7
+Time: 00:46.19 (Saving: 00:00.12)
+
+FRAME habar 106 46.2
+Time: 00:46.15 (Saving: 00:00.12)
+
+FRAME habar 107 46.2
+Time: 00:46.01 (Saving: 00:00.12)
+
+FRAME habar 108 46.0
+Time: 00:45.77 (Saving: 00:00.12)
+
+FRAME habar 109 45.8
+Time: 00:46.15 (Saving: 00:00.12)
+
+FRAME habar 110 46.2
+Time: 00:46.20 (Saving: 00:00.12)
+
+FRAME habar 111 46.2
+Time: 00:46.13 (Saving: 00:00.12)
+
+FRAME habar 112 46.1
+Time: 00:45.86 (Saving: 00:00.12)
+
+FRAME habar 113 45.9
+Time: 00:46.20 (Saving: 00:00.11)
+
+FRAME habar 114 46.2
+Time: 00:46.33 (Saving: 00:00.11)
+
+FRAME habar 115 46.3
+Time: 00:46.31 (Saving: 00:00.11)
+
+FRAME habar 116 46.3
+Time: 00:46.07 (Saving: 00:00.10)
+
+FRAME habar 117 46.1
+Time: 00:46.01 (Saving: 00:00.10)
+
+FRAME habar 118 46.0
+Time: 00:46.25 (Saving: 00:00.10)
+
+FRAME habar 119 46.3
+Time: 00:46.28 (Saving: 00:00.11)
+
+FRAME habar 120 46.3
+Time: 00:46.08 (Saving: 00:00.11)
+
+FRAME habar 121 46.1
+Time: 00:45.90 (Saving: 00:00.11)
+
+FRAME habar 122 45.9
+Time: 00:46.27 (Saving: 00:00.11)
+
+FRAME habar 123 46.3
+Time: 00:46.36 (Saving: 00:00.10)
+
+FRAME habar 124 46.4
+Time: 00:46.30 (Saving: 00:00.10)
+
+FRAME habar 125 46.3
+Time: 00:45.93 (Saving: 00:00.11)
+
+FRAME habar 126 45.9
+Time: 00:46.16 (Saving: 00:00.11)
+
+FRAME habar 127 46.2
+Time: 00:46.25 (Saving: 00:00.11)
+
+FRAME habar 128 46.3
+Time: 00:46.22 (Saving: 00:00.10)
+
+FRAME habar 129 46.2
+Time: 00:46.19 (Saving: 00:00.10)
+
+FRAME habar 130 46.2
+Time: 00:45.80 (Saving: 00:00.10)
+
+FRAME habar 131 45.8
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME habar 132 46.2
+Time: 00:46.24 (Saving: 00:00.10)
+
+FRAME habar 133 46.2
+Time: 00:46.10 (Saving: 00:00.10)
+
+FRAME habar 134 46.1

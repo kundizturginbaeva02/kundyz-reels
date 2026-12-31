@@ -1,0 +1,405 @@
+Time: 00:23.53 (Saving: 00:00.15)
+
+FRAME montazh 0 23.5
+Time: 00:23.41 (Saving: 00:00.08)
+
+FRAME montazh 1 23.4
+Time: 00:23.49 (Saving: 00:00.08)
+
+FRAME montazh 2 23.5
+Time: 00:23.43 (Saving: 00:00.08)
+
+FRAME montazh 3 23.4
+Time: 00:23.43 (Saving: 00:00.07)
+
+FRAME montazh 4 23.4
+Time: 00:23.53 (Saving: 00:00.08)
+
+FRAME montazh 5 23.5
+Time: 00:23.94 (Saving: 00:00.08)
+
+FRAME montazh 6 24.0
+Time: 00:25.15 (Saving: 00:00.08)
+
+FRAME montazh 7 25.2
+Time: 00:25.60 (Saving: 00:00.08)
+
+FRAME montazh 8 25.6
+Time: 00:25.79 (Saving: 00:00.08)
+
+FRAME montazh 9 25.8
+Time: 00:25.98 (Saving: 00:00.08)
+
+FRAME montazh 10 26.0
+Time: 00:26.18 (Saving: 00:00.08)
+
+FRAME montazh 11 26.2
+Time: 00:26.34 (Saving: 00:00.08)
+
+FRAME montazh 12 26.3
+Time: 00:26.47 (Saving: 00:00.08)
+
+FRAME montazh 13 26.5
+Time: 00:26.82 (Saving: 00:00.08)
+
+FRAME montazh 14 26.8
+Time: 00:26.94 (Saving: 00:00.08)
+
+FRAME montazh 15 26.9
+Time: 00:26.93 (Saving: 00:00.08)
+
+FRAME montazh 16 26.9
+Time: 00:26.94 (Saving: 00:00.08)
+
+FRAME montazh 17 27.0
+Time: 00:26.84 (Saving: 00:00.08)
+
+FRAME montazh 18 26.9
+Time: 00:26.83 (Saving: 00:00.08)
+
+FRAME montazh 19 26.8
+Time: 00:26.83 (Saving: 00:00.08)
+
+FRAME montazh 20 26.8
+Time: 00:26.90 (Saving: 00:00.08)
+
+FRAME montazh 21 26.9
+Time: 00:27.06 (Saving: 00:00.08)
+
+FRAME montazh 22 27.1
+Time: 00:27.29 (Saving: 00:00.08)
+
+FRAME montazh 23 27.3
+Time: 00:27.55 (Saving: 00:00.08)
+
+FRAME montazh 24 27.6
+Time: 00:27.62 (Saving: 00:00.08)
+
+FRAME montazh 25 27.6
+Time: 00:27.83 (Saving: 00:00.08)
+
+FRAME montazh 26 27.8
+Time: 00:27.91 (Saving: 00:00.08)
+
+FRAME montazh 27 27.9
+Time: 00:27.83 (Saving: 00:00.08)
+
+FRAME montazh 28 27.8
+Time: 00:27.73 (Saving: 00:00.08)
+
+FRAME montazh 29 27.7
+Time: 00:27.68 (Saving: 00:00.08)
+
+FRAME montazh 30 27.7
+Time: 00:27.55 (Saving: 00:00.08)
+
+FRAME montazh 31 27.6
+Time: 00:27.58 (Saving: 00:00.08)
+
+FRAME montazh 32 27.6
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME montazh 33 27.5
+Time: 00:27.51 (Saving: 00:00.08)
+
+FRAME montazh 34 27.5
+Time: 00:27.51 (Saving: 00:00.08)
+
+FRAME montazh 35 27.5
+Time: 00:27.48 (Saving: 00:00.08)
+
+FRAME montazh 36 27.5
+Time: 00:27.53 (Saving: 00:00.08)
+
+FRAME montazh 37 27.5
+Time: 00:27.52 (Saving: 00:00.08)
+
+FRAME montazh 38 27.5
+Time: 00:27.43 (Saving: 00:00.08)
+
+FRAME montazh 39 27.4
+Time: 00:27.47 (Saving: 00:00.08)
+
+FRAME montazh 40 27.5
+Time: 00:27.42 (Saving: 00:00.08)
+
+FRAME montazh 41 27.4
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME montazh 42 27.4
+Time: 00:27.42 (Saving: 00:00.08)
+
+FRAME montazh 43 27.4
+Time: 00:27.34 (Saving: 00:00.08)
+
+FRAME montazh 44 27.4
+Time: 00:27.37 (Saving: 00:00.08)
+
+FRAME montazh 45 27.4
+Time: 00:27.34 (Saving: 00:00.08)
+
+FRAME montazh 46 27.3
+Time: 00:27.28 (Saving: 00:00.08)
+
+FRAME montazh 47 27.3
+Time: 00:27.25 (Saving: 00:00.08)
+
+FRAME montazh 48 27.3
+Time: 00:27.20 (Saving: 00:00.08)
+
+FRAME montazh 49 27.2
+Time: 00:27.25 (Saving: 00:00.08)
+
+FRAME montazh 50 27.3
+Time: 00:27.26 (Saving: 00:00.08)
+
+FRAME montazh 51 27.3
+Time: 00:27.27 (Saving: 00:00.08)
+
+FRAME montazh 52 27.3
+Time: 00:27.48 (Saving: 00:00.08)
+
+FRAME montazh 53 27.5
+Time: 00:27.48 (Saving: 00:00.08)
+
+FRAME montazh 54 27.5
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME montazh 55 27.5
+Time: 00:27.63 (Saving: 00:00.08)
+
+FRAME montazh 56 27.6
+Time: 00:27.50 (Saving: 00:00.08)
+
+FRAME montazh 57 27.5
+Time: 00:27.56 (Saving: 00:00.08)
+
+FRAME montazh 58 27.6
+Time: 00:27.56 (Saving: 00:00.08)
+
+FRAME montazh 59 27.6
+Time: 00:27.56 (Saving: 00:00.08)
+
+FRAME montazh 60 27.6
+Time: 00:27.35 (Saving: 00:00.08)
+
+FRAME montazh 61 27.4
+Time: 00:27.41 (Saving: 00:00.08)
+
+FRAME montazh 62 27.4
+Time: 00:27.41 (Saving: 00:00.08)
+
+FRAME montazh 63 27.4
+Time: 00:27.46 (Saving: 00:00.08)
+
+FRAME montazh 64 27.5
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME montazh 65 27.5
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME montazh 66 27.5
+Time: 00:27.50 (Saving: 00:00.08)
+
+FRAME montazh 67 27.5
+Time: 00:27.30 (Saving: 00:00.08)
+
+FRAME montazh 68 27.3
+Time: 00:27.40 (Saving: 00:00.08)
+
+FRAME montazh 69 27.4
+Time: 00:27.39 (Saving: 00:00.08)
+
+FRAME montazh 70 27.4
+Time: 00:27.41 (Saving: 00:00.08)
+
+FRAME montazh 71 27.4
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME montazh 72 27.5
+Time: 00:27.65 (Saving: 00:00.08)
+
+FRAME montazh 73 27.7
+Time: 00:27.73 (Saving: 00:00.08)
+
+FRAME montazh 74 27.7
+Time: 00:27.57 (Saving: 00:00.08)
+
+FRAME montazh 75 27.6
+Time: 00:27.58 (Saving: 00:00.08)
+
+FRAME montazh 76 27.6
+Time: 00:27.69 (Saving: 00:00.08)
+
+FRAME montazh 77 27.7
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME montazh 78 27.5
+Time: 00:27.40 (Saving: 00:00.08)
+
+FRAME montazh 79 27.4
+Time: 00:27.45 (Saving: 00:00.08)
+
+FRAME montazh 80 27.5
+Time: 00:27.53 (Saving: 00:00.08)
+
+FRAME montazh 81 27.5
+Time: 00:27.46 (Saving: 00:00.08)
+
+FRAME montazh 82 27.5
+Time: 00:27.45 (Saving: 00:00.08)
+
+FRAME montazh 83 27.5
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME montazh 84 27.6
+Time: 00:27.50 (Saving: 00:00.08)
+
+FRAME montazh 85 27.5
+Time: 00:27.65 (Saving: 00:00.08)
+
+FRAME montazh 86 27.7
+Time: 00:27.64 (Saving: 00:00.08)
+
+FRAME montazh 87 27.7
+Time: 00:27.59 (Saving: 00:00.08)
+
+FRAME montazh 88 27.6
+Time: 00:27.68 (Saving: 00:00.08)
+
+FRAME montazh 89 27.7
+Time: 00:27.64 (Saving: 00:00.08)
+
+FRAME montazh 90 27.7
+Time: 00:27.67 (Saving: 00:00.08)
+
+FRAME montazh 91 27.7
+Time: 00:27.72 (Saving: 00:00.08)
+
+FRAME montazh 92 27.7
+Time: 00:27.73 (Saving: 00:00.08)
+
+FRAME montazh 93 27.7
+Time: 00:27.72 (Saving: 00:00.08)
+
+FRAME montazh 94 27.7
+Time: 00:27.89 (Saving: 00:00.08)
+
+FRAME montazh 95 27.9
+Time: 00:27.69 (Saving: 00:00.08)
+
+FRAME montazh 96 27.7
+Time: 00:27.77 (Saving: 00:00.08)
+
+FRAME montazh 97 27.8
+Time: 00:27.80 (Saving: 00:00.08)
+
+FRAME montazh 98 27.8
+Time: 00:27.69 (Saving: 00:00.08)
+
+FRAME montazh 99 27.7
+Time: 00:27.66 (Saving: 00:00.08)
+
+FRAME montazh 100 27.7
+Time: 00:27.71 (Saving: 00:00.08)
+
+FRAME montazh 101 27.7
+Time: 00:27.74 (Saving: 00:00.08)
+
+FRAME montazh 102 27.8
+Time: 00:27.80 (Saving: 00:00.08)
+
+FRAME montazh 103 27.8
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME montazh 104 27.8
+Time: 00:27.97 (Saving: 00:00.08)
+
+FRAME montazh 105 28.0
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME montazh 106 27.8
+Time: 00:27.89 (Saving: 00:00.08)
+
+FRAME montazh 107 27.9
+Time: 00:27.93 (Saving: 00:00.08)
+
+FRAME montazh 108 27.9
+Time: 00:27.93 (Saving: 00:00.08)
+
+FRAME montazh 109 27.9
+Time: 00:27.97 (Saving: 00:00.08)
+
+FRAME montazh 110 28.0
+Time: 00:27.92 (Saving: 00:00.08)
+
+FRAME montazh 111 27.9
+Time: 00:27.99 (Saving: 00:00.08)
+
+FRAME montazh 112 28.0
+Time: 00:28.04 (Saving: 00:00.08)
+
+FRAME montazh 113 28.1
+Time: 00:28.04 (Saving: 00:00.08)
+
+FRAME montazh 114 28.1
+Time: 00:28.15 (Saving: 00:00.08)
+
+FRAME montazh 115 28.2
+Time: 00:28.22 (Saving: 00:00.08)
+
+FRAME montazh 116 28.2
+Time: 00:27.83 (Saving: 00:00.08)
+
+FRAME montazh 117 27.8
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME montazh 118 27.8
+Time: 00:27.98 (Saving: 00:00.08)
+
+FRAME montazh 119 28.0
+Time: 00:28.02 (Saving: 00:00.08)
+
+FRAME montazh 120 28.0
+Time: 00:27.88 (Saving: 00:00.08)
+
+FRAME montazh 121 27.9
+Time: 00:27.89 (Saving: 00:00.08)
+
+FRAME montazh 122 27.9
+Time: 00:27.75 (Saving: 00:00.08)
+
+FRAME montazh 123 27.8
+Time: 00:27.76 (Saving: 00:00.08)
+
+FRAME montazh 124 27.8
+Time: 00:27.63 (Saving: 00:00.08)
+
+FRAME montazh 125 27.6
+Time: 00:27.61 (Saving: 00:00.08)
+
+FRAME montazh 126 27.6
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME montazh 127 27.7
+Time: 00:27.47 (Saving: 00:00.08)
+
+FRAME montazh 128 27.5
+Time: 00:27.45 (Saving: 00:00.08)
+
+FRAME montazh 129 27.5
+Time: 00:27.47 (Saving: 00:00.08)
+
+FRAME montazh 130 27.5
+Time: 00:27.60 (Saving: 00:00.08)
+
+FRAME montazh 131 27.6
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME montazh 132 27.7
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME montazh 133 27.5
+Time: 00:27.51 (Saving: 00:00.08)
+
+FRAME montazh 134 27.5

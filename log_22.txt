@@ -1,0 +1,405 @@
+Time: 00:31.87 (Saving: 00:00.16)
+
+FRAME megafon 0 31.9
+Time: 00:31.71 (Saving: 00:00.09)
+
+FRAME megafon 1 31.7
+Time: 00:31.63 (Saving: 00:00.08)
+
+FRAME megafon 2 31.6
+Time: 00:31.73 (Saving: 00:00.08)
+
+FRAME megafon 3 31.7
+Time: 00:31.90 (Saving: 00:00.08)
+
+FRAME megafon 4 31.9
+Time: 00:32.28 (Saving: 00:00.08)
+
+FRAME megafon 5 32.3
+Time: 00:32.52 (Saving: 00:00.08)
+
+FRAME megafon 6 32.5
+Time: 00:33.76 (Saving: 00:00.08)
+
+FRAME megafon 7 33.8
+Time: 00:34.50 (Saving: 00:00.08)
+
+FRAME megafon 8 34.5
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 9 34.6
+Time: 00:34.75 (Saving: 00:00.08)
+
+FRAME megafon 10 34.8
+Time: 00:34.56 (Saving: 00:00.08)
+
+FRAME megafon 11 34.6
+Time: 00:34.28 (Saving: 00:00.08)
+
+FRAME megafon 12 34.3
+Time: 00:34.14 (Saving: 00:00.08)
+
+FRAME megafon 13 34.2
+Time: 00:34.06 (Saving: 00:00.08)
+
+FRAME megafon 14 34.1
+Time: 00:33.85 (Saving: 00:00.08)
+
+FRAME megafon 15 33.9
+Time: 00:34.22 (Saving: 00:00.08)
+
+FRAME megafon 16 34.2
+Time: 00:34.24 (Saving: 00:00.08)
+
+FRAME megafon 17 34.3
+Time: 00:34.28 (Saving: 00:00.08)
+
+FRAME megafon 18 34.3
+Time: 00:34.47 (Saving: 00:00.08)
+
+FRAME megafon 19 34.5
+Time: 00:34.16 (Saving: 00:00.08)
+
+FRAME megafon 20 34.2
+Time: 00:34.26 (Saving: 00:00.08)
+
+FRAME megafon 21 34.3
+Time: 00:34.23 (Saving: 00:00.08)
+
+FRAME megafon 22 34.2
+Time: 00:34.36 (Saving: 00:00.09)
+
+FRAME megafon 23 34.4
+Time: 00:34.41 (Saving: 00:00.09)
+
+FRAME megafon 24 34.4
+Time: 00:34.39 (Saving: 00:00.09)
+
+FRAME megafon 25 34.4
+Time: 00:34.53 (Saving: 00:00.08)
+
+FRAME megafon 26 34.5
+Time: 00:34.36 (Saving: 00:00.09)
+
+FRAME megafon 27 34.4
+Time: 00:34.43 (Saving: 00:00.09)
+
+FRAME megafon 28 34.4
+Time: 00:34.42 (Saving: 00:00.09)
+
+FRAME megafon 29 34.4
+Time: 00:34.49 (Saving: 00:00.09)
+
+FRAME megafon 30 34.5
+Time: 00:34.45 (Saving: 00:00.09)
+
+FRAME megafon 31 34.5
+Time: 00:34.28 (Saving: 00:00.08)
+
+FRAME megafon 32 34.3
+Time: 00:34.42 (Saving: 00:00.09)
+
+FRAME megafon 33 34.4
+Time: 00:34.36 (Saving: 00:00.08)
+
+FRAME megafon 34 34.4
+Time: 00:34.39 (Saving: 00:00.09)
+
+FRAME megafon 35 34.4
+Time: 00:34.38 (Saving: 00:00.08)
+
+FRAME megafon 36 34.4
+Time: 00:34.51 (Saving: 00:00.09)
+
+FRAME megafon 37 34.5
+Time: 00:34.49 (Saving: 00:00.09)
+
+FRAME megafon 38 34.5
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 39 34.6
+Time: 00:34.74 (Saving: 00:00.09)
+
+FRAME megafon 40 34.8
+Time: 00:34.73 (Saving: 00:00.08)
+
+FRAME megafon 41 34.7
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME megafon 42 34.8
+Time: 00:34.68 (Saving: 00:00.09)
+
+FRAME megafon 43 34.7
+Time: 00:35.05 (Saving: 00:00.08)
+
+FRAME megafon 44 35.1
+Time: 00:35.04 (Saving: 00:00.09)
+
+FRAME megafon 45 35.1
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 46 34.6
+Time: 00:34.72 (Saving: 00:00.08)
+
+FRAME megafon 47 34.7
+Time: 00:34.71 (Saving: 00:00.09)
+
+FRAME megafon 48 34.7
+Time: 00:34.68 (Saving: 00:00.08)
+
+FRAME megafon 49 34.7
+Time: 00:34.48 (Saving: 00:00.08)
+
+FRAME megafon 50 34.5
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 51 34.6
+Time: 00:34.61 (Saving: 00:00.08)
+
+FRAME megafon 52 34.6
+Time: 00:34.58 (Saving: 00:00.08)
+
+FRAME megafon 53 34.6
+Time: 00:34.64 (Saving: 00:00.09)
+
+FRAME megafon 54 34.7
+Time: 00:34.57 (Saving: 00:00.08)
+
+FRAME megafon 55 34.6
+Time: 00:34.71 (Saving: 00:00.09)
+
+FRAME megafon 56 34.7
+Time: 00:34.64 (Saving: 00:00.08)
+
+FRAME megafon 57 34.7
+Time: 00:34.58 (Saving: 00:00.08)
+
+FRAME megafon 58 34.6
+Time: 00:34.64 (Saving: 00:00.08)
+
+FRAME megafon 59 34.6
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 60 34.6
+Time: 00:34.70 (Saving: 00:00.09)
+
+FRAME megafon 61 34.7
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME megafon 62 34.7
+Time: 00:34.71 (Saving: 00:00.08)
+
+FRAME megafon 63 34.7
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME megafon 64 34.6
+Time: 00:34.68 (Saving: 00:00.08)
+
+FRAME megafon 65 34.7
+Time: 00:34.74 (Saving: 00:00.08)
+
+FRAME megafon 66 34.8
+Time: 00:34.66 (Saving: 00:00.09)
+
+FRAME megafon 67 34.7
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME megafon 68 34.7
+Time: 00:34.60 (Saving: 00:00.09)
+
+FRAME megafon 69 34.6
+Time: 00:34.72 (Saving: 00:00.09)
+
+FRAME megafon 70 34.7
+Time: 00:34.71 (Saving: 00:00.09)
+
+FRAME megafon 71 34.7
+Time: 00:34.64 (Saving: 00:00.09)
+
+FRAME megafon 72 34.7
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME megafon 73 34.8
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME megafon 74 34.7
+Time: 00:34.77 (Saving: 00:00.09)
+
+FRAME megafon 75 34.8
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME megafon 76 34.6
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME megafon 77 34.6
+Time: 00:34.62 (Saving: 00:00.09)
+
+FRAME megafon 78 34.6
+Time: 00:34.60 (Saving: 00:00.09)
+
+FRAME megafon 79 34.6
+Time: 00:34.70 (Saving: 00:00.09)
+
+FRAME megafon 80 34.7
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME megafon 81 34.6
+Time: 00:34.64 (Saving: 00:00.08)
+
+FRAME megafon 82 34.7
+Time: 00:34.63 (Saving: 00:00.09)
+
+FRAME megafon 83 34.6
+Time: 00:34.53 (Saving: 00:00.08)
+
+FRAME megafon 84 34.5
+Time: 00:34.53 (Saving: 00:00.09)
+
+FRAME megafon 85 34.5
+Time: 00:34.54 (Saving: 00:00.09)
+
+FRAME megafon 86 34.6
+Time: 00:34.72 (Saving: 00:00.08)
+
+FRAME megafon 87 34.7
+Time: 00:34.91 (Saving: 00:00.09)
+
+FRAME megafon 88 34.9
+Time: 00:34.69 (Saving: 00:00.09)
+
+FRAME megafon 89 34.7
+Time: 00:34.58 (Saving: 00:00.09)
+
+FRAME megafon 90 34.6
+Time: 00:35.04 (Saving: 00:00.08)
+
+FRAME megafon 91 35.1
+Time: 00:34.66 (Saving: 00:00.09)
+
+FRAME megafon 92 34.7
+Time: 00:34.54 (Saving: 00:00.08)
+
+FRAME megafon 93 34.5
+Time: 00:34.52 (Saving: 00:00.08)
+
+FRAME megafon 94 34.5
+Time: 00:34.47 (Saving: 00:00.09)
+
+FRAME megafon 95 34.5
+Time: 00:34.39 (Saving: 00:00.09)
+
+FRAME megafon 96 34.4
+Time: 00:34.43 (Saving: 00:00.09)
+
+FRAME megafon 97 34.4
+Time: 00:34.49 (Saving: 00:00.08)
+
+FRAME megafon 98 34.5
+Time: 00:34.38 (Saving: 00:00.09)
+
+FRAME megafon 99 34.4
+Time: 00:34.35 (Saving: 00:00.09)
+
+FRAME megafon 100 34.4
+Time: 00:34.49 (Saving: 00:00.09)
+
+FRAME megafon 101 34.5
+Time: 00:34.44 (Saving: 00:00.09)
+
+FRAME megafon 102 34.5
+Time: 00:34.39 (Saving: 00:00.09)
+
+FRAME megafon 103 34.4
+Time: 00:34.35 (Saving: 00:00.08)
+
+FRAME megafon 104 34.4
+Time: 00:34.33 (Saving: 00:00.08)
+
+FRAME megafon 105 34.3
+Time: 00:34.40 (Saving: 00:00.09)
+
+FRAME megafon 106 34.4
+Time: 00:34.30 (Saving: 00:00.08)
+
+FRAME megafon 107 34.3
+Time: 00:34.35 (Saving: 00:00.09)
+
+FRAME megafon 108 34.4
+Time: 00:34.38 (Saving: 00:00.08)
+
+FRAME megafon 109 34.4
+Time: 00:34.36 (Saving: 00:00.08)
+
+FRAME megafon 110 34.4
+Time: 00:34.44 (Saving: 00:00.09)
+
+FRAME megafon 111 34.5
+Time: 00:34.41 (Saving: 00:00.09)
+
+FRAME megafon 112 34.4
+Time: 00:34.37 (Saving: 00:00.08)
+
+FRAME megafon 113 34.4
+Time: 00:34.33 (Saving: 00:00.08)
+
+FRAME megafon 114 34.3
+Time: 00:34.38 (Saving: 00:00.09)
+
+FRAME megafon 115 34.4
+Time: 00:34.34 (Saving: 00:00.09)
+
+FRAME megafon 116 34.4
+Time: 00:34.35 (Saving: 00:00.09)
+
+FRAME megafon 117 34.4
+Time: 00:34.33 (Saving: 00:00.08)
+
+FRAME megafon 118 34.3
+Time: 00:34.35 (Saving: 00:00.08)
+
+FRAME megafon 119 34.4
+Time: 00:34.55 (Saving: 00:00.08)
+
+FRAME megafon 120 34.6
+Time: 00:34.42 (Saving: 00:00.09)
+
+FRAME megafon 121 34.4
+Time: 00:34.36 (Saving: 00:00.09)
+
+FRAME megafon 122 34.4
+Time: 00:34.42 (Saving: 00:00.09)
+
+FRAME megafon 123 34.4
+Time: 00:34.43 (Saving: 00:00.08)
+
+FRAME megafon 124 34.4
+Time: 00:34.52 (Saving: 00:00.09)
+
+FRAME megafon 125 34.5
+Time: 00:34.54 (Saving: 00:00.08)
+
+FRAME megafon 126 34.6
+Time: 00:34.56 (Saving: 00:00.08)
+
+FRAME megafon 127 34.6
+Time: 00:34.44 (Saving: 00:00.09)
+
+FRAME megafon 128 34.5
+Time: 00:34.54 (Saving: 00:00.09)
+
+FRAME megafon 129 34.6
+Time: 00:34.49 (Saving: 00:00.08)
+
+FRAME megafon 130 34.5
+Time: 00:34.59 (Saving: 00:00.08)
+
+FRAME megafon 131 34.6
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME megafon 132 34.6
+Time: 00:34.56 (Saving: 00:00.08)
+
+FRAME megafon 133 34.6
+Time: 00:35.08 (Saving: 00:00.08)
+
+FRAME megafon 134 35.1

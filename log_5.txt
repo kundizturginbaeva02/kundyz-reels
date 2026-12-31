@@ -1,0 +1,405 @@
+Time: 00:32.97 (Saving: 00:00.20)
+
+FRAME papka 0 33.0
+Time: 00:32.62 (Saving: 00:00.11)
+
+FRAME papka 1 32.6
+Time: 00:32.67 (Saving: 00:00.10)
+
+FRAME papka 2 32.7
+Time: 00:32.57 (Saving: 00:00.10)
+
+FRAME papka 3 32.6
+Time: 00:32.93 (Saving: 00:00.10)
+
+FRAME papka 4 32.9
+Time: 00:33.24 (Saving: 00:00.10)
+
+FRAME papka 5 33.2
+Time: 00:33.85 (Saving: 00:00.10)
+
+FRAME papka 6 33.9
+Time: 00:34.90 (Saving: 00:00.11)
+
+FRAME papka 7 34.9
+Time: 00:35.25 (Saving: 00:00.11)
+
+FRAME papka 8 35.3
+Time: 00:35.54 (Saving: 00:00.11)
+
+FRAME papka 9 35.6
+Time: 00:35.47 (Saving: 00:00.11)
+
+FRAME papka 10 35.5
+Time: 00:35.50 (Saving: 00:00.11)
+
+FRAME papka 11 35.5
+Time: 00:35.49 (Saving: 00:00.11)
+
+FRAME papka 12 35.5
+Time: 00:35.35 (Saving: 00:00.11)
+
+FRAME papka 13 35.4
+Time: 00:35.33 (Saving: 00:00.11)
+
+FRAME papka 14 35.3
+Time: 00:35.20 (Saving: 00:00.11)
+
+FRAME papka 15 35.2
+Time: 00:35.39 (Saving: 00:00.10)
+
+FRAME papka 16 35.4
+Time: 00:35.31 (Saving: 00:00.11)
+
+FRAME papka 17 35.3
+Time: 00:35.63 (Saving: 00:00.11)
+
+FRAME papka 18 35.6
+Time: 00:35.55 (Saving: 00:00.11)
+
+FRAME papka 19 35.6
+Time: 00:35.77 (Saving: 00:00.11)
+
+FRAME papka 20 35.8
+Time: 00:35.79 (Saving: 00:00.11)
+
+FRAME papka 21 35.8
+Time: 00:35.83 (Saving: 00:00.11)
+
+FRAME papka 22 35.8
+Time: 00:36.59 (Saving: 00:00.11)
+
+FRAME papka 23 36.6
+Time: 00:36.57 (Saving: 00:00.11)
+
+FRAME papka 24 36.6
+Time: 00:36.54 (Saving: 00:00.11)
+
+FRAME papka 25 36.6
+Time: 00:36.60 (Saving: 00:00.11)
+
+FRAME papka 26 36.6
+Time: 00:36.62 (Saving: 00:00.11)
+
+FRAME papka 27 36.6
+Time: 00:36.45 (Saving: 00:00.11)
+
+FRAME papka 28 36.5
+Time: 00:36.53 (Saving: 00:00.11)
+
+FRAME papka 29 36.5
+Time: 00:36.35 (Saving: 00:00.11)
+
+FRAME papka 30 36.4
+Time: 00:36.39 (Saving: 00:00.11)
+
+FRAME papka 31 36.4
+Time: 00:36.28 (Saving: 00:00.11)
+
+FRAME papka 32 36.3
+Time: 00:36.24 (Saving: 00:00.11)
+
+FRAME papka 33 36.2
+Time: 00:36.40 (Saving: 00:00.11)
+
+FRAME papka 34 36.4
+Time: 00:36.27 (Saving: 00:00.11)
+
+FRAME papka 35 36.3
+Time: 00:36.30 (Saving: 00:00.11)
+
+FRAME papka 36 36.3
+Time: 00:36.25 (Saving: 00:00.11)
+
+FRAME papka 37 36.3
+Time: 00:36.14 (Saving: 00:00.11)
+
+FRAME papka 38 36.2
+Time: 00:36.09 (Saving: 00:00.11)
+
+FRAME papka 39 36.1
+Time: 00:35.91 (Saving: 00:00.11)
+
+FRAME papka 40 35.9
+Time: 00:36.02 (Saving: 00:00.11)
+
+FRAME papka 41 36.0
+Time: 00:35.98 (Saving: 00:00.11)
+
+FRAME papka 42 36.0
+Time: 00:35.82 (Saving: 00:00.11)
+
+FRAME papka 43 35.8
+Time: 00:35.83 (Saving: 00:00.11)
+
+FRAME papka 44 35.8
+Time: 00:35.77 (Saving: 00:00.11)
+
+FRAME papka 45 35.8
+Time: 00:35.74 (Saving: 00:00.11)
+
+FRAME papka 46 35.8
+Time: 00:35.73 (Saving: 00:00.11)
+
+FRAME papka 47 35.7
+Time: 00:35.62 (Saving: 00:00.11)
+
+FRAME papka 48 35.6
+Time: 00:35.76 (Saving: 00:00.11)
+
+FRAME papka 49 35.8
+Time: 00:35.60 (Saving: 00:00.11)
+
+FRAME papka 50 35.6
+Time: 00:35.68 (Saving: 00:00.11)
+
+FRAME papka 51 35.7
+Time: 00:35.65 (Saving: 00:00.11)
+
+FRAME papka 52 35.7
+Time: 00:35.59 (Saving: 00:00.11)
+
+FRAME papka 53 35.6
+Time: 00:35.80 (Saving: 00:00.11)
+
+FRAME papka 54 35.8
+Time: 00:35.71 (Saving: 00:00.11)
+
+FRAME papka 55 35.7
+Time: 00:35.67 (Saving: 00:00.11)
+
+FRAME papka 56 35.7
+Time: 00:35.74 (Saving: 00:00.11)
+
+FRAME papka 57 35.8
+Time: 00:35.57 (Saving: 00:00.11)
+
+FRAME papka 58 35.6
+Time: 00:35.66 (Saving: 00:00.11)
+
+FRAME papka 59 35.7
+Time: 00:35.48 (Saving: 00:00.11)
+
+FRAME papka 60 35.5
+Time: 00:35.54 (Saving: 00:00.10)
+
+FRAME papka 61 35.6
+Time: 00:35.55 (Saving: 00:00.11)
+
+FRAME papka 62 35.6
+Time: 00:35.61 (Saving: 00:00.11)
+
+FRAME papka 63 35.6
+Time: 00:35.60 (Saving: 00:00.11)
+
+FRAME papka 64 35.6
+Time: 00:35.41 (Saving: 00:00.11)
+
+FRAME papka 65 35.4
+Time: 00:35.45 (Saving: 00:00.11)
+
+FRAME papka 66 35.5
+Time: 00:35.40 (Saving: 00:00.11)
+
+FRAME papka 67 35.4
+Time: 00:35.53 (Saving: 00:00.11)
+
+FRAME papka 68 35.5
+Time: 00:35.68 (Saving: 00:00.11)
+
+FRAME papka 69 35.7
+Time: 00:35.46 (Saving: 00:00.11)
+
+FRAME papka 70 35.5
+Time: 00:35.59 (Saving: 00:00.11)
+
+FRAME papka 71 35.6
+Time: 00:35.45 (Saving: 00:00.11)
+
+FRAME papka 72 35.5
+Time: 00:35.54 (Saving: 00:00.11)
+
+FRAME papka 73 35.6
+Time: 00:35.74 (Saving: 00:00.11)
+
+FRAME papka 74 35.8
+Time: 00:35.47 (Saving: 00:00.11)
+
+FRAME papka 75 35.5
+Time: 00:35.59 (Saving: 00:00.11)
+
+FRAME papka 76 35.6
+Time: 00:35.54 (Saving: 00:00.11)
+
+FRAME papka 77 35.5
+Time: 00:35.62 (Saving: 00:00.11)
+
+FRAME papka 78 35.6
+Time: 00:35.61 (Saving: 00:00.11)
+
+FRAME papka 79 35.6
+Time: 00:35.57 (Saving: 00:00.11)
+
+FRAME papka 80 35.6
+Time: 00:35.70 (Saving: 00:00.11)
+
+FRAME papka 81 35.7
+Time: 00:35.58 (Saving: 00:00.11)
+
+FRAME papka 82 35.6
+Time: 00:35.68 (Saving: 00:00.11)
+
+FRAME papka 83 35.7
+Time: 00:35.74 (Saving: 00:00.11)
+
+FRAME papka 84 35.8
+Time: 00:35.55 (Saving: 00:00.11)
+
+FRAME papka 85 35.6
+Time: 00:35.67 (Saving: 00:00.11)
+
+FRAME papka 86 35.7
+Time: 00:35.61 (Saving: 00:00.11)
+
+FRAME papka 87 35.6
+Time: 00:35.71 (Saving: 00:00.10)
+
+FRAME papka 88 35.7
+Time: 00:35.62 (Saving: 00:00.11)
+
+FRAME papka 89 35.6
+Time: 00:35.87 (Saving: 00:00.11)
+
+FRAME papka 90 35.9
+Time: 00:35.88 (Saving: 00:00.11)
+
+FRAME papka 91 35.9
+Time: 00:35.81 (Saving: 00:00.11)
+
+FRAME papka 92 35.8
+Time: 00:35.89 (Saving: 00:00.11)
+
+FRAME papka 93 35.9
+Time: 00:35.95 (Saving: 00:00.11)
+
+FRAME papka 94 36.0
+Time: 00:35.98 (Saving: 00:00.11)
+
+FRAME papka 95 36.0
+Time: 00:36.06 (Saving: 00:00.11)
+
+FRAME papka 96 36.1
+Time: 00:36.13 (Saving: 00:00.11)
+
+FRAME papka 97 36.1
+Time: 00:36.21 (Saving: 00:00.11)
+
+FRAME papka 98 36.2
+Time: 00:36.20 (Saving: 00:00.11)
+
+FRAME papka 99 36.2
+Time: 00:36.38 (Saving: 00:00.11)
+
+FRAME papka 100 36.4
+Time: 00:36.38 (Saving: 00:00.11)
+
+FRAME papka 101 36.4
+Time: 00:36.37 (Saving: 00:00.11)
+
+FRAME papka 102 36.4
+Time: 00:36.46 (Saving: 00:00.11)
+
+FRAME papka 103 36.5
+Time: 00:36.40 (Saving: 00:00.11)
+
+FRAME papka 104 36.4
+Time: 00:36.36 (Saving: 00:00.11)
+
+FRAME papka 105 36.4
+Time: 00:36.58 (Saving: 00:00.11)
+
+FRAME papka 106 36.6
+Time: 00:36.66 (Saving: 00:00.11)
+
+FRAME papka 107 36.7
+Time: 00:36.53 (Saving: 00:00.11)
+
+FRAME papka 108 36.5
+Time: 00:36.53 (Saving: 00:00.11)
+
+FRAME papka 109 36.5
+Time: 00:36.46 (Saving: 00:00.11)
+
+FRAME papka 110 36.5
+Time: 00:36.49 (Saving: 00:00.11)
+
+FRAME papka 111 36.5
+Time: 00:36.47 (Saving: 00:00.11)
+
+FRAME papka 112 36.5
+Time: 00:36.58 (Saving: 00:00.11)
+
+FRAME papka 113 36.6
+Time: 00:37.10 (Saving: 00:00.11)
+
+FRAME papka 114 37.1
+Time: 00:36.53 (Saving: 00:00.11)
+
+FRAME papka 115 36.5
+Time: 00:36.52 (Saving: 00:00.11)
+
+FRAME papka 116 36.5
+Time: 00:36.45 (Saving: 00:00.11)
+
+FRAME papka 117 36.5
+Time: 00:36.56 (Saving: 00:00.11)
+
+FRAME papka 118 36.6
+Time: 00:36.48 (Saving: 00:00.11)
+
+FRAME papka 119 36.5
+Time: 00:36.34 (Saving: 00:00.11)
+
+FRAME papka 120 36.4
+Time: 00:36.47 (Saving: 00:00.11)
+
+FRAME papka 121 36.5
+Time: 00:36.31 (Saving: 00:00.11)
+
+FRAME papka 122 36.3
+Time: 00:36.36 (Saving: 00:00.11)
+
+FRAME papka 123 36.4
+Time: 00:36.36 (Saving: 00:00.11)
+
+FRAME papka 124 36.4
+Time: 00:36.37 (Saving: 00:00.11)
+
+FRAME papka 125 36.4
+Time: 00:36.31 (Saving: 00:00.11)
+
+FRAME papka 126 36.3
+Time: 00:36.29 (Saving: 00:00.11)
+
+FRAME papka 127 36.3
+Time: 00:36.17 (Saving: 00:00.11)
+
+FRAME papka 128 36.2
+Time: 00:36.07 (Saving: 00:00.11)
+
+FRAME papka 129 36.1
+Time: 00:35.98 (Saving: 00:00.11)
+
+FRAME papka 130 36.0
+Time: 00:36.06 (Saving: 00:00.11)
+
+FRAME papka 131 36.1
+Time: 00:35.94 (Saving: 00:00.11)
+
+FRAME papka 132 36.0
+Time: 00:35.87 (Saving: 00:00.11)
+
+FRAME papka 133 35.9
+Time: 00:35.90 (Saving: 00:00.11)
+
+FRAME papka 134 35.9

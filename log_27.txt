@@ -1,0 +1,405 @@
+Time: 00:32.92 (Saving: 00:00.20)
+
+FRAME noutbuk 0 32.9
+Time: 00:32.34 (Saving: 00:00.11)
+
+FRAME noutbuk 1 32.4
+Time: 00:32.38 (Saving: 00:00.10)
+
+FRAME noutbuk 2 32.4
+Time: 00:32.32 (Saving: 00:00.10)
+
+FRAME noutbuk 3 32.3
+Time: 00:32.69 (Saving: 00:00.10)
+
+FRAME noutbuk 4 32.7
+Time: 00:33.31 (Saving: 00:00.11)
+
+FRAME noutbuk 5 33.3
+Time: 00:34.25 (Saving: 00:00.10)
+
+FRAME noutbuk 6 34.3
+Time: 00:36.54 (Saving: 00:00.11)
+
+FRAME noutbuk 7 36.5
+Time: 00:37.32 (Saving: 00:00.11)
+
+FRAME noutbuk 8 37.3
+Time: 00:38.00 (Saving: 00:00.10)
+
+FRAME noutbuk 9 38.0
+Time: 00:38.16 (Saving: 00:00.10)
+
+FRAME noutbuk 10 38.2
+Time: 00:38.06 (Saving: 00:00.10)
+
+FRAME noutbuk 11 38.1
+Time: 00:37.76 (Saving: 00:00.10)
+
+FRAME noutbuk 12 37.8
+Time: 00:37.41 (Saving: 00:00.10)
+
+FRAME noutbuk 13 37.4
+Time: 00:37.12 (Saving: 00:00.11)
+
+FRAME noutbuk 14 37.1
+Time: 00:37.02 (Saving: 00:00.11)
+
+FRAME noutbuk 15 37.0
+Time: 00:36.93 (Saving: 00:00.11)
+
+FRAME noutbuk 16 36.9
+Time: 00:36.92 (Saving: 00:00.10)
+
+FRAME noutbuk 17 36.9
+Time: 00:36.93 (Saving: 00:00.11)
+
+FRAME noutbuk 18 36.9
+Time: 00:36.98 (Saving: 00:00.10)
+
+FRAME noutbuk 19 37.0
+Time: 00:37.38 (Saving: 00:00.10)
+
+FRAME noutbuk 20 37.4
+Time: 00:37.91 (Saving: 00:00.10)
+
+FRAME noutbuk 21 37.9
+Time: 00:38.42 (Saving: 00:00.10)
+
+FRAME noutbuk 22 38.4
+Time: 00:38.51 (Saving: 00:00.10)
+
+FRAME noutbuk 23 38.5
+Time: 00:38.65 (Saving: 00:00.10)
+
+FRAME noutbuk 24 38.7
+Time: 00:38.74 (Saving: 00:00.11)
+
+FRAME noutbuk 25 38.7
+Time: 00:38.66 (Saving: 00:00.11)
+
+FRAME noutbuk 26 38.7
+Time: 00:38.46 (Saving: 00:00.11)
+
+FRAME noutbuk 27 38.5
+Time: 00:38.45 (Saving: 00:00.11)
+
+FRAME noutbuk 28 38.5
+Time: 00:38.49 (Saving: 00:00.11)
+
+FRAME noutbuk 29 38.5
+Time: 00:38.29 (Saving: 00:00.11)
+
+FRAME noutbuk 30 38.3
+Time: 00:38.38 (Saving: 00:00.11)
+
+FRAME noutbuk 31 38.4
+Time: 00:38.43 (Saving: 00:00.11)
+
+FRAME noutbuk 32 38.4
+Time: 00:38.23 (Saving: 00:00.11)
+
+FRAME noutbuk 33 38.2
+Time: 00:38.34 (Saving: 00:00.11)
+
+FRAME noutbuk 34 38.4
+Time: 00:38.29 (Saving: 00:00.11)
+
+FRAME noutbuk 35 38.3
+Time: 00:38.35 (Saving: 00:00.11)
+
+FRAME noutbuk 36 38.4
+Time: 00:38.30 (Saving: 00:00.11)
+
+FRAME noutbuk 37 38.3
+Time: 00:38.25 (Saving: 00:00.11)
+
+FRAME noutbuk 38 38.3
+Time: 00:38.18 (Saving: 00:00.11)
+
+FRAME noutbuk 39 38.2
+Time: 00:38.14 (Saving: 00:00.11)
+
+FRAME noutbuk 40 38.2
+Time: 00:38.11 (Saving: 00:00.11)
+
+FRAME noutbuk 41 38.1
+Time: 00:38.18 (Saving: 00:00.11)
+
+FRAME noutbuk 42 38.2
+Time: 00:37.99 (Saving: 00:00.11)
+
+FRAME noutbuk 43 38.0
+Time: 00:37.85 (Saving: 00:00.11)
+
+FRAME noutbuk 44 37.9
+Time: 00:37.82 (Saving: 00:00.10)
+
+FRAME noutbuk 45 37.8
+Time: 00:37.72 (Saving: 00:00.10)
+
+FRAME noutbuk 46 37.7
+Time: 00:37.78 (Saving: 00:00.11)
+
+FRAME noutbuk 47 37.8
+Time: 00:37.78 (Saving: 00:00.10)
+
+FRAME noutbuk 48 37.8
+Time: 00:37.77 (Saving: 00:00.11)
+
+FRAME noutbuk 49 37.8
+Time: 00:37.77 (Saving: 00:00.11)
+
+FRAME noutbuk 50 37.8
+Time: 00:37.80 (Saving: 00:00.11)
+
+FRAME noutbuk 51 37.8
+Time: 00:37.73 (Saving: 00:00.11)
+
+FRAME noutbuk 52 37.7
+Time: 00:37.77 (Saving: 00:00.11)
+
+FRAME noutbuk 53 37.8
+Time: 00:37.65 (Saving: 00:00.10)
+
+FRAME noutbuk 54 37.7
+Time: 00:37.78 (Saving: 00:00.11)
+
+FRAME noutbuk 55 37.8
+Time: 00:37.78 (Saving: 00:00.10)
+
+FRAME noutbuk 56 37.8
+Time: 00:37.69 (Saving: 00:00.11)
+
+FRAME noutbuk 57 37.7
+Time: 00:37.81 (Saving: 00:00.10)
+
+FRAME noutbuk 58 37.8
+Time: 00:37.85 (Saving: 00:00.11)
+
+FRAME noutbuk 59 37.9
+Time: 00:37.70 (Saving: 00:00.10)
+
+FRAME noutbuk 60 37.7
+Time: 00:37.74 (Saving: 00:00.11)
+
+FRAME noutbuk 61 37.8
+Time: 00:37.87 (Saving: 00:00.11)
+
+FRAME noutbuk 62 37.9
+Time: 00:37.71 (Saving: 00:00.11)
+
+FRAME noutbuk 63 37.7
+Time: 00:37.69 (Saving: 00:00.10)
+
+FRAME noutbuk 64 37.7
+Time: 00:37.68 (Saving: 00:00.11)
+
+FRAME noutbuk 65 37.7
+Time: 00:37.85 (Saving: 00:00.10)
+
+FRAME noutbuk 66 37.9
+Time: 00:37.95 (Saving: 00:00.10)
+
+FRAME noutbuk 67 38.0
+Time: 00:37.81 (Saving: 00:00.10)
+
+FRAME noutbuk 68 37.8
+Time: 00:37.99 (Saving: 00:00.11)
+
+FRAME noutbuk 69 38.0
+Time: 00:37.85 (Saving: 00:00.11)
+
+FRAME noutbuk 70 37.9
+Time: 00:37.69 (Saving: 00:00.10)
+
+FRAME noutbuk 71 37.7
+Time: 00:37.65 (Saving: 00:00.10)
+
+FRAME noutbuk 72 37.7
+Time: 00:37.75 (Saving: 00:00.11)
+
+FRAME noutbuk 73 37.8
+Time: 00:37.94 (Saving: 00:00.11)
+
+FRAME noutbuk 74 38.0
+Time: 00:37.97 (Saving: 00:00.11)
+
+FRAME noutbuk 75 38.0
+Time: 00:37.80 (Saving: 00:00.11)
+
+FRAME noutbuk 76 37.8
+Time: 00:37.87 (Saving: 00:00.11)
+
+FRAME noutbuk 77 37.9
+Time: 00:37.90 (Saving: 00:00.10)
+
+FRAME noutbuk 78 37.9
+Time: 00:37.90 (Saving: 00:00.11)
+
+FRAME noutbuk 79 37.9
+Time: 00:37.84 (Saving: 00:00.11)
+
+FRAME noutbuk 80 37.9
+Time: 00:37.69 (Saving: 00:00.10)
+
+FRAME noutbuk 81 37.7
+Time: 00:37.79 (Saving: 00:00.11)
+
+FRAME noutbuk 82 37.8
+Time: 00:37.73 (Saving: 00:00.10)
+
+FRAME noutbuk 83 37.7
+Time: 00:37.74 (Saving: 00:00.11)
+
+FRAME noutbuk 84 37.8
+Time: 00:37.76 (Saving: 00:00.11)
+
+FRAME noutbuk 85 37.8
+Time: 00:37.77 (Saving: 00:00.11)
+
+FRAME noutbuk 86 37.8
+Time: 00:37.66 (Saving: 00:00.11)
+
+FRAME noutbuk 87 37.7
+Time: 00:37.68 (Saving: 00:00.11)
+
+FRAME noutbuk 88 37.7
+Time: 00:37.72 (Saving: 00:00.11)
+
+FRAME noutbuk 89 37.7
+Time: 00:37.57 (Saving: 00:00.10)
+
+FRAME noutbuk 90 37.6
+Time: 00:37.76 (Saving: 00:00.11)
+
+FRAME noutbuk 91 37.8
+Time: 00:37.68 (Saving: 00:00.10)
+
+FRAME noutbuk 92 37.7
+Time: 00:37.82 (Saving: 00:00.10)
+
+FRAME noutbuk 93 37.8
+Time: 00:37.97 (Saving: 00:00.11)
+
+FRAME noutbuk 94 38.0
+Time: 00:37.85 (Saving: 00:00.10)
+
+FRAME noutbuk 95 37.9
+Time: 00:38.07 (Saving: 00:00.10)
+
+FRAME noutbuk 96 38.1
+Time: 00:37.99 (Saving: 00:00.11)
+
+FRAME noutbuk 97 38.0
+Time: 00:37.97 (Saving: 00:00.11)
+
+FRAME noutbuk 98 38.0
+Time: 00:38.08 (Saving: 00:00.11)
+
+FRAME noutbuk 99 38.1
+Time: 00:38.03 (Saving: 00:00.11)
+
+FRAME noutbuk 100 38.0
+Time: 00:38.17 (Saving: 00:00.11)
+
+FRAME noutbuk 101 38.2
+Time: 00:38.15 (Saving: 00:00.11)
+
+FRAME noutbuk 102 38.2
+Time: 00:38.22 (Saving: 00:00.11)
+
+FRAME noutbuk 103 38.2
+Time: 00:38.32 (Saving: 00:00.11)
+
+FRAME noutbuk 104 38.3
+Time: 00:38.27 (Saving: 00:00.10)
+
+FRAME noutbuk 105 38.3
+Time: 00:38.23 (Saving: 00:00.11)
+
+FRAME noutbuk 106 38.2
+Time: 00:38.44 (Saving: 00:00.11)
+
+FRAME noutbuk 107 38.4
+Time: 00:38.51 (Saving: 00:00.10)
+
+FRAME noutbuk 108 38.5
+Time: 00:38.42 (Saving: 00:00.11)
+
+FRAME noutbuk 109 38.4
+Time: 00:38.43 (Saving: 00:00.11)
+
+FRAME noutbuk 110 38.4
+Time: 00:38.50 (Saving: 00:00.11)
+
+FRAME noutbuk 111 38.5
+Time: 00:38.60 (Saving: 00:00.11)
+
+FRAME noutbuk 112 38.6
+Time: 00:38.59 (Saving: 00:00.11)
+
+FRAME noutbuk 113 38.6
+Time: 00:38.47 (Saving: 00:00.10)
+
+FRAME noutbuk 114 38.5
+Time: 00:38.46 (Saving: 00:00.11)
+
+FRAME noutbuk 115 38.5
+Time: 00:38.43 (Saving: 00:00.11)
+
+FRAME noutbuk 116 38.4
+Time: 00:38.50 (Saving: 00:00.10)
+
+FRAME noutbuk 117 38.5
+Time: 00:38.46 (Saving: 00:00.11)
+
+FRAME noutbuk 118 38.5
+Time: 00:38.44 (Saving: 00:00.11)
+
+FRAME noutbuk 119 38.5
+Time: 00:38.47 (Saving: 00:00.10)
+
+FRAME noutbuk 120 38.5
+Time: 00:38.48 (Saving: 00:00.11)
+
+FRAME noutbuk 121 38.5
+Time: 00:38.39 (Saving: 00:00.11)
+
+FRAME noutbuk 122 38.4
+Time: 00:38.22 (Saving: 00:00.11)
+
+FRAME noutbuk 123 38.2
+Time: 00:38.37 (Saving: 00:00.11)
+
+FRAME noutbuk 124 38.4
+Time: 00:38.26 (Saving: 00:00.11)
+
+FRAME noutbuk 125 38.3
+Time: 00:38.35 (Saving: 00:00.11)
+
+FRAME noutbuk 126 38.4
+Time: 00:38.24 (Saving: 00:00.11)
+
+FRAME noutbuk 127 38.3
+Time: 00:38.13 (Saving: 00:00.11)
+
+FRAME noutbuk 128 38.1
+Time: 00:38.25 (Saving: 00:00.11)
+
+FRAME noutbuk 129 38.3
+Time: 00:38.08 (Saving: 00:00.11)
+
+FRAME noutbuk 130 38.1
+Time: 00:37.93 (Saving: 00:00.10)
+
+FRAME noutbuk 131 37.9
+Time: 00:37.92 (Saving: 00:00.11)
+
+FRAME noutbuk 132 37.9
+Time: 00:37.91 (Saving: 00:00.10)
+
+FRAME noutbuk 133 37.9
+Time: 00:37.80 (Saving: 00:00.11)
+
+FRAME noutbuk 134 37.8

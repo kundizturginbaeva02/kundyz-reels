@@ -1,0 +1,405 @@
+Time: 00:23.96 (Saving: 00:00.16)
+
+FRAME kamera 0 24.0
+Time: 00:23.72 (Saving: 00:00.08)
+
+FRAME kamera 1 23.7
+Time: 00:23.65 (Saving: 00:00.08)
+
+FRAME kamera 2 23.7
+Time: 00:23.60 (Saving: 00:00.08)
+
+FRAME kamera 3 23.6
+Time: 00:23.86 (Saving: 00:00.08)
+
+FRAME kamera 4 23.9
+Time: 00:23.81 (Saving: 00:00.08)
+
+FRAME kamera 5 23.8
+Time: 00:24.58 (Saving: 00:00.08)
+
+FRAME kamera 6 24.6
+Time: 00:26.08 (Saving: 00:00.08)
+
+FRAME kamera 7 26.1
+Time: 00:26.84 (Saving: 00:00.08)
+
+FRAME kamera 8 26.8
+Time: 00:27.41 (Saving: 00:00.08)
+
+FRAME kamera 9 27.4
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 10 27.5
+Time: 00:27.53 (Saving: 00:00.08)
+
+FRAME kamera 11 27.5
+Time: 00:27.25 (Saving: 00:00.08)
+
+FRAME kamera 12 27.3
+Time: 00:27.02 (Saving: 00:00.08)
+
+FRAME kamera 13 27.0
+Time: 00:26.94 (Saving: 00:00.08)
+
+FRAME kamera 14 27.0
+Time: 00:26.96 (Saving: 00:00.08)
+
+FRAME kamera 15 27.0
+Time: 00:27.06 (Saving: 00:00.08)
+
+FRAME kamera 16 27.1
+Time: 00:27.14 (Saving: 00:00.08)
+
+FRAME kamera 17 27.2
+Time: 00:27.29 (Saving: 00:00.08)
+
+FRAME kamera 18 27.3
+Time: 00:27.57 (Saving: 00:00.08)
+
+FRAME kamera 19 27.6
+Time: 00:27.75 (Saving: 00:00.08)
+
+FRAME kamera 20 27.8
+Time: 00:27.95 (Saving: 00:00.08)
+
+FRAME kamera 21 28.0
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 22 27.8
+Time: 00:27.82 (Saving: 00:00.08)
+
+FRAME kamera 23 27.8
+Time: 00:28.07 (Saving: 00:00.08)
+
+FRAME kamera 24 28.1
+Time: 00:27.84 (Saving: 00:00.08)
+
+FRAME kamera 25 27.9
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME kamera 26 27.7
+Time: 00:27.58 (Saving: 00:00.08)
+
+FRAME kamera 27 27.6
+Time: 00:28.05 (Saving: 00:00.08)
+
+FRAME kamera 28 28.1
+Time: 00:27.81 (Saving: 00:00.08)
+
+FRAME kamera 29 27.8
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 30 27.8
+Time: 00:27.93 (Saving: 00:00.08)
+
+FRAME kamera 31 27.9
+Time: 00:27.74 (Saving: 00:00.08)
+
+FRAME kamera 32 27.7
+Time: 00:27.85 (Saving: 00:00.08)
+
+FRAME kamera 33 27.9
+Time: 00:27.76 (Saving: 00:00.08)
+
+FRAME kamera 34 27.8
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 35 27.8
+Time: 00:28.11 (Saving: 00:00.08)
+
+FRAME kamera 36 28.1
+Time: 00:28.11 (Saving: 00:00.08)
+
+FRAME kamera 37 28.1
+Time: 00:27.92 (Saving: 00:00.08)
+
+FRAME kamera 38 27.9
+Time: 00:28.18 (Saving: 00:00.08)
+
+FRAME kamera 39 28.2
+Time: 00:28.37 (Saving: 00:00.08)
+
+FRAME kamera 40 28.4
+Time: 00:28.37 (Saving: 00:00.08)
+
+FRAME kamera 41 28.4
+Time: 00:27.94 (Saving: 00:00.08)
+
+FRAME kamera 42 28.0
+Time: 00:28.01 (Saving: 00:00.08)
+
+FRAME kamera 43 28.0
+Time: 00:27.86 (Saving: 00:00.08)
+
+FRAME kamera 44 27.9
+Time: 00:27.72 (Saving: 00:00.08)
+
+FRAME kamera 45 27.7
+Time: 00:28.09 (Saving: 00:00.08)
+
+FRAME kamera 46 28.1
+Time: 00:27.92 (Saving: 00:00.08)
+
+FRAME kamera 47 27.9
+Time: 00:28.01 (Saving: 00:00.08)
+
+FRAME kamera 48 28.0
+Time: 00:27.91 (Saving: 00:00.08)
+
+FRAME kamera 49 27.9
+Time: 00:27.85 (Saving: 00:00.08)
+
+FRAME kamera 50 27.9
+Time: 00:27.98 (Saving: 00:00.08)
+
+FRAME kamera 51 28.0
+Time: 00:28.08 (Saving: 00:00.08)
+
+FRAME kamera 52 28.1
+Time: 00:28.15 (Saving: 00:00.08)
+
+FRAME kamera 53 28.2
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 54 27.8
+Time: 00:27.62 (Saving: 00:00.08)
+
+FRAME kamera 55 27.6
+Time: 00:27.29 (Saving: 00:00.08)
+
+FRAME kamera 56 27.3
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 57 27.5
+Time: 00:27.53 (Saving: 00:00.08)
+
+FRAME kamera 58 27.5
+Time: 00:27.47 (Saving: 00:00.08)
+
+FRAME kamera 59 27.5
+Time: 00:27.42 (Saving: 00:00.08)
+
+FRAME kamera 60 27.4
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME kamera 61 27.6
+Time: 00:27.68 (Saving: 00:00.08)
+
+FRAME kamera 62 27.7
+Time: 00:27.66 (Saving: 00:00.08)
+
+FRAME kamera 63 27.7
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 64 27.5
+Time: 00:27.47 (Saving: 00:00.08)
+
+FRAME kamera 65 27.5
+Time: 00:27.46 (Saving: 00:00.08)
+
+FRAME kamera 66 27.5
+Time: 00:27.27 (Saving: 00:00.08)
+
+FRAME kamera 67 27.3
+Time: 00:27.15 (Saving: 00:00.08)
+
+FRAME kamera 68 27.2
+Time: 00:27.17 (Saving: 00:00.08)
+
+FRAME kamera 69 27.2
+Time: 00:27.29 (Saving: 00:00.08)
+
+FRAME kamera 70 27.3
+Time: 00:27.18 (Saving: 00:00.08)
+
+FRAME kamera 71 27.2
+Time: 00:27.24 (Saving: 00:00.08)
+
+FRAME kamera 72 27.3
+Time: 00:27.22 (Saving: 00:00.08)
+
+FRAME kamera 73 27.2
+Time: 00:27.37 (Saving: 00:00.08)
+
+FRAME kamera 74 27.4
+Time: 00:27.65 (Saving: 00:00.08)
+
+FRAME kamera 75 27.7
+Time: 00:27.67 (Saving: 00:00.08)
+
+FRAME kamera 76 27.7
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 77 27.8
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME kamera 78 27.7
+Time: 00:27.89 (Saving: 00:00.08)
+
+FRAME kamera 79 27.9
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME kamera 80 27.7
+Time: 00:27.84 (Saving: 00:00.08)
+
+FRAME kamera 81 27.9
+Time: 00:27.67 (Saving: 00:00.08)
+
+FRAME kamera 82 27.7
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 83 27.5
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME kamera 84 27.7
+Time: 00:27.62 (Saving: 00:00.08)
+
+FRAME kamera 85 27.6
+Time: 00:27.55 (Saving: 00:00.08)
+
+FRAME kamera 86 27.6
+Time: 00:27.58 (Saving: 00:00.08)
+
+FRAME kamera 87 27.6
+Time: 00:27.65 (Saving: 00:00.08)
+
+FRAME kamera 88 27.7
+Time: 00:27.68 (Saving: 00:00.08)
+
+FRAME kamera 89 27.7
+Time: 00:27.70 (Saving: 00:00.08)
+
+FRAME kamera 90 27.7
+Time: 00:27.67 (Saving: 00:00.08)
+
+FRAME kamera 91 27.7
+Time: 00:28.14 (Saving: 00:00.08)
+
+FRAME kamera 92 28.2
+Time: 00:28.10 (Saving: 00:00.08)
+
+FRAME kamera 93 28.1
+Time: 00:28.21 (Saving: 00:00.08)
+
+FRAME kamera 94 28.2
+Time: 00:28.04 (Saving: 00:00.08)
+
+FRAME kamera 95 28.1
+Time: 00:28.23 (Saving: 00:00.08)
+
+FRAME kamera 96 28.2
+Time: 00:28.02 (Saving: 00:00.08)
+
+FRAME kamera 97 28.0
+Time: 00:28.00 (Saving: 00:00.08)
+
+FRAME kamera 98 28.0
+Time: 00:27.77 (Saving: 00:00.08)
+
+FRAME kamera 99 27.8
+Time: 00:27.87 (Saving: 00:00.08)
+
+FRAME kamera 100 27.9
+Time: 00:27.73 (Saving: 00:00.08)
+
+FRAME kamera 101 27.7
+Time: 00:27.78 (Saving: 00:00.08)
+
+FRAME kamera 102 27.8
+Time: 00:27.54 (Saving: 00:00.08)
+
+FRAME kamera 103 27.6
+Time: 00:27.45 (Saving: 00:00.08)
+
+FRAME kamera 104 27.5
+Time: 00:27.36 (Saving: 00:00.08)
+
+FRAME kamera 105 27.4
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 106 27.5
+Time: 00:27.43 (Saving: 00:00.08)
+
+FRAME kamera 107 27.4
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME kamera 108 27.4
+Time: 00:27.44 (Saving: 00:00.08)
+
+FRAME kamera 109 27.5
+Time: 00:27.49 (Saving: 00:00.08)
+
+FRAME kamera 110 27.5
+Time: 00:27.60 (Saving: 00:00.08)
+
+FRAME kamera 111 27.6
+Time: 00:27.63 (Saving: 00:00.08)
+
+FRAME kamera 112 27.6
+Time: 00:27.38 (Saving: 00:00.08)
+
+FRAME kamera 113 27.4
+Time: 00:27.39 (Saving: 00:00.08)
+
+FRAME kamera 114 27.4
+Time: 00:27.29 (Saving: 00:00.08)
+
+FRAME kamera 115 27.3
+Time: 00:27.63 (Saving: 00:00.08)
+
+FRAME kamera 116 27.6
+Time: 00:27.92 (Saving: 00:00.08)
+
+FRAME kamera 117 27.9
+Time: 00:27.91 (Saving: 00:00.08)
+
+FRAME kamera 118 27.9
+Time: 00:27.78 (Saving: 00:00.08)
+
+FRAME kamera 119 27.8
+Time: 00:27.79 (Saving: 00:00.08)
+
+FRAME kamera 120 27.8
+Time: 00:27.77 (Saving: 00:00.08)
+
+FRAME kamera 121 27.8
+Time: 00:27.90 (Saving: 00:00.08)
+
+FRAME kamera 122 27.9
+Time: 00:27.77 (Saving: 00:00.08)
+
+FRAME kamera 123 27.8
+Time: 00:27.97 (Saving: 00:00.08)
+
+FRAME kamera 124 28.0
+Time: 00:27.96 (Saving: 00:00.08)
+
+FRAME kamera 125 28.0
+Time: 00:27.95 (Saving: 00:00.08)
+
+FRAME kamera 126 28.0
+Time: 00:27.87 (Saving: 00:00.08)
+
+FRAME kamera 127 27.9
+Time: 00:27.93 (Saving: 00:00.08)
+
+FRAME kamera 128 27.9
+Time: 00:27.92 (Saving: 00:00.08)
+
+FRAME kamera 129 27.9
+Time: 00:27.99 (Saving: 00:00.08)
+
+FRAME kamera 130 28.0
+Time: 00:27.95 (Saving: 00:00.08)
+
+FRAME kamera 131 28.0
+Time: 00:27.95 (Saving: 00:00.08)
+
+FRAME kamera 132 28.0
+Time: 00:27.80 (Saving: 00:00.08)
+
+FRAME kamera 133 27.8
+Time: 00:27.75 (Saving: 00:00.08)
+
+FRAME kamera 134 27.8

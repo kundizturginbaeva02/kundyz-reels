@@ -1,0 +1,405 @@
+Time: 00:31.97 (Saving: 00:00.16)
+
+FRAME qulyp 0 32.0
+Time: 00:31.76 (Saving: 00:00.09)
+
+FRAME qulyp 1 31.8
+Time: 00:31.71 (Saving: 00:00.08)
+
+FRAME qulyp 2 31.7
+Time: 00:31.66 (Saving: 00:00.08)
+
+FRAME qulyp 3 31.7
+Time: 00:32.00 (Saving: 00:00.08)
+
+FRAME qulyp 4 32.0
+Time: 00:32.02 (Saving: 00:00.08)
+
+FRAME qulyp 5 32.0
+Time: 00:32.29 (Saving: 00:00.08)
+
+FRAME qulyp 6 32.3
+Time: 00:33.67 (Saving: 00:00.09)
+
+FRAME qulyp 7 33.7
+Time: 00:34.04 (Saving: 00:00.08)
+
+FRAME qulyp 8 34.1
+Time: 00:34.10 (Saving: 00:00.08)
+
+FRAME qulyp 9 34.1
+Time: 00:34.27 (Saving: 00:00.09)
+
+FRAME qulyp 10 34.3
+Time: 00:34.34 (Saving: 00:00.09)
+
+FRAME qulyp 11 34.4
+Time: 00:34.22 (Saving: 00:00.09)
+
+FRAME qulyp 12 34.2
+Time: 00:34.04 (Saving: 00:00.09)
+
+FRAME qulyp 13 34.1
+Time: 00:33.99 (Saving: 00:00.08)
+
+FRAME qulyp 14 34.0
+Time: 00:33.98 (Saving: 00:00.09)
+
+FRAME qulyp 15 34.0
+Time: 00:33.86 (Saving: 00:00.08)
+
+FRAME qulyp 16 33.9
+Time: 00:33.96 (Saving: 00:00.09)
+
+FRAME qulyp 17 34.0
+Time: 00:34.03 (Saving: 00:00.08)
+
+FRAME qulyp 18 34.0
+Time: 00:34.06 (Saving: 00:00.09)
+
+FRAME qulyp 19 34.1
+Time: 00:34.27 (Saving: 00:00.08)
+
+FRAME qulyp 20 34.3
+Time: 00:34.24 (Saving: 00:00.09)
+
+FRAME qulyp 21 34.2
+Time: 00:34.46 (Saving: 00:00.08)
+
+FRAME qulyp 22 34.5
+Time: 00:34.86 (Saving: 00:00.08)
+
+FRAME qulyp 23 34.9
+Time: 00:34.85 (Saving: 00:00.09)
+
+FRAME qulyp 24 34.9
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME qulyp 25 34.8
+Time: 00:34.84 (Saving: 00:00.08)
+
+FRAME qulyp 26 34.9
+Time: 00:34.89 (Saving: 00:00.09)
+
+FRAME qulyp 27 34.9
+Time: 00:34.81 (Saving: 00:00.09)
+
+FRAME qulyp 28 34.8
+Time: 00:34.85 (Saving: 00:00.09)
+
+FRAME qulyp 29 34.9
+Time: 00:34.87 (Saving: 00:00.09)
+
+FRAME qulyp 30 34.9
+Time: 00:34.91 (Saving: 00:00.09)
+
+FRAME qulyp 31 34.9
+Time: 00:34.93 (Saving: 00:00.09)
+
+FRAME qulyp 32 34.9
+Time: 00:34.87 (Saving: 00:00.09)
+
+FRAME qulyp 33 34.9
+Time: 00:34.81 (Saving: 00:00.09)
+
+FRAME qulyp 34 34.8
+Time: 00:34.82 (Saving: 00:00.09)
+
+FRAME qulyp 35 34.8
+Time: 00:34.88 (Saving: 00:00.09)
+
+FRAME qulyp 36 34.9
+Time: 00:34.78 (Saving: 00:00.09)
+
+FRAME qulyp 37 34.8
+Time: 00:34.90 (Saving: 00:00.09)
+
+FRAME qulyp 38 34.9
+Time: 00:34.69 (Saving: 00:00.09)
+
+FRAME qulyp 39 34.7
+Time: 00:34.71 (Saving: 00:00.09)
+
+FRAME qulyp 40 34.7
+Time: 00:34.84 (Saving: 00:00.09)
+
+FRAME qulyp 41 34.9
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME qulyp 42 34.8
+Time: 00:34.82 (Saving: 00:00.09)
+
+FRAME qulyp 43 34.8
+Time: 00:34.74 (Saving: 00:00.09)
+
+FRAME qulyp 44 34.8
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME qulyp 45 34.6
+Time: 00:34.66 (Saving: 00:00.09)
+
+FRAME qulyp 46 34.7
+Time: 00:34.69 (Saving: 00:00.09)
+
+FRAME qulyp 47 34.7
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME qulyp 48 34.6
+Time: 00:34.63 (Saving: 00:00.08)
+
+FRAME qulyp 49 34.6
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME qulyp 50 34.6
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME qulyp 51 34.6
+Time: 00:34.63 (Saving: 00:00.09)
+
+FRAME qulyp 52 34.6
+Time: 00:34.69 (Saving: 00:00.09)
+
+FRAME qulyp 53 34.7
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME qulyp 54 34.6
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME qulyp 55 34.6
+Time: 00:34.60 (Saving: 00:00.09)
+
+FRAME qulyp 56 34.6
+Time: 00:34.64 (Saving: 00:00.09)
+
+FRAME qulyp 57 34.7
+Time: 00:34.53 (Saving: 00:00.09)
+
+FRAME qulyp 58 34.5
+Time: 00:34.48 (Saving: 00:00.09)
+
+FRAME qulyp 59 34.5
+Time: 00:34.64 (Saving: 00:00.09)
+
+FRAME qulyp 60 34.7
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME qulyp 61 34.6
+Time: 00:34.66 (Saving: 00:00.09)
+
+FRAME qulyp 62 34.7
+Time: 00:34.59 (Saving: 00:00.09)
+
+FRAME qulyp 63 34.6
+Time: 00:34.68 (Saving: 00:00.09)
+
+FRAME qulyp 64 34.7
+Time: 00:34.74 (Saving: 00:00.09)
+
+FRAME qulyp 65 34.8
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME qulyp 66 34.7
+Time: 00:34.65 (Saving: 00:00.09)
+
+FRAME qulyp 67 34.7
+Time: 00:34.62 (Saving: 00:00.09)
+
+FRAME qulyp 68 34.6
+Time: 00:34.57 (Saving: 00:00.09)
+
+FRAME qulyp 69 34.6
+Time: 00:34.51 (Saving: 00:00.08)
+
+FRAME qulyp 70 34.5
+Time: 00:34.53 (Saving: 00:00.09)
+
+FRAME qulyp 71 34.5
+Time: 00:34.45 (Saving: 00:00.09)
+
+FRAME qulyp 72 34.5
+Time: 00:34.49 (Saving: 00:00.09)
+
+FRAME qulyp 73 34.5
+Time: 00:34.52 (Saving: 00:00.09)
+
+FRAME qulyp 74 34.5
+Time: 00:34.54 (Saving: 00:00.08)
+
+FRAME qulyp 75 34.5
+Time: 00:34.48 (Saving: 00:00.08)
+
+FRAME qulyp 76 34.5
+Time: 00:34.34 (Saving: 00:00.09)
+
+FRAME qulyp 77 34.4
+Time: 00:34.46 (Saving: 00:00.09)
+
+FRAME qulyp 78 34.5
+Time: 00:34.41 (Saving: 00:00.09)
+
+FRAME qulyp 79 34.4
+Time: 00:34.37 (Saving: 00:00.08)
+
+FRAME qulyp 80 34.4
+Time: 00:34.39 (Saving: 00:00.08)
+
+FRAME qulyp 81 34.4
+Time: 00:34.41 (Saving: 00:00.09)
+
+FRAME qulyp 82 34.4
+Time: 00:34.43 (Saving: 00:00.09)
+
+FRAME qulyp 83 34.4
+Time: 00:34.42 (Saving: 00:00.08)
+
+FRAME qulyp 84 34.4
+Time: 00:34.57 (Saving: 00:00.09)
+
+FRAME qulyp 85 34.6
+Time: 00:34.54 (Saving: 00:00.09)
+
+FRAME qulyp 86 34.6
+Time: 00:34.52 (Saving: 00:00.09)
+
+FRAME qulyp 87 34.5
+Time: 00:34.55 (Saving: 00:00.09)
+
+FRAME qulyp 88 34.6
+Time: 00:34.51 (Saving: 00:00.09)
+
+FRAME qulyp 89 34.5
+Time: 00:34.55 (Saving: 00:00.08)
+
+FRAME qulyp 90 34.6
+Time: 00:34.53 (Saving: 00:00.09)
+
+FRAME qulyp 91 34.5
+Time: 00:34.64 (Saving: 00:00.09)
+
+FRAME qulyp 92 34.7
+Time: 00:34.58 (Saving: 00:00.09)
+
+FRAME qulyp 93 34.6
+Time: 00:34.60 (Saving: 00:00.09)
+
+FRAME qulyp 94 34.6
+Time: 00:34.75 (Saving: 00:00.08)
+
+FRAME qulyp 95 34.8
+Time: 00:34.73 (Saving: 00:00.09)
+
+FRAME qulyp 96 34.7
+Time: 00:34.79 (Saving: 00:00.08)
+
+FRAME qulyp 97 34.8
+Time: 00:34.78 (Saving: 00:00.09)
+
+FRAME qulyp 98 34.8
+Time: 00:34.69 (Saving: 00:00.09)
+
+FRAME qulyp 99 34.7
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME qulyp 100 34.8
+Time: 00:34.78 (Saving: 00:00.09)
+
+FRAME qulyp 101 34.8
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME qulyp 102 34.8
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME qulyp 103 34.8
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME qulyp 104 34.8
+Time: 00:34.81 (Saving: 00:00.09)
+
+FRAME qulyp 105 34.8
+Time: 00:34.75 (Saving: 00:00.08)
+
+FRAME qulyp 106 34.8
+Time: 00:34.84 (Saving: 00:00.09)
+
+FRAME qulyp 107 34.9
+Time: 00:34.77 (Saving: 00:00.09)
+
+FRAME qulyp 108 34.8
+Time: 00:34.82 (Saving: 00:00.09)
+
+FRAME qulyp 109 34.8
+Time: 00:34.88 (Saving: 00:00.09)
+
+FRAME qulyp 110 34.9
+Time: 00:34.70 (Saving: 00:00.09)
+
+FRAME qulyp 111 34.7
+Time: 00:34.96 (Saving: 00:00.09)
+
+FRAME qulyp 112 35.0
+Time: 00:34.75 (Saving: 00:00.09)
+
+FRAME qulyp 113 34.8
+Time: 00:34.81 (Saving: 00:00.08)
+
+FRAME qulyp 114 34.8
+Time: 00:34.75 (Saving: 00:00.08)
+
+FRAME qulyp 115 34.8
+Time: 00:34.89 (Saving: 00:00.08)
+
+FRAME qulyp 116 34.9
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME qulyp 117 34.8
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME qulyp 118 34.8
+Time: 00:34.84 (Saving: 00:00.09)
+
+FRAME qulyp 119 34.9
+Time: 00:34.84 (Saving: 00:00.08)
+
+FRAME qulyp 120 34.9
+Time: 00:34.73 (Saving: 00:00.09)
+
+FRAME qulyp 121 34.7
+Time: 00:34.77 (Saving: 00:00.09)
+
+FRAME qulyp 122 34.8
+Time: 00:34.71 (Saving: 00:00.09)
+
+FRAME qulyp 123 34.7
+Time: 00:34.83 (Saving: 00:00.09)
+
+FRAME qulyp 124 34.8
+Time: 00:34.86 (Saving: 00:00.09)
+
+FRAME qulyp 125 34.9
+Time: 00:34.81 (Saving: 00:00.09)
+
+FRAME qulyp 126 34.8
+Time: 00:34.89 (Saving: 00:00.09)
+
+FRAME qulyp 127 34.9
+Time: 00:34.78 (Saving: 00:00.09)
+
+FRAME qulyp 128 34.8
+Time: 00:34.67 (Saving: 00:00.09)
+
+FRAME qulyp 129 34.7
+Time: 00:34.61 (Saving: 00:00.09)
+
+FRAME qulyp 130 34.6
+Time: 00:34.67 (Saving: 00:00.08)
+
+FRAME qulyp 131 34.7
+Time: 00:34.63 (Saving: 00:00.09)
+
+FRAME qulyp 132 34.6
+Time: 00:34.76 (Saving: 00:00.09)
+
+FRAME qulyp 133 34.8
+Time: 00:34.51 (Saving: 00:00.09)
+
+FRAME qulyp 134 34.5

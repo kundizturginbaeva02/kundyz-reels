@@ -1,0 +1,405 @@
+Time: 00:27.02 (Saving: 00:00.17)
+
+FRAME bult 0 27.0
+Time: 00:26.78 (Saving: 00:00.09)
+
+FRAME bult 1 26.8
+Time: 00:26.71 (Saving: 00:00.09)
+
+FRAME bult 2 26.7
+Time: 00:26.85 (Saving: 00:00.08)
+
+FRAME bult 3 26.9
+Time: 00:26.73 (Saving: 00:00.09)
+
+FRAME bult 4 26.7
+Time: 00:27.15 (Saving: 00:00.08)
+
+FRAME bult 5 27.2
+Time: 00:27.36 (Saving: 00:00.09)
+
+FRAME bult 6 27.4
+Time: 00:28.74 (Saving: 00:00.09)
+
+FRAME bult 7 28.7
+Time: 00:28.90 (Saving: 00:00.09)
+
+FRAME bult 8 28.9
+Time: 00:29.27 (Saving: 00:00.09)
+
+FRAME bult 9 29.3
+Time: 00:29.06 (Saving: 00:00.09)
+
+FRAME bult 10 29.1
+Time: 00:29.25 (Saving: 00:00.08)
+
+FRAME bult 11 29.3
+Time: 00:28.90 (Saving: 00:00.08)
+
+FRAME bult 12 28.9
+Time: 00:28.81 (Saving: 00:00.09)
+
+FRAME bult 13 28.8
+Time: 00:28.97 (Saving: 00:00.09)
+
+FRAME bult 14 29.0
+Time: 00:28.95 (Saving: 00:00.09)
+
+FRAME bult 15 29.0
+Time: 00:29.24 (Saving: 00:00.09)
+
+FRAME bult 16 29.3
+Time: 00:29.08 (Saving: 00:00.09)
+
+FRAME bult 17 29.1
+Time: 00:29.25 (Saving: 00:00.09)
+
+FRAME bult 18 29.3
+Time: 00:29.20 (Saving: 00:00.09)
+
+FRAME bult 19 29.2
+Time: 00:29.40 (Saving: 00:00.09)
+
+FRAME bult 20 29.4
+Time: 00:29.33 (Saving: 00:00.09)
+
+FRAME bult 21 29.3
+Time: 00:29.54 (Saving: 00:00.09)
+
+FRAME bult 22 29.6
+Time: 00:29.56 (Saving: 00:00.08)
+
+FRAME bult 23 29.6
+Time: 00:29.40 (Saving: 00:00.08)
+
+FRAME bult 24 29.4
+Time: 00:28.29 (Saving: 00:00.09)
+
+FRAME bult 25 28.3
+Time: 00:29.26 (Saving: 00:00.09)
+
+FRAME bult 26 29.3
+Time: 00:29.24 (Saving: 00:00.09)
+
+FRAME bult 27 29.3
+Time: 00:29.19 (Saving: 00:00.09)
+
+FRAME bult 28 29.2
+Time: 00:28.99 (Saving: 00:00.09)
+
+FRAME bult 29 29.0
+Time: 00:29.31 (Saving: 00:00.09)
+
+FRAME bult 30 29.3
+Time: 00:29.38 (Saving: 00:00.09)
+
+FRAME bult 31 29.4
+Time: 00:29.28 (Saving: 00:00.09)
+
+FRAME bult 32 29.3
+Time: 00:29.48 (Saving: 00:00.09)
+
+FRAME bult 33 29.5
+Time: 00:29.69 (Saving: 00:00.09)
+
+FRAME bult 34 29.7
+Time: 00:29.40 (Saving: 00:00.09)
+
+FRAME bult 35 29.4
+Time: 00:29.52 (Saving: 00:00.09)
+
+FRAME bult 36 29.5
+Time: 00:28.96 (Saving: 00:00.08)
+
+FRAME bult 37 29.0
+Time: 00:29.13 (Saving: 00:00.09)
+
+FRAME bult 38 29.1
+Time: 00:29.43 (Saving: 00:00.09)
+
+FRAME bult 39 29.4
+Time: 00:29.32 (Saving: 00:00.09)
+
+FRAME bult 40 29.3
+Time: 00:29.33 (Saving: 00:00.09)
+
+FRAME bult 41 29.3
+Time: 00:29.41 (Saving: 00:00.09)
+
+FRAME bult 42 29.4
+Time: 00:29.07 (Saving: 00:00.08)
+
+FRAME bult 43 29.1
+Time: 00:28.97 (Saving: 00:00.08)
+
+FRAME bult 44 29.0
+Time: 00:28.49 (Saving: 00:00.08)
+
+FRAME bult 45 28.5
+Time: 00:28.37 (Saving: 00:00.08)
+
+FRAME bult 46 28.4
+Time: 00:28.53 (Saving: 00:00.09)
+
+FRAME bult 47 28.5
+Time: 00:28.36 (Saving: 00:00.09)
+
+FRAME bult 48 28.4
+Time: 00:28.82 (Saving: 00:00.09)
+
+FRAME bult 49 28.8
+Time: 00:28.86 (Saving: 00:00.09)
+
+FRAME bult 50 28.9
+Time: 00:28.52 (Saving: 00:00.09)
+
+FRAME bult 51 28.5
+Time: 00:28.83 (Saving: 00:00.09)
+
+FRAME bult 52 28.8
+Time: 00:28.95 (Saving: 00:00.09)
+
+FRAME bult 53 29.0
+Time: 00:28.74 (Saving: 00:00.08)
+
+FRAME bult 54 28.8
+Time: 00:28.26 (Saving: 00:00.09)
+
+FRAME bult 55 28.3
+Time: 00:28.72 (Saving: 00:00.09)
+
+FRAME bult 56 28.7
+Time: 00:28.51 (Saving: 00:00.09)
+
+FRAME bult 57 28.5
+Time: 00:28.51 (Saving: 00:00.08)
+
+FRAME bult 58 28.5
+Time: 00:28.43 (Saving: 00:00.09)
+
+FRAME bult 59 28.4
+Time: 00:28.60 (Saving: 00:00.08)
+
+FRAME bult 60 28.6
+Time: 00:28.62 (Saving: 00:00.09)
+
+FRAME bult 61 28.6
+Time: 00:28.53 (Saving: 00:00.08)
+
+FRAME bult 62 28.5
+Time: 00:28.29 (Saving: 00:00.08)
+
+FRAME bult 63 28.3
+Time: 00:27.82 (Saving: 00:00.08)
+
+FRAME bult 64 27.8
+Time: 00:28.04 (Saving: 00:00.08)
+
+FRAME bult 65 28.1
+Time: 00:28.54 (Saving: 00:00.09)
+
+FRAME bult 66 28.6
+Time: 00:28.51 (Saving: 00:00.08)
+
+FRAME bult 67 28.5
+Time: 00:28.53 (Saving: 00:00.09)
+
+FRAME bult 68 28.5
+Time: 00:28.90 (Saving: 00:00.09)
+
+FRAME bult 69 28.9
+Time: 00:28.98 (Saving: 00:00.11)
+
+FRAME bult 70 29.0
+Time: 00:28.70 (Saving: 00:00.08)
+
+FRAME bult 71 28.7
+Time: 00:28.72 (Saving: 00:00.09)
+
+FRAME bult 72 28.7
+Time: 00:28.75 (Saving: 00:00.09)
+
+FRAME bult 73 28.8
+Time: 00:28.28 (Saving: 00:00.09)
+
+FRAME bult 74 28.3
+Time: 00:28.85 (Saving: 00:00.09)
+
+FRAME bult 75 28.9
+Time: 00:29.06 (Saving: 00:00.09)
+
+FRAME bult 76 29.1
+Time: 00:28.87 (Saving: 00:00.09)
+
+FRAME bult 77 28.9
+Time: 00:27.17 (Saving: 00:00.08)
+
+FRAME bult 78 27.2
+Time: 00:28.29 (Saving: 00:00.08)
+
+FRAME bult 79 28.3
+Time: 00:28.91 (Saving: 00:00.09)
+
+FRAME bult 80 28.9
+Time: 00:28.98 (Saving: 00:00.09)
+
+FRAME bult 81 29.0
+Time: 00:29.15 (Saving: 00:00.09)
+
+FRAME bult 82 29.2
+Time: 00:29.05 (Saving: 00:00.09)
+
+FRAME bult 83 29.1
+Time: 00:29.08 (Saving: 00:00.09)
+
+FRAME bult 84 29.1
+Time: 00:28.95 (Saving: 00:00.09)
+
+FRAME bult 85 29.0
+Time: 00:28.88 (Saving: 00:00.09)
+
+FRAME bult 86 28.9
+Time: 00:28.63 (Saving: 00:00.09)
+
+FRAME bult 87 28.6
+Time: 00:28.71 (Saving: 00:00.09)
+
+FRAME bult 88 28.7
+Time: 00:28.70 (Saving: 00:00.09)
+
+FRAME bult 89 28.7
+Time: 00:28.82 (Saving: 00:00.09)
+
+FRAME bult 90 28.8
+Time: 00:29.16 (Saving: 00:00.09)
+
+FRAME bult 91 29.2
+Time: 00:28.86 (Saving: 00:00.09)
+
+FRAME bult 92 28.9
+Time: 00:28.45 (Saving: 00:00.09)
+
+FRAME bult 93 28.5
+Time: 00:28.82 (Saving: 00:00.09)
+
+FRAME bult 94 28.8
+Time: 00:28.72 (Saving: 00:00.09)
+
+FRAME bult 95 28.7
+Time: 00:28.96 (Saving: 00:00.09)
+
+FRAME bult 96 29.0
+Time: 00:28.88 (Saving: 00:00.09)
+
+FRAME bult 97 28.9
+Time: 00:28.81 (Saving: 00:00.09)
+
+FRAME bult 98 28.8
+Time: 00:28.92 (Saving: 00:00.09)
+
+FRAME bult 99 28.9
+Time: 00:28.89 (Saving: 00:00.10)
+
+FRAME bult 100 28.9
+Time: 00:28.99 (Saving: 00:00.09)
+
+FRAME bult 101 29.0
+Time: 00:28.91 (Saving: 00:00.09)
+
+FRAME bult 102 28.9
+Time: 00:29.15 (Saving: 00:00.09)
+
+FRAME bult 103 29.2
+Time: 00:29.24 (Saving: 00:00.09)
+
+FRAME bult 104 29.3
+Time: 00:29.44 (Saving: 00:00.09)
+
+FRAME bult 105 29.4
+Time: 00:29.27 (Saving: 00:00.09)
+
+FRAME bult 106 29.3
+Time: 00:29.46 (Saving: 00:00.09)
+
+FRAME bult 107 29.5
+Time: 00:29.32 (Saving: 00:00.09)
+
+FRAME bult 108 29.3
+Time: 00:29.32 (Saving: 00:00.09)
+
+FRAME bult 109 29.3
+Time: 00:29.38 (Saving: 00:00.09)
+
+FRAME bult 110 29.4
+Time: 00:29.31 (Saving: 00:00.09)
+
+FRAME bult 111 29.3
+Time: 00:29.30 (Saving: 00:00.09)
+
+FRAME bult 112 29.3
+Time: 00:29.47 (Saving: 00:00.09)
+
+FRAME bult 113 29.5
+Time: 00:29.28 (Saving: 00:00.11)
+
+FRAME bult 114 29.3
+Time: 00:29.12 (Saving: 00:00.09)
+
+FRAME bult 115 29.1
+Time: 00:29.35 (Saving: 00:00.09)
+
+FRAME bult 116 29.4
+Time: 00:29.30 (Saving: 00:00.09)
+
+FRAME bult 117 29.3
+Time: 00:29.41 (Saving: 00:00.09)
+
+FRAME bult 118 29.4
+Time: 00:29.36 (Saving: 00:00.09)
+
+FRAME bult 119 29.4
+Time: 00:29.22 (Saving: 00:00.09)
+
+FRAME bult 120 29.2
+Time: 00:29.24 (Saving: 00:00.08)
+
+FRAME bult 121 29.2
+Time: 00:29.10 (Saving: 00:00.09)
+
+FRAME bult 122 29.1
+Time: 00:29.14 (Saving: 00:00.09)
+
+FRAME bult 123 29.2
+Time: 00:29.31 (Saving: 00:00.09)
+
+FRAME bult 124 29.3
+Time: 00:29.18 (Saving: 00:00.09)
+
+FRAME bult 125 29.2
+Time: 00:29.04 (Saving: 00:00.09)
+
+FRAME bult 126 29.0
+Time: 00:29.14 (Saving: 00:00.09)
+
+FRAME bult 127 29.1
+Time: 00:29.12 (Saving: 00:00.09)
+
+FRAME bult 128 29.1
+Time: 00:29.10 (Saving: 00:00.09)
+
+FRAME bult 129 29.1
+Time: 00:29.10 (Saving: 00:00.09)
+
+FRAME bult 130 29.1
+Time: 00:29.10 (Saving: 00:00.09)
+
+FRAME bult 131 29.1
+Time: 00:28.92 (Saving: 00:00.10)
+
+FRAME bult 132 28.9
+Time: 00:28.04 (Saving: 00:00.09)
+
+FRAME bult 133 28.0
+Time: 00:28.72 (Saving: 00:00.09)
+
+FRAME bult 134 28.7

@@ -1,0 +1,405 @@
+Time: 00:42.37 (Saving: 00:00.21)
+
+FRAME osu 0 42.4
+Time: 00:42.53 (Saving: 00:00.11)
+
+FRAME osu 1 42.5
+Time: 00:42.57 (Saving: 00:00.10)
+
+FRAME osu 2 42.6
+Time: 00:42.40 (Saving: 00:00.10)
+
+FRAME osu 3 42.4
+Time: 00:43.31 (Saving: 00:00.10)
+
+FRAME osu 4 43.3
+Time: 00:43.53 (Saving: 00:00.10)
+
+FRAME osu 5 43.5
+Time: 00:43.61 (Saving: 00:00.10)
+
+FRAME osu 6 43.6
+Time: 00:44.09 (Saving: 00:00.10)
+
+FRAME osu 7 44.1
+Time: 00:43.44 (Saving: 00:00.10)
+
+FRAME osu 8 43.5
+Time: 00:43.66 (Saving: 00:00.10)
+
+FRAME osu 9 43.7
+Time: 00:43.74 (Saving: 00:00.10)
+
+FRAME osu 10 43.8
+Time: 00:43.80 (Saving: 00:00.10)
+
+FRAME osu 11 43.8
+Time: 00:44.13 (Saving: 00:00.10)
+
+FRAME osu 12 44.1
+Time: 00:44.37 (Saving: 00:00.10)
+
+FRAME osu 13 44.4
+Time: 00:44.07 (Saving: 00:00.10)
+
+FRAME osu 14 44.1
+Time: 00:43.95 (Saving: 00:00.10)
+
+FRAME osu 15 44.0
+Time: 00:44.58 (Saving: 00:00.10)
+
+FRAME osu 16 44.6
+Time: 00:44.65 (Saving: 00:00.10)
+
+FRAME osu 17 44.7
+Time: 00:44.59 (Saving: 00:00.10)
+
+FRAME osu 18 44.6
+Time: 00:44.22 (Saving: 00:00.10)
+
+FRAME osu 19 44.2
+Time: 00:44.80 (Saving: 00:00.10)
+
+FRAME osu 20 44.8
+Time: 00:45.08 (Saving: 00:00.10)
+
+FRAME osu 21 45.1
+Time: 00:45.07 (Saving: 00:00.10)
+
+FRAME osu 22 45.1
+Time: 00:44.86 (Saving: 00:00.10)
+
+FRAME osu 23 44.9
+Time: 00:45.23 (Saving: 00:00.10)
+
+FRAME osu 24 45.2
+Time: 00:45.21 (Saving: 00:00.10)
+
+FRAME osu 25 45.2
+Time: 00:44.98 (Saving: 00:00.11)
+
+FRAME osu 26 45.0
+Time: 00:44.77 (Saving: 00:00.10)
+
+FRAME osu 27 44.8
+Time: 00:45.26 (Saving: 00:00.10)
+
+FRAME osu 28 45.3
+Time: 00:45.35 (Saving: 00:00.10)
+
+FRAME osu 29 45.4
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME osu 30 44.9
+Time: 00:44.90 (Saving: 00:00.10)
+
+FRAME osu 31 44.9
+Time: 00:45.32 (Saving: 00:00.10)
+
+FRAME osu 32 45.3
+Time: 00:45.27 (Saving: 00:00.10)
+
+FRAME osu 33 45.3
+Time: 00:45.11 (Saving: 00:00.10)
+
+FRAME osu 34 45.1
+Time: 00:44.90 (Saving: 00:00.10)
+
+FRAME osu 35 44.9
+Time: 00:45.33 (Saving: 00:00.10)
+
+FRAME osu 36 45.3
+Time: 00:45.31 (Saving: 00:00.10)
+
+FRAME osu 37 45.3
+Time: 00:45.06 (Saving: 00:00.10)
+
+FRAME osu 38 45.1
+Time: 00:44.88 (Saving: 00:00.10)
+
+FRAME osu 39 44.9
+Time: 00:45.39 (Saving: 00:00.10)
+
+FRAME osu 40 45.4
+Time: 00:45.22 (Saving: 00:00.10)
+
+FRAME osu 41 45.2
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME osu 42 45.0
+Time: 00:44.89 (Saving: 00:00.10)
+
+FRAME osu 43 44.9
+Time: 00:45.19 (Saving: 00:00.10)
+
+FRAME osu 44 45.2
+Time: 00:45.18 (Saving: 00:00.10)
+
+FRAME osu 45 45.2
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME osu 46 45.0
+Time: 00:44.75 (Saving: 00:00.10)
+
+FRAME osu 47 44.8
+Time: 00:45.14 (Saving: 00:00.10)
+
+FRAME osu 48 45.2
+Time: 00:45.16 (Saving: 00:00.10)
+
+FRAME osu 49 45.2
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME osu 50 45.0
+Time: 00:44.71 (Saving: 00:00.10)
+
+FRAME osu 51 44.7
+Time: 00:45.09 (Saving: 00:00.10)
+
+FRAME osu 52 45.1
+Time: 00:45.16 (Saving: 00:00.10)
+
+FRAME osu 53 45.2
+Time: 00:44.87 (Saving: 00:00.10)
+
+FRAME osu 54 44.9
+Time: 00:44.72 (Saving: 00:00.10)
+
+FRAME osu 55 44.7
+Time: 00:45.12 (Saving: 00:00.10)
+
+FRAME osu 56 45.1
+Time: 00:45.09 (Saving: 00:00.10)
+
+FRAME osu 57 45.1
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME osu 58 45.0
+Time: 00:44.85 (Saving: 00:00.10)
+
+FRAME osu 59 44.9
+Time: 00:45.11 (Saving: 00:00.10)
+
+FRAME osu 60 45.1
+Time: 00:45.18 (Saving: 00:00.10)
+
+FRAME osu 61 45.2
+Time: 00:44.87 (Saving: 00:00.10)
+
+FRAME osu 62 44.9
+Time: 00:44.75 (Saving: 00:00.10)
+
+FRAME osu 63 44.8
+Time: 00:45.19 (Saving: 00:00.10)
+
+FRAME osu 64 45.2
+Time: 00:45.17 (Saving: 00:00.10)
+
+FRAME osu 65 45.2
+Time: 00:45.00 (Saving: 00:00.10)
+
+FRAME osu 66 45.0
+Time: 00:44.72 (Saving: 00:00.10)
+
+FRAME osu 67 44.7
+Time: 00:45.10 (Saving: 00:00.10)
+
+FRAME osu 68 45.1
+Time: 00:45.16 (Saving: 00:00.10)
+
+FRAME osu 69 45.2
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME osu 70 45.0
+Time: 00:44.84 (Saving: 00:00.10)
+
+FRAME osu 71 44.9
+Time: 00:45.35 (Saving: 00:00.10)
+
+FRAME osu 72 45.4
+Time: 00:45.38 (Saving: 00:00.10)
+
+FRAME osu 73 45.4
+Time: 00:45.01 (Saving: 00:00.10)
+
+FRAME osu 74 45.0
+Time: 00:44.79 (Saving: 00:00.10)
+
+FRAME osu 75 44.8
+Time: 00:45.16 (Saving: 00:00.10)
+
+FRAME osu 76 45.2
+Time: 00:45.17 (Saving: 00:00.10)
+
+FRAME osu 77 45.2
+Time: 00:44.98 (Saving: 00:00.10)
+
+FRAME osu 78 45.0
+Time: 00:44.77 (Saving: 00:00.10)
+
+FRAME osu 79 44.8
+Time: 00:45.24 (Saving: 00:00.10)
+
+FRAME osu 80 45.3
+Time: 00:45.16 (Saving: 00:00.10)
+
+FRAME osu 81 45.2
+Time: 00:45.03 (Saving: 00:00.10)
+
+FRAME osu 82 45.0
+Time: 00:44.80 (Saving: 00:00.10)
+
+FRAME osu 83 44.8
+Time: 00:45.20 (Saving: 00:00.10)
+
+FRAME osu 84 45.2
+Time: 00:45.42 (Saving: 00:00.10)
+
+FRAME osu 85 45.4
+Time: 00:45.03 (Saving: 00:00.10)
+
+FRAME osu 86 45.0
+Time: 00:44.83 (Saving: 00:00.11)
+
+FRAME osu 87 44.8
+Time: 00:45.28 (Saving: 00:00.10)
+
+FRAME osu 88 45.3
+Time: 00:45.24 (Saving: 00:00.10)
+
+FRAME osu 89 45.3
+Time: 00:45.08 (Saving: 00:00.10)
+
+FRAME osu 90 45.1
+Time: 00:44.97 (Saving: 00:00.10)
+
+FRAME osu 91 45.0
+Time: 00:45.28 (Saving: 00:00.10)
+
+FRAME osu 92 45.3
+Time: 00:45.26 (Saving: 00:00.10)
+
+FRAME osu 93 45.3
+Time: 00:45.07 (Saving: 00:00.10)
+
+FRAME osu 94 45.1
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME osu 95 45.0
+Time: 00:45.37 (Saving: 00:00.10)
+
+FRAME osu 96 45.4
+Time: 00:45.40 (Saving: 00:00.10)
+
+FRAME osu 97 45.4
+Time: 00:45.12 (Saving: 00:00.10)
+
+FRAME osu 98 45.1
+Time: 00:45.10 (Saving: 00:00.10)
+
+FRAME osu 99 45.1
+Time: 00:45.43 (Saving: 00:00.10)
+
+FRAME osu 100 45.4
+Time: 00:45.48 (Saving: 00:00.10)
+
+FRAME osu 101 45.5
+Time: 00:45.30 (Saving: 00:00.10)
+
+FRAME osu 102 45.3
+Time: 00:44.98 (Saving: 00:00.10)
+
+FRAME osu 103 45.0
+Time: 00:45.31 (Saving: 00:00.10)
+
+FRAME osu 104 45.3
+Time: 00:45.27 (Saving: 00:00.11)
+
+FRAME osu 105 45.3
+Time: 00:45.30 (Saving: 00:00.10)
+
+FRAME osu 106 45.3
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME osu 107 45.0
+Time: 00:45.40 (Saving: 00:00.10)
+
+FRAME osu 108 45.4
+Time: 00:45.35 (Saving: 00:00.10)
+
+FRAME osu 109 45.4
+Time: 00:45.43 (Saving: 00:00.10)
+
+FRAME osu 110 45.4
+Time: 00:45.00 (Saving: 00:00.10)
+
+FRAME osu 111 45.0
+Time: 00:45.37 (Saving: 00:00.10)
+
+FRAME osu 112 45.4
+Time: 00:45.32 (Saving: 00:00.10)
+
+FRAME osu 113 45.3
+Time: 00:45.27 (Saving: 00:00.10)
+
+FRAME osu 114 45.3
+Time: 00:44.90 (Saving: 00:00.10)
+
+FRAME osu 115 44.9
+Time: 00:45.31 (Saving: 00:00.10)
+
+FRAME osu 116 45.3
+Time: 00:45.28 (Saving: 00:00.11)
+
+FRAME osu 117 45.3
+Time: 00:45.29 (Saving: 00:00.10)
+
+FRAME osu 118 45.3
+Time: 00:44.93 (Saving: 00:00.10)
+
+FRAME osu 119 44.9
+Time: 00:45.34 (Saving: 00:00.10)
+
+FRAME osu 120 45.4
+Time: 00:45.36 (Saving: 00:00.10)
+
+FRAME osu 121 45.4
+Time: 00:45.33 (Saving: 00:00.10)
+
+FRAME osu 122 45.3
+Time: 00:44.94 (Saving: 00:00.10)
+
+FRAME osu 123 45.0
+Time: 00:45.42 (Saving: 00:00.10)
+
+FRAME osu 124 45.4
+Time: 00:45.30 (Saving: 00:00.10)
+
+FRAME osu 125 45.3
+Time: 00:45.28 (Saving: 00:00.10)
+
+FRAME osu 126 45.3
+Time: 00:44.94 (Saving: 00:00.11)
+
+FRAME osu 127 45.0
+Time: 00:45.03 (Saving: 00:00.10)
+
+FRAME osu 128 45.0
+Time: 00:45.31 (Saving: 00:00.10)
+
+FRAME osu 129 45.3
+Time: 00:45.30 (Saving: 00:00.10)
+
+FRAME osu 130 45.3
+Time: 00:45.02 (Saving: 00:00.11)
+
+FRAME osu 131 45.0
+Time: 00:44.95 (Saving: 00:00.10)
+
+FRAME osu 132 45.0
+Time: 00:45.21 (Saving: 00:00.10)
+
+FRAME osu 133 45.2
+Time: 00:45.19 (Saving: 00:00.11)
+
+FRAME osu 134 45.2

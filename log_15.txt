@@ -1,0 +1,405 @@
+Time: 00:42.82 (Saving: 00:00.21)
+
+FRAME belgi 0 42.8
+Time: 00:42.19 (Saving: 00:00.11)
+
+FRAME belgi 1 42.2
+Time: 00:42.54 (Saving: 00:00.10)
+
+FRAME belgi 2 42.6
+Time: 00:42.48 (Saving: 00:00.10)
+
+FRAME belgi 3 42.5
+Time: 00:42.49 (Saving: 00:00.10)
+
+FRAME belgi 4 42.5
+Time: 00:42.50 (Saving: 00:00.10)
+
+FRAME belgi 5 42.5
+Time: 00:43.75 (Saving: 00:00.10)
+
+FRAME belgi 6 43.8
+Time: 00:45.95 (Saving: 00:00.10)
+
+FRAME belgi 7 46.0
+Time: 00:46.44 (Saving: 00:00.11)
+
+FRAME belgi 8 46.4
+Time: 00:47.02 (Saving: 00:00.10)
+
+FRAME belgi 9 47.0
+Time: 00:47.31 (Saving: 00:00.10)
+
+FRAME belgi 10 47.3
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME belgi 11 47.3
+Time: 00:47.07 (Saving: 00:00.10)
+
+FRAME belgi 12 47.1
+Time: 00:46.60 (Saving: 00:00.10)
+
+FRAME belgi 13 46.6
+Time: 00:46.63 (Saving: 00:00.10)
+
+FRAME belgi 14 46.6
+Time: 00:46.41 (Saving: 00:00.10)
+
+FRAME belgi 15 46.4
+Time: 00:46.34 (Saving: 00:00.10)
+
+FRAME belgi 16 46.4
+Time: 00:46.08 (Saving: 00:00.10)
+
+FRAME belgi 17 46.1
+Time: 00:46.17 (Saving: 00:00.10)
+
+FRAME belgi 18 46.2
+Time: 00:46.78 (Saving: 00:00.10)
+
+FRAME belgi 19 46.8
+Time: 00:46.91 (Saving: 00:00.10)
+
+FRAME belgi 20 46.9
+Time: 00:46.62 (Saving: 00:00.10)
+
+FRAME belgi 21 46.6
+Time: 00:46.60 (Saving: 00:00.10)
+
+FRAME belgi 22 46.6
+Time: 00:47.46 (Saving: 00:00.10)
+
+FRAME belgi 23 47.5
+Time: 00:47.45 (Saving: 00:00.10)
+
+FRAME belgi 24 47.5
+Time: 00:47.56 (Saving: 00:00.10)
+
+FRAME belgi 25 47.6
+Time: 00:47.43 (Saving: 00:00.10)
+
+FRAME belgi 26 47.4
+Time: 00:47.27 (Saving: 00:00.10)
+
+FRAME belgi 27 47.3
+Time: 00:47.47 (Saving: 00:00.10)
+
+FRAME belgi 28 47.5
+Time: 00:47.41 (Saving: 00:00.10)
+
+FRAME belgi 29 47.4
+Time: 00:47.49 (Saving: 00:00.10)
+
+FRAME belgi 30 47.5
+Time: 00:47.20 (Saving: 00:00.11)
+
+FRAME belgi 31 47.2
+Time: 00:47.02 (Saving: 00:00.10)
+
+FRAME belgi 32 47.0
+Time: 00:47.34 (Saving: 00:00.10)
+
+FRAME belgi 33 47.4
+Time: 00:47.39 (Saving: 00:00.10)
+
+FRAME belgi 34 47.4
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME belgi 35 47.3
+Time: 00:47.02 (Saving: 00:00.10)
+
+FRAME belgi 36 47.0
+Time: 00:47.40 (Saving: 00:00.10)
+
+FRAME belgi 37 47.4
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME belgi 38 47.3
+Time: 00:47.51 (Saving: 00:00.10)
+
+FRAME belgi 39 47.5
+Time: 00:47.21 (Saving: 00:00.10)
+
+FRAME belgi 40 47.2
+Time: 00:47.08 (Saving: 00:00.10)
+
+FRAME belgi 41 47.1
+Time: 00:47.60 (Saving: 00:00.10)
+
+FRAME belgi 42 47.6
+Time: 00:47.66 (Saving: 00:00.10)
+
+FRAME belgi 43 47.7
+Time: 00:47.63 (Saving: 00:00.10)
+
+FRAME belgi 44 47.6
+Time: 00:47.47 (Saving: 00:00.10)
+
+FRAME belgi 45 47.5
+Time: 00:47.29 (Saving: 00:00.11)
+
+FRAME belgi 46 47.3
+Time: 00:47.61 (Saving: 00:00.10)
+
+FRAME belgi 47 47.6
+Time: 00:47.58 (Saving: 00:00.10)
+
+FRAME belgi 48 47.6
+Time: 00:47.54 (Saving: 00:00.10)
+
+FRAME belgi 49 47.6
+Time: 00:47.34 (Saving: 00:00.10)
+
+FRAME belgi 50 47.4
+Time: 00:47.10 (Saving: 00:00.10)
+
+FRAME belgi 51 47.1
+Time: 00:47.49 (Saving: 00:00.10)
+
+FRAME belgi 52 47.5
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME belgi 53 47.4
+Time: 00:47.43 (Saving: 00:00.10)
+
+FRAME belgi 54 47.4
+Time: 00:47.04 (Saving: 00:00.10)
+
+FRAME belgi 55 47.0
+Time: 00:47.31 (Saving: 00:00.10)
+
+FRAME belgi 56 47.3
+Time: 00:47.52 (Saving: 00:00.10)
+
+FRAME belgi 57 47.5
+Time: 00:47.26 (Saving: 00:00.10)
+
+FRAME belgi 58 47.3
+Time: 00:46.96 (Saving: 00:00.10)
+
+FRAME belgi 59 47.0
+Time: 00:46.90 (Saving: 00:00.10)
+
+FRAME belgi 60 46.9
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME belgi 61 47.1
+Time: 00:47.18 (Saving: 00:00.10)
+
+FRAME belgi 62 47.2
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME belgi 63 47.3
+Time: 00:47.13 (Saving: 00:00.10)
+
+FRAME belgi 64 47.1
+Time: 00:47.00 (Saving: 00:00.10)
+
+FRAME belgi 65 47.0
+Time: 00:47.27 (Saving: 00:00.10)
+
+FRAME belgi 66 47.3
+Time: 00:47.30 (Saving: 00:00.10)
+
+FRAME belgi 67 47.3
+Time: 00:47.31 (Saving: 00:00.10)
+
+FRAME belgi 68 47.3
+Time: 00:46.92 (Saving: 00:00.10)
+
+FRAME belgi 69 46.9
+Time: 00:47.39 (Saving: 00:00.11)
+
+FRAME belgi 70 47.4
+Time: 00:47.31 (Saving: 00:00.10)
+
+FRAME belgi 71 47.3
+Time: 00:47.30 (Saving: 00:00.10)
+
+FRAME belgi 72 47.3
+Time: 00:47.03 (Saving: 00:00.10)
+
+FRAME belgi 73 47.0
+Time: 00:46.89 (Saving: 00:00.10)
+
+FRAME belgi 74 46.9
+Time: 00:47.20 (Saving: 00:00.10)
+
+FRAME belgi 75 47.2
+Time: 00:47.16 (Saving: 00:00.10)
+
+FRAME belgi 76 47.2
+Time: 00:47.20 (Saving: 00:00.10)
+
+FRAME belgi 77 47.2
+Time: 00:47.10 (Saving: 00:00.10)
+
+FRAME belgi 78 47.1
+Time: 00:47.01 (Saving: 00:00.10)
+
+FRAME belgi 79 47.0
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME belgi 80 47.1
+Time: 00:47.10 (Saving: 00:00.10)
+
+FRAME belgi 81 47.1
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME belgi 82 47.2
+Time: 00:47.01 (Saving: 00:00.10)
+
+FRAME belgi 83 47.0
+Time: 00:47.36 (Saving: 00:00.10)
+
+FRAME belgi 84 47.4
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME belgi 85 47.4
+Time: 00:47.41 (Saving: 00:00.10)
+
+FRAME belgi 86 47.4
+Time: 00:47.12 (Saving: 00:00.10)
+
+FRAME belgi 87 47.1
+Time: 00:47.07 (Saving: 00:00.10)
+
+FRAME belgi 88 47.1
+Time: 00:47.37 (Saving: 00:00.10)
+
+FRAME belgi 89 47.4
+Time: 00:47.55 (Saving: 00:00.10)
+
+FRAME belgi 90 47.6
+Time: 00:47.60 (Saving: 00:00.10)
+
+FRAME belgi 91 47.6
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME belgi 92 47.4
+Time: 00:47.22 (Saving: 00:00.10)
+
+FRAME belgi 93 47.2
+Time: 00:47.48 (Saving: 00:00.10)
+
+FRAME belgi 94 47.5
+Time: 00:47.47 (Saving: 00:00.10)
+
+FRAME belgi 95 47.5
+Time: 00:47.43 (Saving: 00:00.10)
+
+FRAME belgi 96 47.4
+Time: 00:47.22 (Saving: 00:00.10)
+
+FRAME belgi 97 47.2
+Time: 00:47.04 (Saving: 00:00.10)
+
+FRAME belgi 98 47.0
+Time: 00:47.43 (Saving: 00:00.11)
+
+FRAME belgi 99 47.4
+Time: 00:47.36 (Saving: 00:00.10)
+
+FRAME belgi 100 47.4
+Time: 00:47.52 (Saving: 00:00.10)
+
+FRAME belgi 101 47.5
+Time: 00:47.33 (Saving: 00:00.11)
+
+FRAME belgi 102 47.3
+Time: 00:47.62 (Saving: 00:00.10)
+
+FRAME belgi 103 47.6
+Time: 00:47.50 (Saving: 00:00.10)
+
+FRAME belgi 104 47.5
+Time: 00:47.49 (Saving: 00:00.10)
+
+FRAME belgi 105 47.5
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME belgi 106 47.3
+Time: 00:47.30 (Saving: 00:00.10)
+
+FRAME belgi 107 47.3
+Time: 00:47.62 (Saving: 00:00.10)
+
+FRAME belgi 108 47.6
+Time: 00:47.65 (Saving: 00:00.10)
+
+FRAME belgi 109 47.7
+Time: 00:47.68 (Saving: 00:00.10)
+
+FRAME belgi 110 47.7
+Time: 00:47.51 (Saving: 00:00.10)
+
+FRAME belgi 111 47.5
+Time: 00:47.50 (Saving: 00:00.10)
+
+FRAME belgi 112 47.5
+Time: 00:47.88 (Saving: 00:00.10)
+
+FRAME belgi 113 47.9
+Time: 00:47.83 (Saving: 00:00.10)
+
+FRAME belgi 114 47.8
+Time: 00:47.74 (Saving: 00:00.10)
+
+FRAME belgi 115 47.8
+Time: 00:47.39 (Saving: 00:00.10)
+
+FRAME belgi 116 47.4
+Time: 00:47.34 (Saving: 00:00.10)
+
+FRAME belgi 117 47.3
+Time: 00:47.50 (Saving: 00:00.10)
+
+FRAME belgi 118 47.5
+Time: 00:47.35 (Saving: 00:00.10)
+
+FRAME belgi 119 47.4
+Time: 00:47.29 (Saving: 00:00.10)
+
+FRAME belgi 120 47.3
+Time: 00:47.19 (Saving: 00:00.10)
+
+FRAME belgi 121 47.2
+Time: 00:47.14 (Saving: 00:00.10)
+
+FRAME belgi 122 47.1
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME belgi 123 47.4
+Time: 00:47.43 (Saving: 00:00.10)
+
+FRAME belgi 124 47.4
+Time: 00:47.34 (Saving: 00:00.10)
+
+FRAME belgi 125 47.4
+Time: 00:47.02 (Saving: 00:00.10)
+
+FRAME belgi 126 47.0
+Time: 00:47.42 (Saving: 00:00.10)
+
+FRAME belgi 127 47.4
+Time: 00:47.37 (Saving: 00:00.10)
+
+FRAME belgi 128 47.4
+Time: 00:47.38 (Saving: 00:00.10)
+
+FRAME belgi 129 47.4
+Time: 00:47.23 (Saving: 00:00.10)
+
+FRAME belgi 130 47.2
+Time: 00:47.01 (Saving: 00:00.10)
+
+FRAME belgi 131 47.0
+Time: 00:47.41 (Saving: 00:00.10)
+
+FRAME belgi 132 47.4
+Time: 00:47.54 (Saving: 00:00.10)
+
+FRAME belgi 133 47.6
+Time: 00:47.55 (Saving: 00:00.11)
+
+FRAME belgi 134 47.6

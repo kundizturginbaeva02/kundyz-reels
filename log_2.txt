@@ -1,0 +1,405 @@
+Time: 00:23.51 (Saving: 00:00.15)
+
+FRAME ekran 0 23.5
+Time: 00:23.47 (Saving: 00:00.08)
+
+FRAME ekran 1 23.5
+Time: 00:23.34 (Saving: 00:00.07)
+
+FRAME ekran 2 23.4
+Time: 00:23.71 (Saving: 00:00.08)
+
+FRAME ekran 3 23.7
+Time: 00:24.17 (Saving: 00:00.08)
+
+FRAME ekran 4 24.2
+Time: 00:24.31 (Saving: 00:00.07)
+
+FRAME ekran 5 24.3
+Time: 00:24.66 (Saving: 00:00.08)
+
+FRAME ekran 6 24.7
+Time: 00:25.70 (Saving: 00:00.08)
+
+FRAME ekran 7 25.7
+Time: 00:25.52 (Saving: 00:00.08)
+
+FRAME ekran 8 25.6
+Time: 00:25.73 (Saving: 00:00.08)
+
+FRAME ekran 9 25.8
+Time: 00:25.48 (Saving: 00:00.08)
+
+FRAME ekran 10 25.5
+Time: 00:25.31 (Saving: 00:00.08)
+
+FRAME ekran 11 25.3
+Time: 00:25.36 (Saving: 00:00.08)
+
+FRAME ekran 12 25.4
+Time: 00:25.46 (Saving: 00:00.08)
+
+FRAME ekran 13 25.5
+Time: 00:25.34 (Saving: 00:00.08)
+
+FRAME ekran 14 25.4
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME ekran 15 25.3
+Time: 00:25.36 (Saving: 00:00.08)
+
+FRAME ekran 16 25.4
+Time: 00:25.41 (Saving: 00:00.08)
+
+FRAME ekran 17 25.4
+Time: 00:25.34 (Saving: 00:00.08)
+
+FRAME ekran 18 25.4
+Time: 00:25.27 (Saving: 00:00.08)
+
+FRAME ekran 19 25.3
+Time: 00:25.24 (Saving: 00:00.08)
+
+FRAME ekran 20 25.3
+Time: 00:25.40 (Saving: 00:00.08)
+
+FRAME ekran 21 25.4
+Time: 00:25.46 (Saving: 00:00.08)
+
+FRAME ekran 22 25.5
+Time: 00:25.41 (Saving: 00:00.08)
+
+FRAME ekran 23 25.4
+Time: 00:25.23 (Saving: 00:00.08)
+
+FRAME ekran 24 25.3
+Time: 00:25.12 (Saving: 00:00.08)
+
+FRAME ekran 25 25.2
+Time: 00:25.25 (Saving: 00:00.08)
+
+FRAME ekran 26 25.3
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME ekran 27 25.2
+Time: 00:25.05 (Saving: 00:00.08)
+
+FRAME ekran 28 25.1
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME ekran 29 25.2
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME ekran 30 25.2
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME ekran 31 25.2
+Time: 00:25.21 (Saving: 00:00.08)
+
+FRAME ekran 32 25.2
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME ekran 33 25.2
+Time: 00:25.16 (Saving: 00:00.08)
+
+FRAME ekran 34 25.2
+Time: 00:25.17 (Saving: 00:00.08)
+
+FRAME ekran 35 25.2
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME ekran 36 25.2
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME ekran 37 25.2
+Time: 00:25.21 (Saving: 00:00.08)
+
+FRAME ekran 38 25.2
+Time: 00:25.10 (Saving: 00:00.08)
+
+FRAME ekran 39 25.1
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME ekran 40 25.3
+Time: 00:25.21 (Saving: 00:00.08)
+
+FRAME ekran 41 25.2
+Time: 00:25.27 (Saving: 00:00.08)
+
+FRAME ekran 42 25.3
+Time: 00:25.33 (Saving: 00:00.08)
+
+FRAME ekran 43 25.4
+Time: 00:25.31 (Saving: 00:00.08)
+
+FRAME ekran 44 25.3
+Time: 00:25.40 (Saving: 00:00.08)
+
+FRAME ekran 45 25.4
+Time: 00:25.30 (Saving: 00:00.08)
+
+FRAME ekran 46 25.3
+Time: 00:25.28 (Saving: 00:00.08)
+
+FRAME ekran 47 25.3
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 48 25.5
+Time: 00:25.26 (Saving: 00:00.08)
+
+FRAME ekran 49 25.3
+Time: 00:25.27 (Saving: 00:00.08)
+
+FRAME ekran 50 25.3
+Time: 00:25.24 (Saving: 00:00.08)
+
+FRAME ekran 51 25.3
+Time: 00:25.37 (Saving: 00:00.08)
+
+FRAME ekran 52 25.4
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 53 25.5
+Time: 00:25.39 (Saving: 00:00.08)
+
+FRAME ekran 54 25.4
+Time: 00:25.46 (Saving: 00:00.08)
+
+FRAME ekran 55 25.5
+Time: 00:25.39 (Saving: 00:00.08)
+
+FRAME ekran 56 25.4
+Time: 00:25.58 (Saving: 00:00.08)
+
+FRAME ekran 57 25.6
+Time: 00:25.65 (Saving: 00:00.08)
+
+FRAME ekran 58 25.7
+Time: 00:25.83 (Saving: 00:00.08)
+
+FRAME ekran 59 25.9
+Time: 00:25.88 (Saving: 00:00.08)
+
+FRAME ekran 60 25.9
+Time: 00:25.75 (Saving: 00:00.08)
+
+FRAME ekran 61 25.8
+Time: 00:25.75 (Saving: 00:00.08)
+
+FRAME ekran 62 25.8
+Time: 00:25.87 (Saving: 00:00.08)
+
+FRAME ekran 63 25.9
+Time: 00:25.76 (Saving: 00:00.08)
+
+FRAME ekran 64 25.8
+Time: 00:25.70 (Saving: 00:00.08)
+
+FRAME ekran 65 25.7
+Time: 00:25.57 (Saving: 00:00.08)
+
+FRAME ekran 66 25.6
+Time: 00:25.58 (Saving: 00:00.08)
+
+FRAME ekran 67 25.6
+Time: 00:25.66 (Saving: 00:00.08)
+
+FRAME ekran 68 25.7
+Time: 00:25.72 (Saving: 00:00.08)
+
+FRAME ekran 69 25.7
+Time: 00:25.71 (Saving: 00:00.08)
+
+FRAME ekran 70 25.7
+Time: 00:25.54 (Saving: 00:00.08)
+
+FRAME ekran 71 25.6
+Time: 00:25.47 (Saving: 00:00.08)
+
+FRAME ekran 72 25.5
+Time: 00:25.49 (Saving: 00:00.08)
+
+FRAME ekran 73 25.5
+Time: 00:25.52 (Saving: 00:00.08)
+
+FRAME ekran 74 25.5
+Time: 00:25.47 (Saving: 00:00.08)
+
+FRAME ekran 75 25.5
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 76 25.5
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 77 25.5
+Time: 00:25.40 (Saving: 00:00.08)
+
+FRAME ekran 78 25.4
+Time: 00:25.53 (Saving: 00:00.08)
+
+FRAME ekran 79 25.6
+Time: 00:25.61 (Saving: 00:00.08)
+
+FRAME ekran 80 25.6
+Time: 00:25.55 (Saving: 00:00.08)
+
+FRAME ekran 81 25.6
+Time: 00:25.62 (Saving: 00:00.08)
+
+FRAME ekran 82 25.6
+Time: 00:25.57 (Saving: 00:00.08)
+
+FRAME ekran 83 25.6
+Time: 00:25.60 (Saving: 00:00.08)
+
+FRAME ekran 84 25.6
+Time: 00:25.51 (Saving: 00:00.08)
+
+FRAME ekran 85 25.5
+Time: 00:25.26 (Saving: 00:00.08)
+
+FRAME ekran 86 25.3
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME ekran 87 25.3
+Time: 00:25.25 (Saving: 00:00.08)
+
+FRAME ekran 88 25.3
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME ekran 89 25.2
+Time: 00:25.11 (Saving: 00:00.08)
+
+FRAME ekran 90 25.1
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME ekran 91 25.1
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME ekran 92 25.1
+Time: 00:25.08 (Saving: 00:00.08)
+
+FRAME ekran 93 25.1
+Time: 00:25.07 (Saving: 00:00.08)
+
+FRAME ekran 94 25.1
+Time: 00:25.07 (Saving: 00:00.08)
+
+FRAME ekran 95 25.1
+Time: 00:25.07 (Saving: 00:00.08)
+
+FRAME ekran 96 25.1
+Time: 00:25.11 (Saving: 00:00.08)
+
+FRAME ekran 97 25.1
+Time: 00:25.12 (Saving: 00:00.08)
+
+FRAME ekran 98 25.1
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME ekran 99 25.2
+Time: 00:25.17 (Saving: 00:00.08)
+
+FRAME ekran 100 25.2
+Time: 00:25.16 (Saving: 00:00.08)
+
+FRAME ekran 101 25.2
+Time: 00:25.28 (Saving: 00:00.08)
+
+FRAME ekran 102 25.3
+Time: 00:25.39 (Saving: 00:00.08)
+
+FRAME ekran 103 25.4
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME ekran 104 25.3
+Time: 00:25.25 (Saving: 00:00.08)
+
+FRAME ekran 105 25.3
+Time: 00:25.20 (Saving: 00:00.08)
+
+FRAME ekran 106 25.2
+Time: 00:25.18 (Saving: 00:00.08)
+
+FRAME ekran 107 25.2
+Time: 00:25.19 (Saving: 00:00.08)
+
+FRAME ekran 108 25.2
+Time: 00:25.25 (Saving: 00:00.08)
+
+FRAME ekran 109 25.3
+Time: 00:25.37 (Saving: 00:00.08)
+
+FRAME ekran 110 25.4
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME ekran 111 25.3
+Time: 00:25.45 (Saving: 00:00.08)
+
+FRAME ekran 112 25.5
+Time: 00:25.42 (Saving: 00:00.08)
+
+FRAME ekran 113 25.4
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME ekran 114 25.3
+Time: 00:25.36 (Saving: 00:00.08)
+
+FRAME ekran 115 25.4
+Time: 00:25.32 (Saving: 00:00.08)
+
+FRAME ekran 116 25.4
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 117 25.5
+Time: 00:25.44 (Saving: 00:00.08)
+
+FRAME ekran 118 25.5
+Time: 00:25.59 (Saving: 00:00.08)
+
+FRAME ekran 119 25.6
+Time: 00:25.39 (Saving: 00:00.08)
+
+FRAME ekran 120 25.4
+Time: 00:25.30 (Saving: 00:00.08)
+
+FRAME ekran 121 25.3
+Time: 00:25.17 (Saving: 00:00.08)
+
+FRAME ekran 122 25.2
+Time: 00:25.13 (Saving: 00:00.08)
+
+FRAME ekran 123 25.2
+Time: 00:25.15 (Saving: 00:00.08)
+
+FRAME ekran 124 25.2
+Time: 00:25.29 (Saving: 00:00.08)
+
+FRAME ekran 125 25.3
+Time: 00:25.33 (Saving: 00:00.08)
+
+FRAME ekran 126 25.4
+Time: 00:25.31 (Saving: 00:00.08)
+
+FRAME ekran 127 25.3
+Time: 00:25.22 (Saving: 00:00.08)
+
+FRAME ekran 128 25.3
+Time: 00:25.28 (Saving: 00:00.08)
+
+FRAME ekran 129 25.3
+Time: 00:25.33 (Saving: 00:00.08)
+
+FRAME ekran 130 25.4
+Time: 00:25.52 (Saving: 00:00.08)
+
+FRAME ekran 131 25.6
+Time: 00:25.66 (Saving: 00:00.08)
+
+FRAME ekran 132 25.7
+Time: 00:25.72 (Saving: 00:00.08)
+
+FRAME ekran 133 25.7
+Time: 00:25.67 (Saving: 00:00.08)
+
+FRAME ekran 134 25.7
