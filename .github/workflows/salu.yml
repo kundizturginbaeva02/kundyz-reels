@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include: [{"k": "telefon bult aqsha qulyp"}, {"k": "telefon_tolyq silteme belgi megafon"}, {"k": "ekran kadrlar suraq ideya"}, {"k": "montazh habar jurek zymyran"}, {"k": "kamera dybys saat klient"}, {"k": "papka juldyz syilyq sebet"}, {"k": "koshiru osu nysana noutbuk"}]
+        include: [{"k": "jurek"}, {"k": "klient"}, {"k": "suraq"}, {"k": "sebet"}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

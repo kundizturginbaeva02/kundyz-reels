@@ -1,3 +1,4 @@
+import numpy as np
 import bpy, math, sys, random
 from mathutils import Vector, Euler
 # sala.py OUTDIR ENI SAMPLES KORINIS [t1 t2 ...]
@@ -254,12 +255,20 @@ def check():
     e=empty(); cyl(1.0,.3,CRE,(0,0,0),e,bev=.1); arc(.98,0,360,.05,GOLD,e,(0,-.12,0))
     poly([(-.55,.02),(-.36,.2),(-.12,-.05),(.38,.47),(.56,.28),(-.12,-.42)],.2,.05,BURM,(0,-.22,0),e,rad=.05); return e
 def question():
-    e=empty(); arc(.52,-75,180,.17,BURM,e,(0,0,.62));
-    cyl(.17,.42,BURM,(.13,0,-.08),e,axis='z',bev=.06); sphere(.2,GOLD,(.13,0,-.68),e); sphere(.17,BURM,(-.52,0,.62),e); return e
+    e=empty(); arc(.52,-90,180,.17,BURM,e,(0,0,.62)); sphere(.17,BURM,(0,0,.1),e)
+    cyl(.17,.34,BURM,(0,0,-.06),e,axis='z',bev=.05); sphere(.2,GOLD,(0,0,-.62),e); sphere(.17,BURM,(-.52,0,.62),e); return e
+def outline(pts,n,sig,sy,bv,m,loc,par):
+    """тұйық сызықты тегістеп, көлемге айналдырады (үшкір ұшы болмайды)"""
+    p=np.array(pts); d=np.r_[0,np.cumsum(np.hypot(*(np.roll(p,-1,0)-p).T))]; u=np.linspace(0,d[-1],n,endpoint=False)
+    q=np.c_[np.interp(u,d,np.r_[p[:,0],p[0,0]]),np.interp(u,d,np.r_[p[:,1],p[0,1]])]
+    k=np.arange(-4*sig,4*sig+1); w=np.exp(-k*k/(2*sig*sig)); w/=w.sum(); q=sum(a*np.roll(q,int(b),0) for a,b in zip(w,k))
+    cu=bpy.data.curves.new('o','CURVE'); cu.dimensions='2D'; cu.fill_mode='BOTH'; s=cu.splines.new('POLY'); s.points.add(n-1)
+    for a,b in zip(s.points,q): a.co=(b[0],b[1],0,1)
+    s.use_cyclic_u=True; return curve(cu,sy,bv,m,loc,par,(0,0,0))
 def heart():
     e=empty(); pts=[]
-    for k in range(40): a=k*2*math.pi/40; pts.append((.062*16*math.sin(a)**3,.062*(13*math.cos(a)-5*math.cos(2*a)-2*math.cos(3*a)-math.cos(4*a))))
-    poly(pts,.5,.2,BURM,(0,0,0),e,rad=.02); sphere(.09,WHT,(-.5,-.28,.38),e,(1.5,.4,1)); return e
+    for k in range(400): a=k*2*math.pi/400; pts.append((.055*16*math.sin(a)**3,.055*(13*math.cos(a)-5*math.cos(2*a)-2*math.cos(3*a)-math.cos(4*a))))
+    outline(pts,110,2,.5,.12,BURM,(0,0,0),e); sphere(.09,WHT,(-.48,-.3,.36),e,(1.5,.4,1)); return e
 def clock():
     e=empty(); cyl(1.0,.34,BURM,(0,0,0),e,bev=.1); cyl(.84,.1,CRE,(0,-.16,0),e,bev=.02)
     for k in range(12): a=k*math.pi/6; rbox(.05,.03,.14 if k%3 else .2,.015,BURC,(.7*math.sin(a),-.22,.7*math.cos(a)),e,(0,a,0))
@@ -296,7 +305,8 @@ def rocket():
     for q in(-1,1): poly([(q*.35,-.15),(q*.95,-.85),(q*.95,-1.15),(q*.3,-.8)][::q],.16,.05,BURM,(0,0,0),e,rad=.08)
     cyl(.3,.24,GOLD,(0,0,-.95),e,axis='z',bev=.06); return e
 def person(m,m2=None):
-    e=empty(); sphere(.36,CRE,(0,0,.62),e); sphere(.62,m,(0,0,-.32),e,(1,.75,.95)); rbox(1.3,1.1,.5,.2,m,(0,0,-.72),e) if 0 else None; return e
+    e=empty(); sphere(.4,CRE,(0,0,.6),e); a=[(.78*math.cos(k*math.pi/40),1.05*math.sin(k*math.pi/40)) for k in range(41)]
+    outline(a,110,2,.7,.14,m,(0,0,-.95),e); return e
 def bag():
     e=empty(); poly([(-.72,.55),(.72,.55),(.88,-.85),(-.88,-.85)],.62,.1,BURM,(0,0,0),e,rad=.12); arc(.34,0,180,.055,GOLD,e,(0,-.36,.45)); poly([(.16*math.cos(k*math.pi/4)*(1.9 if k%2==0 else .75),.16*math.sin(k*math.pi/4)*(1.9 if k%2==0 else .75)) for k in range(8)],.06,.02,GOLD,(0,-.36,-.2),e,rad=.02); return e
 def laptop():
