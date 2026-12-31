@@ -9,6 +9,7 @@
 |---|---|
 | Видеоны монтажда, про монтаж, ерекше монтаж, рецепт, Клод стилі | `reels.py`, «А» бөлімі |
 | Мәтіннен видео, 3D видео | `reels.py`, «Ә» мен «Б» бөлімі |
+| Премиум 3D, «студия стилі», қызғылт телефон | `reels.py`, «В» бөлімі |
 | minimal, kinetic, glass стилі | `montazh-pro` скилі |
 | **Сторис, баннер, постер, пост суреті** | `storis-banner` скилі |
 | Мысық Мырза | `matin-video` скилі |
@@ -176,6 +177,44 @@
 - Обложка: `"oblozhka":{"matin":"…","zat":"suraq","fon":"qara"}`.
 - Нәтижені, санды 3D жазуға да ойдан қоспа.
 
+## В. «Студия» стилі (премиум 3D)
+Жылы сұр бөлмеде жылтыр 3D заттар: қызғылт телефон, бұлт, тиын, зымыран. Сахналары алдын ала салынған, сондықтан «Б» бөліміндегі 3D-ден тез дайындалады. «Премиум 3D», «студия стилі», «қызғылт телефон» десе осыны ал, жай «3D» десе, екеуінің айырмасын бір сөйлеммен айтып, таңдат.
+
+«Ә» бөлімінің ретімен жүр, `"tema":"studio"`. Үлгі: `mysal/studio.json`, мәтінін пайдаланушынікіне ауыстыр.
+```json
+{"turi":"matin","tema":"studio","muzyka":"studio",
+ "sahnalar":[{"korinis":"telefon","matin":"Рилс жасау оңай","ekpin_soz":["оңай"],"oqu":"Дауыс оқитын сөйлем","uzaqtygy":3},
+             {"korinis":"ekran","ekran":"skrin.jpg","matin":"Менің парақшам","oqu":"…","uzaqtygy":3}],
+ "oblozhka":{"matin":"…","korinis":"zymyran"}}
+```
+- `matin`: 1–4 сөз, үстінде шығады, міндетті емес. `oqu` төменде субтитр болып, айтылған сөзі алтын түспен жанады.
+- `korinis` сөздің мағынасына сай болсын, қатар екі рет қайталама:
+
+| Мағынасы | korinis |
+|---|---|
+| телефон, қосымша | telefon (таза), telefon_tolyq (айналасында заттар) |
+| өз скриншотын көрсету | ekran: `"ekran"` өрісіне тік сурет, пайдаланушыдан сұра. Берілмесе, дайын экран тұрады |
+| видео, монтаж, түсіру | montazh, kamera, kadrlar |
+| дыбыс, озвучка, подкаст | dybys |
+| файл, шаблон, көшіру | papka, koshiru |
+| жүктеу, сақтау, сілтеме | bult, silteme |
+| хат, директ, пікір | habar |
+| ИИ, сиқыр, жаңалық | juldyz |
+| өсу, нәтиже | osu |
+| ақша, баға, сату | aqsha, sebet |
+| мақсат, таргет, аудитория | nysana, klient |
+| жарнама, хабарландыру | megafon |
+| лайк, блог | jurek |
+| дайын, дұрыс / сұрақ, мәселе | belgi / suraq |
+| уақыт / бонус / құпия, қолжетімді | saat / syilyq / qulyp |
+| идея / старт, жылдам / компьютер, сайт | ideya / zymyran / noutbuk |
+
+- `batyrma` қойсаң, `ekran` сахнасына қойма: жазуға мініп кетеді.
+- `"muzyka":"studio"`: дайын жеңіл бит, есептеп жасалған, жарнамада да қолдануға болады. Кез келген стильге жарайды.
+- Дауыс бір файл болса (өз дауысы не ElevenLabs): `matin.txt`-ке барлық `oqu`-ды ретімен жаз, `python3 reels.py sozder dauys.mp3 --matin matin.txt --out dauys.json`, жоспарға `"dauys_fail":"dauys.mp3","sozder_fail":"dauys.json"`. Сахна ұзақтығы мен субтитр дауысқа өзі дәлденеді.
+- Басқа стильдің сахнасын араластыруға болады: сахнаға `"tema":"kollazh"` жаз.
+- **Түсірілген видеоға вставка:** жоспарға `"studio":[{"s":4,"e":6.5,"korinis":"aqsha","matin":"Бюджет"}]`. Сол сәтте кадрды 3D сахна жабады, дауыс пен субтитр жалғаса береді. 2–3 секунд, 15 секундқа 1–3 рет.
+
 ## Жоспар өрістері
 Видео:
 ```json
@@ -218,4 +257,4 @@
 - Пайдаланушы «әрқашан солай болсын» десе, түс пен субтитрді `stil.json`-ға, қалғанын `talgamym.md`-ге бір жолмен жаз да, коммитте.
 - Музыканы тек пайдаланушы берген файлдан ал, жарнамаға коммерциялық құқығы керегін ескерт.
 - Файлды тікелей жібере алмасаң, `Дайын/` ішіндегісін коммиттеп push жаса да, GitHub сілтемесін бер. Жүктеп алу жолын айт: «Download raw file» → iPhone-да «Файлдар» → «Бөлісу» → «Видеоны сақтау», Android-та «Жүктеулер». Репозиторий **Public** болса, видеоны жүктемес бұрын ескерт.
-- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py retsept.md setup.sh CLAUDE.md README.md tapsyrmalar.md ush_d ush_d.zip skilder.zip mysal .claude/skills/montazh-kz .claude/skills/montazh-pro .claude/skills/matin-video .claude/skills/storis-banner && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.
+- «Шаблонды жаңарт» десе: `git fetch https://github.com/kundizturginbaeva02/kundyz-reels main && git checkout FETCH_HEAD -- reels.py effekt.py studio.py studio retsept.md setup.sh CLAUDE.md README.md tapsyrmalar.md ush_d ush_d.zip skilder.zip mysal .claude/skills/montazh-kz .claude/skills/montazh-pro .claude/skills/matin-video .claude/skills/storis-banner && python3 reels.py tekseru`, сосын коммиттеп push жаса. `stil.json`, `talgamym.md` пен видеоларға тиме.

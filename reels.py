@@ -32,6 +32,7 @@ import wave
 import zipfile
 
 import effekt
+import studio
 
 BASE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(BASE, "Бастапқы")
@@ -48,7 +49,7 @@ SEG_URL = ("https://storage.googleapis.com/mediapipe-models/image_segmenter/self
            "float32/latest/selfie_multiclass_256x256.tflite")
 SKILDER = ("agent-browser", "find-skills", "remotion-best-practices", "elevenlabs-ozvuchka")
 REMOTION = "https://github.com/remotion-dev/skills"
-THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d")
+THEMES = ("qoyu", "taza", "ekpin", "kollazh", "tech", "altyn", "mult", "3d", "studio")
 D3 = os.path.join(BASE, "ush_d")
 D3_ZAT = ("noutbuk", "telefon", "eki_telefon", "habar", "video", "pikir", "batyrma", "baspaldaq", "qaishy",
           "kofe", "papka", "silteme", "nysana", "osu", "aqsha", "dayin", "suraq",
@@ -626,9 +627,12 @@ def audio_graph(plan, st, dur, base_label, inputs, tmp):
         parts.append("anullsrc=r=48000:cl=stereo,atrim=0:%.3f[voice]" % dur)
     voice = "voice"
     if plan.get("muzyka"):
-        inputs += ["-stream_loop", "-1", "-i", find(plan, plan["muzyka"])]
+        own = plan["muzyka"] == "studio"
+        if own:
+            studio.muzyka(os.path.join(tmp, "muz.wav"), dur)
+        inputs += ["-stream_loop", "-1", "-i", os.path.join(tmp, "muz.wav") if own else find(plan, plan["muzyka"])]
         i = inputs.count("-i") - 1
-        vol = float(plan.get("muzyka_dauysy", 0.16))
+        vol = float(plan.get("muzyka_dauysy", 0.45 if own else 0.16))
         parts.append("[voice]asplit[voice2][key]")
         parts.append("[%d:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:%.3f,volume=%.2f,"
                      "afade=t=out:st=%.2f:d=1[mus]" % (i, dur, vol, max(0, dur - 1)))
@@ -642,7 +646,7 @@ def audio_graph(plan, st, dur, base_label, inputs, tmp):
             marks += [("swish", sc["_s"]) for sc in plan["sahnalar"][1:] if sc.get("tema", plan.get("tema")) == "3d"]
             marks += [("swish", sc["_s"] + 0.15) for sc in plan["sahnalar"] if bezeu().bar(sc)]
             marks += [("ding", sc["_s"] + 0.35) for sc in plan["sahnalar"] if sc.get("batyrma")]
-        marks += effekt.belgiler(plan)
+        marks += effekt.belgiler(plan) + studio.belgiler(plan)
         c = plan.get("shaqyru") or {}
         if c.get("matin") or c.get("batyrma"):
             marks.append(("ding", max(0, dur - c.get("uzaqtygy", 3))))
@@ -727,6 +731,7 @@ def theme_look(theme, st):
         "altyn": ("#14100B", "#FBF3E0", GOLD),
         "mult": ("#FFE3B8", "#3A2418", "#D2501F"),
         "3d": (st["qoyu"], "#FFFFFF", acc),
+        "studio": ("#B9AFA6", "#FFF8EF", acc),
     }[theme]
 
 
@@ -1015,7 +1020,7 @@ def render_3d(jobs, preview):
 
 
 def build(plan, out, preview=False, max_mb=None):
-    st = load_style(plan)
+    st = studio.stil(plan, load_style(plan))
     tmp = tempfile.mkdtemp(prefix="reels_")
     try:
         inputs, vparts = [], []
@@ -1023,6 +1028,7 @@ def build(plan, out, preview=False, max_mb=None):
             scenes = plan.get("sahnalar") or die("sahnalar бос")
             events, t = [], 0.0
             theme = plan.get("tema", "qoyu")
+            studio.uaqyt(plan)
             for sc in scenes:
                 sc["_s"], sc["_e"] = t, t + float(sc.get("uzaqtygy", 3))
                 t = sc["_e"]
@@ -1033,9 +1039,13 @@ def build(plan, out, preview=False, max_mb=None):
                 th = sc.get("tema", theme)
                 n = max(1, int(round(sc["_e"] * FPS)) - int(round(sc["_s"] * FPS)))
                 if sc.get("batyrma"):
-                    events += bezeu().batyrma(sys.modules[__name__], sc["batyrma"], sc["_s"], sc["_e"], st, th)
-                if plan.get("subtitr", th == "3d"):
-                    events += oqu_events(sc, st)
+                    events += bezeu().batyrma(sys.modules[__name__], sc["batyrma"], sc["_s"], sc["_e"], st, th,
+                                              **({"y": 0.635} if th == "studio" else {}))
+                if th == "studio":
+                    clips[i] = studio.clip(plan, sc, i, n, preview)
+                    events += studio.taqyryp(sc, st)
+                if plan.get("subtitr", th in ("3d", "studio") or theme == "studio"):
+                    events += studio.sozder(plan, sc, st) if theme == "studio" else oqu_events(sc, st)
                 if i in clips and not preview:
                     inputs += ["-i", clips[i]]
                     vparts.append("[%d:v]fps=%d,setsar=1,format=yuv420p,setpts=PTS-STARTPTS[s%d]" % (i, FPS, i))
@@ -1101,8 +1111,19 @@ def build(plan, out, preview=False, max_mb=None):
                 vparts.append("[1:v]setpts=PTS-STARTPTS[base]")
             else:
                 vparts.append(chain + ",format=yuv420p[base]")
+            for x in plan.get("studio", []):
+                s, e = float(x["s"]), min(float(x["e"]), dur)
+                c = studio.clip(plan, x, 0, max(2, int(round((e - s) * FPS))), preview, True)
+                inputs += (["-loop", "1", "-framerate", str(FPS), "-t", "%.3f" % (e - s)] if preview else []) + ["-i", c]
+                j, last = inputs.count("-i") - 1, vparts.pop()
+                vparts += [last[:-len("[base]")] + "[ast%d]" % j,
+                           "[%d:v]fps=%d,setsar=1,scale=%d:%d:out_color_matrix=bt709:out_range=tv,format=yuva420p,fade=t=in:st=0:d=0.15:alpha=1,"
+                           "fade=t=out:st=%.3f:d=0.15:alpha=1,setpts=PTS-STARTPTS+%.3f/TB[ust%d]" % (j, FPS, W, H, max(0, e - s - 0.15), s, j),
+                           "[ast%d][ust%d]overlay=eof_action=pass:format=yuv420,format=yuv420p[base]" % (j, j)]
             alabel = "0:a" if info["audio"] else None
             events = subtitle_events({**plan, "sozder": effekt.klod().jasyr(plan, plan.get("sozder", []))}, st)
+            for x in plan.get("studio", []):
+                events += studio.taqyryp({**x, "_s": float(x["s"]), "_e": min(float(x["e"]), dur)}, st)
         events += overlay_events(plan, st, dur)
         ass = os.path.join(tmp, "t.ass")
         with open(ass, "w", encoding="utf-8") as f:
@@ -1186,7 +1207,7 @@ def cmd_render(a):
 
 # Бетті іздегенде бұл қабаттар салынбайды
 KADR_JOQ = ("sozder", "jazu", "art", "zat3d", "shaqyru", "effekt", "muzyka",
-            "fon", "dogha", "karusel", "tereze", "iri")
+            "fon", "dogha", "karusel", "tereze", "iri", "studio")
 
 
 def cmd_kadr(a):
@@ -1200,7 +1221,7 @@ def cmd_kadr(a):
         if plan.get("turi") == "matin":
             # келесі сахна эффектпен ауысса, кадр ауысу басталғанға дейін алынады, әйтпесе жазу оқылмайды
             sc = plan["sahnalar"]
-            times = [max((x["_s"] + x["_e"]) / 2, x["_e"] - (0.6 if y.get("otu") else 0.15))
+            times = [max((x["_s"] + x["_e"]) / 2, x["_e"] - (0.6 if y.get("otu") else 0.45 if x.get("tema", plan.get("tema")) == "studio" else 0.15))
                      for x, y in zip(sc, sc[1:] + [{}])]
         else:
             times = [(i + 0.5) * dur / 8 for i in range(6)]
@@ -1213,9 +1234,9 @@ def cmd_kadr(a):
                 **plan.get("stil", {}), "progress": False, "instagram": "", "dybys_effekt": False}}, clean, preview=True)
             warn = bezeu().tekser(sys.modules[__name__], clean, plan, st, dur)
             if warn:  # монтаж терезесі тұрғанда кадрда бет жоқ
-                warn = [w for w in warn if not any(x["s"] <= w[0] < x["e"] for x in plan.get("tereze", []))]
+                warn = [w for w in warn if not any(x["s"] <= w[0] < x["e"] for x in plan.get("tereze", []) + plan.get("studio", []))]
             times += [t for t, _ in warn or []] + effekt.klod().orta(plan)
-        times += [(x["s"] + x["e"]) / 2 for x in effekt.tizim(plan)]
+        times += [(x["s"] + x["e"]) / 2 for x in effekt.tizim(plan) + plan.get("studio", [])]
         times += [min(float(z.get("e", z["s"] + 2.5)), dur) - 0.4 for z in plan.get("zat3d", [])]
         times = sorted({round(min(max(0, t), dur - 0.1), 2) for t in times})[:24]
         times = [t for i, t in enumerate(times) if i == 0 or t - times[i - 1] > 0.25]
@@ -1377,7 +1398,7 @@ def cmd_ulgi(a):
 def cmd_oblozhka(a):
     from PIL import Image, ImageDraw, ImageFont
     plan = load_plan(a.jospar)
-    st = load_style(plan)
+    st = studio.stil(plan, load_style(plan))
     ob = plan.get("oblozhka") or {}
     text = ob.get("matin") or die("жоспарда oblozhka.matin бос")
     os.makedirs(OUT, exist_ok=True)
@@ -1395,7 +1416,14 @@ def cmd_oblozhka(a):
             img.save(out, quality=93)
         print("обложка: " + out)
         return
-    if plan.get("turi") == "matin":
+    top = plan.get("turi") == "matin" and plan.get("tema") == "studio"
+    if top:
+        img = Image.open(studio.clip(plan, {**plan["sahnalar"][0], **ob}, 0, 120, True)).convert("RGB")
+        shade = Image.new("L", (1, H))
+        for y in range(H):
+            shade.putpixel((0, y), int(215 * min(1, max(0, (y / H - 0.42) / 0.3))))
+        img.paste(Image.new("RGB", (W, H), rgb(st["qoyu"])), (0, 0), shade.resize((W, H)))
+    elif plan.get("turi") == "matin":
         background(plan.get("tema", "qoyu"), 0, st, out)
         img = Image.open(out).convert("RGB")
     else:
@@ -1419,7 +1447,7 @@ def cmd_oblozhka(a):
     framed = plan.get("turi") == "matin" and plan.get("tema") in ("kollazh", "mult", "altyn")
     size, lines = fit(text, 100 if framed else 120, W - (270 if framed else 150), 4)
     f = ImageFont.truetype(FONT, size)
-    y = int(H * 0.80 - len(lines) * size * 1.18) if plan.get("turi") != "matin" else \
+    y = int(H * 0.80 - len(lines) * size * 1.18) if plan.get("turi") != "matin" or top else \
         int(H * 0.45 - len(lines) * size * 0.59)
     fg, acc = "#FFFFFF", st["ekpin"]
     if plan.get("turi") == "matin":
@@ -1495,7 +1523,7 @@ def cmd_dauys(a):
     for i, sc in enumerate(plan["sahnalar"]):
         name = "%s_dauys%d.%s" % (plan["_name"], i + 1, "mp3" if el else "wav")
         path = os.path.join(plan["_dir"], name)
-        text = sc.get("oqu") or sc["matin"].replace("\n", " ")
+        text = sc.get("oqu") or sc.get("matin", "").replace("\n", " ")
         cmd = [sys.executable, "-m", "piper", "-m", model, "-f", path]
         if plan.get("dauys_nomiri") is not None:
             cmd += ["-s", str(plan["dauys_nomiri"])]
@@ -1585,7 +1613,7 @@ def main():
     a.fn(a)
 
 
-effekt.R = sys.modules[__name__]
+effekt.R = studio.R = sys.modules[__name__]
 
 if __name__ == "__main__":
     main()
