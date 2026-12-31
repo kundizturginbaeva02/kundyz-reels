@@ -5,7 +5,7 @@ mode=sys.argv[1]
 if mode=='still':
     g=[names[i::7] for i in range(7) if names[i::7]]; m=[{"k":" ".join(x)} for x in g]; cmd='for k in ${{ matrix.k }}; do python sala.py out 540 48 $k 0.6 3.0 || echo FAIL $k; done'
 else:
-    m=[{"k":x} for x in names]; cmd='python sala.py out 720 40 ${{ matrix.k }} && ffmpeg -v error -framerate 30 -i out/${{ matrix.k }}_%04d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset veryslow -crf 19 -g 15 -colorspace bt709 -color_primaries bt709 -color_trc bt709 out/${{ matrix.k }}.mp4 && rm out/*.png'
+    m=[{"k":x} for x in names]; cmd='python sala.py out 720 24 ${{ matrix.k }} && ffmpeg -v error -framerate 30 -i out/${{ matrix.k }}_%04d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -c:v libx264 -preset veryslow -crf 19 -g 15 -colorspace bt709 -color_primaries bt709 -color_trc bt709 out/${{ matrix.k }}.mp4 && rm out/*.png'
 open('.github/workflows/salu.yml','w').write(f'''name: salu
 on:
   push:
