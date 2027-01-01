@@ -34,7 +34,7 @@ const s1 = (): S => {
   const r = new T.Group(); r.add(floor('wood')); const cu = curtain(14, 7, 0x4a1018); cu.position.z = -4.2; r.add(cu);
   const L = spot(r, 0xffc069, 0, [0.5, 6.2, 2.6], [0, 0.7, 0], 0.27), rim = spot(r, 0xffa040, 0, [-2.5, 4, -3.4], [0, 1.1, 0], 0.4, false), F = pt(r, 0xffd9a8, 0, -1.2, 1.7, 3);
   pt(r, 0x4058a0, 2.2, 3, 2.5, 2); const c = cone(0xffb860, 1.5, 6.2, 0.5); c.position.set(0.2, 3.1, 0.6); c.rotation.set(-0.2, 0, 0.05); r.add(c);
-  const p = new Figure(POOR); r.add(p.root); const m = mic(1.24); m.position.set(-0.16, 0, 0.95); r.add(m); const d = dust(130, 0xffcf8a, 0.03, 0.55); r.add(d); const k = coin(0.06); r.add(k);
+  const p = new Figure(POOR); r.add(p.root); const m = mic(1.1); m.position.set(-0.3, 0, 0.8); r.add(m); const d = dust(130, 0xffcf8a, 0.03, 0.55); r.add(d); const k = coin(0.06); r.add(k);
   return {bg: 0x080608, fogD: 0.05, envI: 0.3, root: r, update: (t) => {
     const on = 0.1 + 0.9 * sm(0.05, 0.75, t); L.intensity = 130 * on; rim.intensity = 60 * on; F.intensity = 2.4 * on; (c.material as any).uniforms.o.value = 0.5 * on; (c.material as any).uniforms.t.value = t;
     const g = sm(0, 2.1, t), w = walk(t * 7.2, 0.46 * (1 - sm(1.5, 2.2, t))); p.pose({...w, head: [0.1 - 0.06 * g, 0.12 * Math.sin(t * 1.4), 0], blink: blink(t, 0.7), breath: Math.sin(t * 4)}).position.set(0.12, 0, -2.3 + 2.75 * g);
