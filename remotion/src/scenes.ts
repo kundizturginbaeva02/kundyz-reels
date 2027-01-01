@@ -83,7 +83,7 @@ const s4 = (): S => {
   return {bg: 0x100a05, fogD: 0.045, envI: 0.55, root: r, update: (t) => {
     (c.material as any).uniforms.t.value = t; p.pose({head: [0.16 - 0.05 * Math.sin(t * 1.5), 0.16 * Math.sin(t * 1.2), 0.04], smile: 0.8, turn: -0.12 + 0.1 * Math.sin(t), L: {x: 0.1, z: 0.28, e: -0.5, ez: 0.7}, R: {x: -0.55 - 0.45 * sm(0.2, 1, t), z: 0.5, e: -1.25 - 0.12 * Math.sin(t * 3), ez: -0.3}, blink: blink(t, 0.9), breath: Math.sin(t * 3)}).position.set(0, 0.36, 0);
     setInst(fall, (i, o) => { o.position.set(rr('fx' + i, -1.7, 1.7), wrap(rr('fy' + i, 0, 4) - t * rr('fv' + i, 2.2, 3.4), 0, 4), rr('fz' + i, -2, 2.6)); if (Math.abs(o.position.x) < 0.36 && o.position.z > -0.2) o.position.x += 0.75 * (i % 2 ? 1 : -1); o.rotation.set(t * rr('r1' + i, 4, 9) + i, t * rr('r2' + i, 3, 8), 0); });
-    big.forEach((k, i) => { const a = wrap(t * 1.0 + i * 0.41, 0, 2.05); k.position.set([-0.62, 0.66, -0.8, 0.85, -0.5][i] * (0.9 + a * 0.15), 2.5 - a * [0.95, 1.1, 0.75, 1.25, 0.9][i], 0.4 + a * 2.2); k.rotation.set(t * 4 + i, t * 5 + i * 2, 0); }); air(d, 'd', t);
+    big.forEach((k, i) => { const a = wrap(t * 1.0 + i * 0.41, 0, 2.05); k.position.set([-0.78, 0.82, -0.9, 0.95, -0.85][i] * (0.9 + a * 0.15), 2.5 - a * [0.95, 1.1, 0.75, 1.25, 0.9][i], 0.4 + a * 2.2); k.rotation.set(t * 4 + i, t * 5 + i * 2, 0); }); air(d, 'd', t);
     const cam = path([[0, 1.45, 0.3, 4.1, 0, 1.25, 0], [1, 0.25, 0.75, 4.4, 0, 1.62, 0], [2, -1.05, 1.75, 3.35, 0, 1.7, 0]], t); return {cam, focus: Math.hypot(cam[0], cam[2]), aper: 20};
   }};
 };

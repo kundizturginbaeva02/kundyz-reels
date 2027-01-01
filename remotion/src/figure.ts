@@ -36,7 +36,7 @@ export class Figure {
   root = new T.Group(); hips = new T.Group(); chest = new T.Group(); headG = new T.Group();
   arm: Record<'L' | 'R', {s: T.Group; e: T.Group; hand: T.Group; finger: T.Mesh}> = {} as any;
   leg: Record<'L' | 'R', {h: T.Group; k: T.Group}> = {} as any;
-  mouth!: T.Mesh; lids: T.Mesh[] = []; eyes: T.Object3D[] = [];
+  mouth!: T.Mesh; grin!: T.Mesh; lids: T.Mesh[] = []; eyes: T.Object3D[] = [];
   constructor(l: Look = {}) {
     const skin = mat(l.skin ?? 0xd99a6c, 0, 0.52), hair = mat(l.hair ?? 0x1a1310, 0, 0.62), top = mat(l.top ?? 0x8a8d93, 0, l.kind === 'suit' ? 0.5 : 0.82);
     const pants = mat(l.pants ?? 0x23262e, 0, 0.7), shoe = mat(l.shoe ?? 0x120e0c, 0.1, 0.28), white = mat(0xf6f3ec, 0, 0.6);
@@ -87,6 +87,7 @@ export class Figure {
       brow.rotation.z += s * ({sad: -0.34, proud: -0.1, calm: -0.06, angry: 0.36}[l.brow ?? 'calm']);
     }
     this.mouth = add(H, sph(0.04, 1, 0.5, 0.35), mat(0x5a1c18, 0, 0.5), 0, C - 0.105, 0.19); this.mouth.castShadow = false;
+    this.grin = add(H, new T.TorusGeometry(0.046, 0.0085, 10, 28, 2.3).rotateZ(Math.PI + (Math.PI - 2.3) / 2), mat(0x4a1512, 0, 0.5), 0, C - 0.08, l.beard ? 0.224 : 0.21); this.grin.rotation.x = 0.3; this.grin.castShadow = false;
     // шаш
     const hm = l.old ? mat(0xb9b4ad, 0, 0.6) : hair, st = l.style ?? 'short';
     const cap = (r: number, th: number, tilt: number, sy = 1.06) => add(H, new T.SphereGeometry(r, 40, 20, 0, Math.PI * 2, 0, th).scale(0.97, sy, 0.99), hm, 0, C + 0.004, -0.008, tilt);
@@ -105,7 +106,7 @@ export class Figure {
       const b = new T.SphereGeometry(1, 48, 20, 0, Math.PI, 0, 1), bp = b.attributes.position as T.BufferAttribute, bu = b.attributes.uv as T.BufferAttribute;
       for (let i = 0; i < bp.count; i++) { const ph = bu.getX(i) * Math.PI, v = 1 - bu.getY(i), th0 = 2.16 - 0.62 * Math.pow(Math.abs(Math.cos(ph)), 2.2), th = th0 + v * (2.85 - th0), r = 0.243; const k = 1 + 0.1 * Math.sin(Math.min(1, Math.max(0, -Math.cos(th))) * Math.PI); bp.setXYZ(i, -r * 0.95 * k * Math.cos(ph) * Math.sin(th), r * 1.04 * Math.cos(th), r * 0.96 * (1 + (k - 1) * 0.55) * Math.sin(ph) * Math.sin(th)); }
       b.computeVertexNormals(); add(H, b, hm, 0, C - 0.002, 0.004);
-      add(H, sph(0.08, 1, 0.5, 0.6), hm, 0, C - 0.205, 0.14); for (const s of [-1, 1]) add(H, new T.CapsuleGeometry(0.013, 0.05, 6, 12), hm, s * 0.03, C - 0.07, 0.222, 0, s * 0.2, Math.PI / 2 - s * 0.25);
+      add(H, sph(0.08, 1, 0.5, 0.6), hm, 0, C - 0.205, 0.14); for (const s of [-1, 1]) add(H, new T.CapsuleGeometry(0.013, 0.05, 6, 12), hm, s * 0.03, C - 0.07, 0.222, 0, s * 0.2, Math.PI / 2 + s * 0.22);
       this.mouth.position.z += 0.022; this.mouth.scale.multiplyScalar(0.9);
     }
     // қолдар
@@ -133,6 +134,7 @@ export class Figure {
       const q = (side === 'L' ? p.legL : p.legR) ?? [0, 0]; this.leg[side].h.rotation.x = q[0]; this.leg[side].k.rotation.x = q[1];
     }
     const m = Math.max(0, p.mouth ?? 0); this.mouth.scale.set(1 - m * 0.15 + (p.smile ?? 0) * 0.35, 0.28 + m * 1.5, 1);
+    const gr = (p.smile ?? 0) > 0.3 && m < 0.22; this.grin.visible = gr; this.mouth.visible = !gr;
     for (const e of this.eyes) e.scale.y = 1 - 0.92 * (p.blink ?? 0);
     return this.root;
   }
