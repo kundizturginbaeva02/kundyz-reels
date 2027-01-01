@@ -69,7 +69,6 @@ const TXT: {w: Line[]; end: number; y?: number; cx?: number; maxW?: number}[] = 
   {w: [{l: 'Қазір көбісі', at: 10.84, h: 0.31}, {l: 'сондай', at: 11.2, g: true, h: 0.68}], end: 12.82},
   {w: [{l: 'Бай сөйлесе –', at: 13.1, h: 0.31}, {l: 'мақұл', at: 13.62, g: true, h: 0.76}], end: 14.62},
   {w: [{l: 'Кедей сөйлесе –', at: 14.94, h: 0.31}, {l: 'ақылшы көп', at: 16.26, g: true, h: 0.56}], end: 16.84},
-  {w: [{l: 'Сен сөзді', at: 17.1, h: 0.34}, {l: 'тыңдайсың ба,', at: 17.3, h: 0.36}, {l: 'әлде адамды ма?', at: 17.7, g: true, h: 0.5}], end: 22},
   {w: [{l: 'Пікіріңді жаз', at: 18.8, h: 0.34}], end: 22, y: -1.5, cx: -0.34, maxW: 2.5},
 ];
 const faceMat = (gold: boolean) => new T.ShaderMaterial({transparent: true, uniforms: {s: {value: 1}, sh: {value: -9}, y0: {value: 0}},
