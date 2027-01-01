@@ -1,0 +1,71 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:M;src:url(M.ttf);font-weight:800}@font-face{font-family:M;src:url(M6.ttf);font-weight:600}
+body{margin:0;background:#0b0d12;color:#fff;font:600 27px/1.32 M;width:2160px}
+h1{font:800 62px M;margin:50px 50px 8px;color:#f4c766}.sub{margin:0 50px 30px;color:#b9bdc8;font-size:30px}
+#g{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 36px;padding:0 50px 50px}
+.h{display:flex;justify-content:space-between;font:800 36px M;margin-bottom:12px}.h span{color:#f4c766}
+.r{display:flex;gap:10px}.r img{display:block;border-radius:12px}.r .m{width:442px;height:786px}.r .c{display:flex;flex-direction:column;gap:10px}
+.c div{position:relative}.c img{width:209px;height:372px}.c b{position:absolute;left:8px;top:8px;background:#000a;padding:2px 10px;border-radius:8px;font-size:22px}
+p{margin:12px 0 0}</style>
+<h1>Бай мен кедей. Раскадровка</h1><div class=sub>21 секунд, 9 сахна. Нүктелі жақтау: шынайы адам суреті тұратын орын, дөңгелек: бет.</div><div id=g></div>
+<script type=importmap>{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type=module>
+import * as T from 'three';import {TTFLoader} from './lib/TTFLoader.js';import {Font} from './lib/FontLoader.js';import {TextGeometry} from './lib/TextGeometry.js';import {RoundedBoxGeometry} from './lib/RoundedBoxGeometry.js';
+await document.fonts.load('800 20px M');await document.fonts.load('600 20px M');
+const font=new Font(await new TTFLoader().loadAsync('M.ttf'));
+const R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(540,960);R.shadowMap.enabled=true;R.toneMapping=T.ACESFilmicToneMapping;
+const es=new T.Scene();es.background=new T.Color(0x07080c);for(const[x,y,z,w,h,c,i]of[[0,6,2,6,2,0xffe0a8,9],[-6,1,3,1,6,0xffc873,6],[6,1,3,1,6,0x86aaff,5],[0,1,8,3,3,0xffffff,1.6]]){const m=new T.Mesh(new T.BoxGeometry(w,h,.3),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i)}));m.position.set(x,y,z);m.lookAt(0,0,0);es.add(m)}
+const env=new T.PMREMGenerator(R).fromScene(es,.03).texture;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,rr=(a,b)=>a+(b-a)*rnd();
+const mat=(c,m=0,r=.5,o={})=>new T.MeshStandardMaterial({color:c,metalness:m,roughness:r,...o});
+const gold=mat(0xf0b440,1,.24),chrome=mat(0xd8dae0,1,.2),dark=mat(0x15161b,.6,.35);
+const mesh=(g,m,x=0,y=0,z=0)=>{const o=new T.Mesh(g,m);o.position.set(x,y,z);o.castShadow=o.receiveShadow=true;return o};
+function mic(s=1){const g=new T.Group();const body=mesh(new T.CapsuleGeometry(.42,.55,12,32),dark);body.scale.z=.72;g.add(body);
+ for(let i=-4;i<=4;i++){const y=i*.145,a=Math.abs(y)>.27?Math.sqrt(Math.max(.01,1-((Math.abs(y)-.27)/.45)**2)):1;const t=mesh(new T.TorusGeometry(.44*a,.035,10,40),chrome,0,y,0);t.rotation.x=Math.PI/2;t.scale.y=.74;g.add(t)}
+ for(const x of[-.16,0,.16]){g.add(mesh(new T.CapsuleGeometry(.03,1.1,6,10),gold,x,0,.31))}
+ g.add(mesh(new T.CylinderGeometry(.1,.14,.3,24),chrome,0,-.82,0),mesh(new T.CylinderGeometry(.045,.045,5,16),chrome,0,-3.4,0));g.scale.setScalar(s);return g}
+function coin(r=.4){const g=new T.Group(),c=mesh(new T.CylinderGeometry(r,r,r*.16,48),gold);c.rotation.x=Math.PI/2;g.add(c);for(const z of[-1,1]){g.add(mesh(new T.TorusGeometry(r*.88,r*.05,10,48),gold,0,0,z*r*.08));const d=mesh(new T.OctahedronGeometry(r*.42),gold,0,0,z*r*.06);d.scale.z=.2;g.add(d)}return g}
+function book(c,w=1.5,h=.3,d=1.1){const g=new T.Group();g.add(mesh(new T.BoxGeometry(w,h*.14,d),mat(c,.1,.45),0,h*.43),mesh(new T.BoxGeometry(w,h*.14,d),mat(c,.1,.45),0,-h*.43),mesh(new T.BoxGeometry(w*.05,h,d),mat(c,.1,.45),-w*.48),mesh(new T.BoxGeometry(w*.92,h*.74,d*.93),mat(0xe9dcc0,0,.9)));g.add(mesh(new T.BoxGeometry(w*.055,h*.2,d*1.005),gold,-w*.48));return g}
+function phone(s=1){const g=new T.Group();g.add(mesh(new RoundedBoxGeometry(.72,1.45,.09,5,.08),dark));const c=new T.Mesh(new T.PlaneGeometry(.64,1.34),new T.MeshBasicMaterial({color:0x9cc4ff}));c.position.z=.05;g.add(c);for(let i=0;i<4;i++){const b=new T.Mesh(new T.PlaneGeometry(.5,.2),new T.MeshBasicMaterial({color:[0xffffff,0x4d7fd6][i%2]}));b.position.set(0,.45-i*.29,.055);g.add(b)}g.scale.setScalar(s);return g}
+function bits(n,a,b,s=.05,m=new T.MeshBasicMaterial({color:0xffc861})){const g=new T.Group();for(let i=0;i<n;i++){const t=rnd(),o=new T.Mesh(new T.SphereGeometry(s*rr(.3,1.2),8,8),m),sp=.15+t*2;o.position.set(a[0]+(b[0]-a[0])*t+rr(-sp,sp),a[1]+(b[1]-a[1])*t+rr(-sp,sp),a[2]+(b[2]-a[2])*t);g.add(o)}return g}
+function confetti(n){const g=new T.Group();for(let i=0;i<n;i++){const o=mesh(new T.PlaneGeometry(.13,.2),mat(0xf3bd4c,1,.25,{side:2}),rr(-3,3),rr(-3,4),rr(-3,5));o.rotation.set(rr(0,6),rr(0,6),0);g.add(o)}return g}
+function card(no,txt,w,h,tint,face,o={}){const c=document.createElement('canvas'),H=900,W=c.width=H*w/h;c.height=H;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,0,H);g.addColorStop(0,tint+'88');g.addColorStop(1,tint+'30');x.fillStyle=g;x.fillRect(0,0,W,H);x.strokeStyle=tint;x.lineWidth=7;x.setLineDash([26,18]);x.strokeRect(6,6,W-12,H-12);x.setLineDash([10,10]);x.lineWidth=5;
+ for(const f of face||[]){x.beginPath();x.ellipse(W*f[0],H*f[1],H*f[2]*.8,H*f[2],0,0,7);x.stroke()}
+ x.fillStyle='#fff';x.textAlign='center';x.font=`800 ${o.n||80}px M`;x.fillText(no,W/2,H*(o.ty||.6));x.font=`600 ${o.fs||44}px M`;txt.split('\n').forEach((l,i)=>x.fillText(l,W/2,H*(o.ty||.6)+((o.fs||44)*1.3)*(i+1.1)));
+ const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;return new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({map:t,transparent:true,depthWrite:false,side:2,toneMapped:false}))}
+function text(lines,y,{full=false,maxW=3.3,max=.55}={}){const g=new T.Group();const mk=(s)=>lines.map(l=>{const q=new TextGeometry(l,{font,size:s,depth:s*.28,curveSegments:8,bevelEnabled:true,bevelSize:s*.035,bevelThickness:s*.06,bevelSegments:3});q.computeBoundingBox();return q});
+ let q=mk(1),w=Math.max(...q.map(k=>k.boundingBox.max.x-k.boundingBox.min.x)),s=Math.min(max,maxW/w);q=mk(s);
+ q.forEach((k,i)=>{const b=k.boundingBox,m=new T.Mesh(k,full?gold:[new T.MeshBasicMaterial({color:0xffffff,toneMapped:false}),gold]);m.position.set(-.15-(b.max.x+b.min.x)/2,y-s-i*s*1.42,0);g.add(m)});return g}
+function emoji(x,y,s){const c=document.createElement('canvas');c.width=c.height=200;const k=c.getContext('2d');k.font='160px "Noto Color Emoji"';k.textAlign='center';k.fillText('👇',100,158);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;const m=new T.Mesh(new T.PlaneGeometry(s,s),new T.MeshBasicMaterial({map:t,transparent:true,toneMapped:false}));m.position.set(x,y,.1);return m}
+const at=(o,x,y,z,ry=0,rx=0,rz=0)=>{o.position.set(x,y,z);o.rotation.set(rx,ry,rz);return o};
+const Y='#f2b84b',B='#6f9bff';
+const SC=[
+{t:'0.0–2.5',n:'Үміт',cap:'Камера қараңғыдан микрофонға ұшып, оны айналып өтеді. Соңында микрофонның ішіне кіреді.',l:[0xffc46b,50],cone:1,cam:[[2.6,1.4,15],[.2,.3,10],[-1.5,-.3,6.4]],look:[-.3,-.4,0],
+ b:s=>{s.add(at(card('1-сурет','кедей адам\nкөлеңкеден\nшығады',2.9,5,Y,[[.5,.16,.09]]),.75,-.95,-2.2),at(mic(1),-.95,-1.2,2,.4),bits(60,[0,3,-3],[0,-3,5],.025))},tx:()=>text(['Сенің сөзің','неге өтпейді?'],2.65)},
+{t:'2.5–4.5',n:'Сөз',cap:'Кедейдің аузынан шыққан алтын бөлшектер камераға ұшып, шашылады.',l:[0xffb75a,45],cam:[[-1.3,-.8,8],[.2,0,10],[1.3,.5,8.2]],look:[0,-.4,0],
+ b:s=>{s.add(at(card('2-сурет','кедей, бет ірі планда\nмикрофонға сөйлейді',3.7,5,Y,[[.48,.27,.19]],{ty:.68}),0,-1.05,-1),at(mic(.8),1.15,-2,1.8,-.5),bits(170,[-.05,-.35,-.6],[-.7,-.9,8.6],.05))},tx:()=>text(['Сөзің өтсін','десең…'],2.65)},
+{t:'4.5–6.3',n:'Білік',cap:'Кітаптар айналып түсіп, баспалдақ болады. Камера баспалдақпен көтеріледі.',l:[0xffc978,55],cam:[[-1.6,-2.4,8.5],[-.5,-.6,10],[.7,.2,9]],look:[0,-.5,0],
+ b:s=>{const C=[0x7a1f2b,0x1e3f66,0x245a3c,0x6b4a1c,0x4a2760];for(let i=0;i<6;i++)for(let k=0;k<=i;k++)s.add(at(book(C[(i+k*2)%5],1.35,.27,1.3),-1.9+i*.62,-3.05+k*.27,1.6-i*.75,rr(-.12,.12)));s.add(at(card('3-сурет','білімді әйел\nкөтеріліп барады',2.1,3.7,Y,[[.5,.15,.1]],{fs:54}),1.05,.28,-2.3),at(book(C[0]),-1.5,.6,1,.7,.6,.5),at(book(C[1]),-.5,.1,-.8,.3,-.7,.6),at(book(C[3]),1.75,-2.5,5,.5,.8,-.4))},tx:()=>text(['БІЛІГІҢ'],2.65,{full:true,max:1.05,maxW:3.3})},
+{t:'6.3–8.3',n:'Байлық',cap:'Тиындар айналып құлап, камераның жанынан өтеді. Камера төменнен көтеріледі.',l:[0xffbf55,60],cam:[[1.5,-2.6,8],[.4,-.9,10],[-.9,1.1,8.6]],look:[0,-.3,0],
+ b:s=>{s.add(at(card('4-сурет','бай адам\nтөменге қарап тұр',2.7,4.8,Y,[[.5,.14,.085]]),0,-.95,-1.8));for(let i=0;i<46;i++)s.add(at(coin(rr(.18,.34)),rr(-2.6,2.6),rr(-3,2.2),rr(-4,1),rr(0,6),rr(0,6)).translateX(0));for(let i=0;i<60;i++)s.add(at(coin(.28),rr(-2.3,2.3),-3.15+rr(0,.3),rr(-1.5,2.5),0,1.5+rr(-.3,.3)));s.add(at(coin(.62),-1.25,-1.9,5,.7,.3),at(coin(.5),1.35,-.9,5,-.6,.5))},tx:()=>text(['БАЙЛЫҒЫҢ'],2.65,{full:true,max:1.05,maxW:3.3})},
+{t:'8.3–10.7',n:'Елеусіз',cap:'Прожектор сөнеді. Камера алыстап, адам бос залда кішірейеді.',l:[0x6e96ff,26],cone:.4,blue:1,cam:[[.5,-.6,4.5],[.3,.2,10],[-.8,1.6,15]],look:[0,-.5,-2],
+ b:s=>{s.add(at(card('5-сурет','кедей, көзі\nтөмен',1.9,3.3,B,[[.5,.17,.1]],{fs:64}),.15,-1.5,-3.5),at(mic(.62),-.75,-1.75,-2.6,.3));for(let r=0;r<5;r++)for(let i=-4;i<=4;i++){if(!i&&r<5)continue;s.add(at(new T.Group().add(mesh(new RoundedBoxGeometry(.6,.75,.14,3,.06),mat(0x3a1820,.1,.6)),mesh(new RoundedBoxGeometry(.58,.14,.5,3,.05),mat(0x3a1820,.1,.6),0,-.3,-.25)),i*.78,-2.85,5-r*1.3))}for(const x of[-3.1,3.1])for(let i=0;i<5;i++)s.add(mesh(new T.CylinderGeometry(.24,.28,9,20),mat(0x3b4258,.2,.6),x,1,2-i*3))},tx:()=>text(['Қалғанның сөзі','өтуі қиын'],2.65)},
+{t:'10.7–13.0',n:'Көпшілік',cap:'Камера көпшіліктің арасымен жүреді, жанынан телефондар ұшып өтеді.',l:[0x86aaff,40],blue:1,cam:[[-1.1,.3,13],[0,0,10],[1,-.3,7.2]],look:[0,-.3,-2],
+ b:s=>{s.add(at(card('6-сурет','артқы қабат: түнгі көше',5.4,5.6,'#4666b8',null,{ty:.2,n:50,fs:36}),0,-.2,-4.5),at(card('6-сурет','ортаңғы қабат: адамдар',4.1,3.6,B,[[.2,.22,.1],[.5,.18,.1],[.8,.22,.1]],{ty:.55,n:66,fs:44}),0,-1.1,-1.2),at(card('алдыңғы қабат','телефон ұстаған қолдар',3.6,1.5,'#b9ccff',null,{ty:.45,n:120,fs:90}),0,-2.7,1.2),at(phone(1),-1.35,-.2,3.4,.6,.2,.3),at(phone(.8),1.5,.45,1.2,-.7,-.2,-.35),at(phone(1),1.25,-1.5,4.6,-.5,.3,-.4),at(phone(.6),-1.7,.95,-1,.4,.1,.5))},tx:()=>text(['Қазір көбісі','сондай'],2.65)},
+{t:'13.0–14.8',n:'Байға қол соғады',cap:'Камера төменнен доға жасап көтеріледі, алтын қиындылар жауады.',l:[0xffc45f,70],cone:1,cam:[[-2.2,-2.4,8.5],[-.4,-.4,10],[1.5,.9,8.8]],look:[0,-.4,0],
+ b:s=>{s.add(at(card('7-сурет','артқы қабат: алтын сахна',5.2,5.6,'#a9782a',null,{ty:.1,n:50,fs:36}),0,-.55,-4.5),at(card('7-сурет','бай микрофонда',2.3,4,Y,[[.5,.16,.095]],{fs:54}),0,-.8,-1.2),at(card('алдыңғы қабат','қол соққан көрермен',3.7,1.5,'#ffd98f',null,{ty:.45,n:120,fs:90}),0,-2.75,1.5),at(mic(.5),.8,-1.15,0,-.3),confetti(150))},tx:()=>text(['Бай сөйлесе –','мақұл'],2.65)},
+{t:'14.8–17.0',n:'Кедейге ақыл айтады',cap:'Камера ақылшылардың арасымен доға жасап өтіп, кедейдің үнсіз жүзіне жақындайды.',l:[0x7ea2ff,34],blue:1,cam:[[2.3,.6,12.5],[.4,0,10],[-.6,-.3,6.8]],look:[0,-.5,-1],
+ b:s=>{s.add(at(card('8-сурет','артқы қабат: ақылшылар',5.2,5,'#4a68b5',[[.2,.36,.07],[.8,.36,.07]],{ty:.2,n:50,fs:36}),0,-.4,-4),at(card('8-сурет','кедей үнсіз',2,3.8,B,[[.5,.16,.1]],{fs:60}),0,-.95,-1.2),at(mic(.5),-.62,-1.75,0,.3),at(card('қолдар','бұлдыр',1.25,1.7,'#b9ccff',null,{ty:.45,n:150,fs:110}),-1.35,-1.75,2.3,.35),at(card('қолдар','бұлдыр',1.25,1.7,'#b9ccff',null,{ty:.45,n:150,fs:110}),1.3,-1.35,2.3,-.35))},tx:()=>text(['Кедей сөйлесе –','ақылшы көп'],2.65)},
+{t:'17.0–21.0',n:'Сұрақ',cap:'Ортадағы микрофонға баяу жақындау. 18.8 секундта астыңғы жазу шығады.',l:[0xffd9a0,36],duo:1,cam:[[.7,.5,12.6],[.15,.1,10],[-.15,-.1,8.3]],look:[0,-.3,0],
+ b:s=>{s.add(at(card('9-сурет','бай, камераға\nқарайды',1.95,4.1,Y,[[.5,.15,.1]],{fs:44,n:62,ty:.36}),-1.12,-1,-1.2,.1),at(card('9-сурет','кедей, камераға\nқарайды',1.95,4.1,B,[[.5,.15,.1]],{fs:44,n:62,ty:.36}),1.12,-1,-1.2,-.1),at(mic(.8),0,-.75,1),bits(50,[0,3,-3],[0,-3,5],.02))},tx:()=>{const g=text(['Сен сөзді','тыңдайсың ба, әлде','адамды ма?'],2.65,{max:.44});g.add(text(['Пікіріңді жаз'],-1.55,{max:.34,maxW:2.7}).translateX(-.22),emoji(1.3,-1.72,.42));return g}},
+];
+const g=document.getElementById('g');
+SC.forEach((c,i)=>{const s=new T.Scene();s.environment=env;s.environmentIntensity=c.blue?.35:.6;const bg=c.blue?0x0a1020:0x120d0a;s.background=new T.Color(bg);s.fog=new T.FogExp2(bg,.028);
+ const f=mesh(new T.PlaneGeometry(40,40),mat(c.blue?0x141a2c:0x1d1612,.5,.35),0,-3.3,0);f.rotation.x=-Math.PI/2;s.add(f);
+ const L=new T.SpotLight(c.l[0],c.l[1]*9,40,.5,.6,1.7);L.position.set(1.5,8,5);L.castShadow=true;L.shadow.mapSize.set(1024,1024);s.add(L,L.target);
+ const K=new T.PointLight(c.duo?0x6f9bff:c.l[0],c.l[1],20);K.position.set(c.duo?4:-3,2,4);s.add(K);if(c.duo){const Q=new T.PointLight(0xffb040,50,20);Q.position.set(-4,2,4);s.add(Q)}
+ if(c.cone){const k=new T.Mesh(new T.ConeGeometry(2.6,9,48,1,true),new T.MeshBasicMaterial({color:c.l[0],transparent:true,opacity:.1*c.cone,blending:T.AdditiveBlending,depthWrite:false,side:2}));k.position.set(.5,1.2,-2.5);s.add(k)}
+ c.b(s);const imgs=c.cam.map((p,j)=>{const cam=new T.PerspectiveCamera(40,9/16,.1,80);cam.position.set(...p);cam.lookAt(...c.look);s.add(cam);let tx;if(j){tx=c.tx();tx.scale.setScalar(.45);tx.position.z=-4.5;tx.traverse(o=>o.castShadow=false);}R.autoClear=false;R.clear();R.render(s,cam);if(tx){const q=new T.Scene();q.environment=env;q.environmentIntensity=.9;const c2=new T.PerspectiveCamera(40,9/16,.1,80);q.add(tx);const l=new T.DirectionalLight(0xffe2ad,2.2);l.position.set(1,2,5);q.add(l);R.clearDepth();R.render(q,c2)}return R.domElement.toDataURL('image/jpeg',.93)});
+ const d=document.createElement('div');d.innerHTML=`<div class=h><div>${i+1}. ${c.n}</div><span>${c.t}</span></div><div class=r><img class=m src="${imgs[1]}"><div class=c><div><img src="${imgs[0]}"><b>басы</b></div><div><img src="${imgs[2]}"><b>соңы</b></div></div></div><p>${c.cap}</p>`;g.append(d)});
+await Promise.all([...document.images].map(i=>i.decode()));document.title='ok';
+</script>
