@@ -8,7 +8,10 @@ const sm = (a: number, b: number, t: number) => { const x = Math.min(1, Math.max
 const voice = (t: number) => { const f = t * FPS, i = Math.floor(f), a = (env as number[])[Math.min(629, i)] ?? 0, b = (env as number[])[Math.min(629, i + 1)] ?? 0; return Math.min(1, (a + (b - a) * (f - i)) * 1.5); };
 const blink = (t: number, k = 0) => { const p = (t + k) % 2.3; return p < 0.16 ? Math.sin(p / 0.16 * Math.PI) : 0; };
 // жұмсақ камера жолы: [уақыт, x, y, z, нысана x, y, z]
-export const path = (K: number[][], t: number) => {
+// calm: камера жолын ортасына қарай қысқартады, қозғалыс жай болады
+export const path = (K0: number[][], t: number, calm = 0.55) => {
+  const c0 = K0[Math.floor(K0.length / 2)], K = K0.map((k) => k.map((v, j) => (j > 0 && j < 4 ? c0[j] + (v - c0[j]) * calm : v)));
+  t = Math.min(t, K[K.length - 1][0] + 0.25);
   let i = 0; while (i < K.length - 2 && t > K[i + 1][0]) i++;
   const a = K[i], b = K[i + 1], h = b[0] - a[0], u = (t - a[0]) / h, pr = K[i - 1], nx = K[i + 2];
   return a.slice(1).map((p0, j) => { const p1 = b[j + 1], m0 = pr ? (p1 - pr[j + 1]) / (b[0] - pr[0]) : (p1 - p0) / h, m1 = nx ? (nx[j + 1] - p0) / (nx[0] - a[0]) : (p1 - p0) / h;
@@ -34,7 +37,7 @@ const s1 = (): S => {
   const r = new T.Group(); r.add(floor('wood')); const cu = curtain(14, 7, 0x4a1018); cu.position.z = -4.2; r.add(cu);
   const L = spot(r, 0xffc069, 0, [0.5, 6.2, 2.6], [0, 0.7, 0], 0.27), rim = spot(r, 0xffa040, 0, [-2.5, 4, -3.4], [0, 1.1, 0], 0.4, false), F = pt(r, 0xffd9a8, 0, -1.2, 1.7, 3);
   pt(r, 0x4058a0, 2.2, 3, 2.5, 2); const c = cone(0xffb860, 1.5, 6.2, 0.5); c.position.set(0.2, 3.1, 0.6); c.rotation.set(-0.2, 0, 0.05); r.add(c);
-  const p = new Figure(POOR); r.add(p.root); const m = mic(1.1); m.position.set(-0.3, 0, 0.8); r.add(m); const d = dust(130, 0xffcf8a, 0.03, 0.55); r.add(d); const k = coin(0.06); r.add(k);
+  const p = new Figure(POOR); r.add(p.root); const m = mic(1.1); m.position.set(-0.3, 0, 0.8); r.add(m); const d = dust(50, 0xffcf8a, 0.03, 0.55); r.add(d); const k = coin(0.06); k.visible = false;
   return {bg: 0x080608, fogD: 0.05, envI: 0.3, root: r, update: (t) => {
     const on = 0.1 + 0.9 * sm(0.05, 0.75, t); L.intensity = 130 * on; rim.intensity = 60 * on; F.intensity = 2.4 * on; (c.material as any).uniforms.o.value = 0.5 * on; (c.material as any).uniforms.t.value = t;
     const g = sm(0, 2.1, t), w = walk(t * 7.2, 0.46 * (1 - sm(1.5, 2.2, t))); p.pose({...w, head: [0.1 - 0.06 * g, 0.12 * Math.sin(t * 1.4), 0], blink: blink(t, 0.7), breath: Math.sin(t * 4)}).position.set(0.12, 0, -2.3 + 2.75 * g);
@@ -47,7 +50,7 @@ const s2 = (): S => {
   const r = new T.Group(); r.add(floor('wood')); const cu = curtain(14, 7, 0x3a0d14); cu.position.z = -3.4; r.add(cu);
   spot(r, 0xffcf8c, 190, [1.3, 4.6, 3.4], [0, 1.2, 0], 0.3); spot(r, 0xff9a30, 260, [-2, 3.2, -2.6], [0, 1.3, 0], 0.4, false); pt(r, 0x5470c8, 4, -2.5, 1.6, 1.6); pt(r, 0xffb050, 2.5, 0.3, 1.1, 1.3, 4);
   const p = new Figure(POOR); r.add(p.root); const m = mic(1.02); m.position.set(0.2, 0, 0.42); r.add(m);
-  const N = 210, parts = inst(new T.IcosahedronGeometry(0.008, 1), mat(0xffc24a, 0.6, 0.25, {emissive: 0xff8a10, emissiveIntensity: 0.7}), N), cs = inst(coinGeo(0.022), GOLD(), 26), d = dust(N, 0xffb040, 0.035, 0.8); r.add(parts, cs, d);
+  const N = 46, parts = inst(new T.IcosahedronGeometry(0.008, 1), mat(0xffc24a, 0.6, 0.25, {emissive: 0xff8a10, emissiveIntensity: 0.7}), N), cs = inst(coinGeo(0.022), GOLD(), 5), d = dust(N, 0xffb040, 0.035, 0.8); r.add(parts, cs, d);
   const em = (k: string, i: number, t: number): [number, number, number, number] => { const b = rr(k + 'b' + i, 0, 0.75), a = wrap(t - b + 0.75, 0, 0.95), sp = rr(k + 's' + i, 1.5, 3.6), q = a * (1 + a * 0.9); const sx = rr(k + 'x' + i, -1, 1); return [(Math.sign(sx) * 0.16 + sx * 0.5) * q * 1.1 + 0.03 * Math.sin(a * 9 + i), 1.33 + rr(k + 'y' + i, -0.26, 0.4) * q - 0.12 * q * q, 0.25 + sp * q * 0.75, a]; };
   return {bg: 0x0a0607, fogD: 0.06, envI: 0.4, root: r, update: (t, T0) => {
     const v = voice(T0); p.pose({mouth: v, head: [-0.05 - 0.07 * v, 0.1 * Math.sin(t * 2.4), 0.05 * Math.sin(t * 1.9)], bend: 0.05 + 0.03 * Math.sin(t * 3), L: {x: -0.75 - 0.25 * Math.sin(t * 5), y: -0.15, z: 0.35, e: -1.15 + 0.3 * Math.sin(t * 5 + 1)}, R: {x: -0.6 + 0.3 * Math.sin(t * 4.3), y: -0.1, z: 0.3, e: -1.2 - 0.25 * Math.sin(t * 4.3)}, blink: blink(t, 1.5)}).position.set(0, 0, 0);
@@ -62,11 +65,11 @@ const s3 = (): S => {
   // артқы кітап сөрелері
   const sh = new T.Group(); for (let i = 0; i < 5; i++) for (let y = 0; y < 5; y++) { for (let k = 0; k < 9; k++) { const h = rr(`h${i}${y}${k}`, 0.42, 0.62), b = new T.Mesh(new T.BoxGeometry(0.11, h, 0.3), mat([0x5a1a24, 0x1b3352, 0x1f4a34, 0x5a3c16, 0x3b2350][(i + y + k * 2) % 5], 0.1, 0.55)); b.position.set(-3.4 + i * 1.5 + k * 0.13, 0.35 + y * 0.78 + h / 2 - 0.28, -3.3); b.rotation.z = k % 6 === 5 ? 0.14 : 0; sh.add(b); } const s = new T.Mesh(new T.BoxGeometry(1.5, 0.05, 0.42), mat(0x2f1c10, 0, 0.6)); s.position.set(-2.9 + i * 1.5, 0.05 + y * 0.78, -3.3); sh.add(s); } r.add(sh);
   const ST = 7, RUN = 0.36, RISE = 0.17, bs: {g: T.Group; x: number; y: number; d: number; i: number}[] = []; let n = 0;
-  for (let i = 0; i < ST; i++) for (let k = 0; k <= i; k++) { const g = book(n + i, 0.98, RISE, 0.74); r.add(g); bs.push({g, x: -1.35 + i * RUN + rr('jx' + n, -0.02, 0.02) + 0.3, y: RISE * (k + 0.5), d: -0.55 + i * 0.13 + k * 0.05, i: n}); n++; }
-  const fl = [0, 1, 2, 3, 4].map((i) => { const g = book(i + 2, 0.6, 0.12, 0.44); r.add(g); return g; }); const w = new Figure(LADY); r.add(w.root); const d = dust(140, 0xffd898, 0.03, 0.55); r.add(d);
+  for (let i = 0; i < ST; i++) for (let k = 0; k <= i; k++) { const g = book(n + i, 0.98, RISE, 0.74); r.add(g); bs.push({g, x: -1.35 + i * RUN + rr('jx' + n, -0.02, 0.02) + 0.3, y: RISE * (k + 0.5), d: -0.75 + i * 0.12 + k * 0.04, i: n}); n++; }
+  const fl = ([] as number[]).map((i) => { const g = book(i + 2, 0.6, 0.12, 0.44); r.add(g); return g; }); const w = new Figure(LADY); r.add(w.root); const d = dust(50, 0xffd898, 0.03, 0.55); r.add(d);
   return {bg: 0x0d0907, fogD: 0.045, envI: 0.45, root: r, update: (t) => {
     (c.material as any).uniforms.t.value = t;
-    for (const b of bs) { const u = (t - b.d) / 0.5, q = Math.min(1, Math.max(0, u)), e = 1 - q * q, bo = u > 1 ? Math.exp(-(u - 1) * 7) * Math.abs(Math.sin((u - 1) * 11)) * 0.035 : 0; b.g.position.set(b.x + e * rr('fx' + b.i, -0.9, 0.9), b.y + e * 3.6 + bo, e * rr('fz' + b.i, -1.5, 0.5)); b.g.rotation.set(e * rr('ra' + b.i, -5, 5), rr('ry' + b.i, -0.09, 0.09) + e * 4, e * rr('rc' + b.i, -4, 4)); }
+    for (const b of bs) { const u = (t - b.d) / 0.5, q = Math.min(1, Math.max(0, u)), e = 1 - q * q, bo = u > 1 ? Math.exp(-(u - 1) * 7) * Math.abs(Math.sin((u - 1) * 11)) * 0.035 : 0; b.g.position.set(b.x + e * rr('fx' + b.i, -0.2, 0.2), b.y + e * 2.6 + bo, e * rr('fz' + b.i, -0.3, 0.1)); b.g.rotation.set(e * rr('ra' + b.i, -0.7, 0.7), rr('ry' + b.i, -0.09, 0.09) + e * 0.5, e * rr('rc' + b.i, -0.6, 0.6)); }
     fl.forEach((g, i) => { const a = t * rr('fv' + i, 1.1, 1.9); g.position.set([-1.25, 1.0, -0.7, 1.5, -1.5][i] * (0.55 + a * 0.16), [1.2, 0.6, 2.3, 2.2, 0.35][i] + 0.2 * Math.sin(t * 2 + i), -2 + i * 0.5 + a * 2.3); g.rotation.set(t * 2.2 + i, t * 2.8 + i * 2, 0.4); });
     // баспалдақпен көтерілу: әр қадам бір саты
     const st = Math.min(4.99, t * 2.35 + 0.4), i0 = Math.floor(st), f = st - i0, e = sm(0.1, 0.95, f), bx = -1.35 + 0.3, lead = i0 % 2 === 0;
@@ -78,11 +81,11 @@ const s3 = (): S => {
 const s4 = (): S => {
   const r = new T.Group(); r.add(floor('wood')); const cu = curtain(14, 7, 0x5a3a0c); cu.position.z = -4; r.add(cu); spot(r, 0xffd083, 460, [-2.2, 7, 4], [0, 0.9, 0], 0.34); spot(r, 0xffa030, 330, [2.8, 4, -3.2], [0, 1.3, 0], 0.45, false); pt(r, 0xffc36a, 9, 2, 0.6, 2.6); pt(r, 0x6a80e0, 4, -3, 2, 2);
   const c = cone(0xffc050, 1.9, 7, 0.45); c.position.set(-0.4, 3.5, -0.3); r.add(c);
-  const p = new Figure(RICH); r.add(p.root); const heap = inst(coinGeo(0.085), GOLD(), 420), fall = inst(coinGeo(0.075), GOLD(), 120); heap.receiveShadow = true; r.add(heap, fall); const big = [0, 1, 2, 3, 4].map(() => { const k = coin(0.17); r.add(k); return k; }); const d = dust(120, 0xffc860, 0.035, 0.6); r.add(d);
+  const p = new Figure(RICH); r.add(p.root); const heap = inst(coinGeo(0.085), GOLD(), 420), fall = inst(coinGeo(0.075), GOLD(), 26); heap.receiveShadow = true; r.add(heap, fall); const big = ([] as number[]).map(() => { const k = coin(0.17); r.add(k); return k; }); const d = dust(45, 0xffc860, 0.035, 0.6); r.add(d);
   setInst(heap, (i, o) => { const a = rr('ha' + i, 0, 6.28), q = Math.sqrt(rr('hr' + i, 0, 1)) * 1.9, h = Math.max(0, 0.46 * Math.exp(-q * q * 1.3)); o.position.set(Math.cos(a) * q, h * rr('hh' + i, 0.7, 1.05) + 0.014, Math.sin(a) * q * 0.85 + 0.1); o.rotation.set(Math.PI / 2 + rr('hx' + i, -0.45, 0.45), rr('hy' + i, -0.45, 0.45), 0); });
   return {bg: 0x100a05, fogD: 0.045, envI: 0.55, root: r, update: (t) => {
     (c.material as any).uniforms.t.value = t; p.pose({head: [0.16 - 0.05 * Math.sin(t * 1.5), 0.16 * Math.sin(t * 1.2), 0.04], smile: 0.8, turn: -0.12 + 0.1 * Math.sin(t), L: {x: 0.1, z: 0.28, e: -0.5, ez: 0.7}, R: {x: -0.55 - 0.45 * sm(0.2, 1, t), z: 0.5, e: -1.25 - 0.12 * Math.sin(t * 3), ez: -0.3}, blink: blink(t, 0.9), breath: Math.sin(t * 3)}).position.set(0, 0.36, 0);
-    setInst(fall, (i, o) => { o.position.set(rr('fx' + i, -1.7, 1.7), wrap(rr('fy' + i, 0, 4) - t * rr('fv' + i, 2.2, 3.4), 0, 4), rr('fz' + i, -2, 2.6)); if (Math.abs(o.position.x) < 0.36 && o.position.z > -0.2) o.position.x += 0.75 * (i % 2 ? 1 : -1); o.rotation.set(t * rr('r1' + i, 4, 9) + i, t * rr('r2' + i, 3, 8), 0); });
+    setInst(fall, (i, o) => { o.position.set(rr('fx' + i, -1.7, 1.7), wrap(rr('fy' + i, 0, 4) - t * rr('fv' + i, 1.1, 1.7), 0, 4), rr('fz' + i, -2, 2.6)); if (Math.abs(o.position.x) < 0.36 && o.position.z > -0.2) o.position.x += 0.75 * (i % 2 ? 1 : -1); o.rotation.set(t * rr('r1' + i, 1.5, 3) + i, t * rr('r2' + i, 1, 3), 0); });
     big.forEach((k, i) => { const a = wrap(t * 1.0 + i * 0.41, 0, 2.05); k.position.set([-0.78, 0.82, -0.9, 0.95, -0.85][i] * (0.9 + a * 0.15), 2.5 - a * [0.95, 1.1, 0.75, 1.25, 0.9][i], 0.4 + a * 2.2); k.rotation.set(t * 4 + i, t * 5 + i * 2, 0); }); air(d, 'd', t);
     const cam = path([[0, 1.45, 0.3, 4.1, 0, 1.25, 0], [1, 0.25, 0.75, 4.4, 0, 1.62, 0], [2, -1.05, 1.75, 3.35, 0, 1.7, 0]], t); return {cam, focus: Math.hypot(cam[0], cam[2]), aper: 20};
   }};
@@ -92,12 +95,12 @@ const s5 = (): S => {
   const stage = new T.Mesh(new T.BoxGeometry(9, 0.3, 4.4), mat(0x3a2a22, 0.1, 0.5)); stage.position.set(0, 0.0, -1.2); stage.receiveShadow = true; r.add(stage);
   for (const s of [-1, 1]) for (let i = 0; i < 5; i++) { const k = new T.Mesh(new T.CylinderGeometry(0.2, 0.24, 7, 24), mat(0x6a6f85, 0.1, 0.55)); k.position.set(s * 3.5, 3.5, -1 + i * 2.8); k.castShadow = true; r.add(k); const b = new T.Mesh(new T.CylinderGeometry(0.34, 0.3, 0.25, 24), mat(0x6a6f85, 0.1, 0.55)); b.position.set(s * 3.5, 0.12, -1 + i * 2.8); r.add(b); }
   const L = spot(r, 0xffc069, 300, [0, 7, 2.4], [0, 0.6, 0], 0.2), B = spot(r, 0x5f8cff, 90, [-3, 6.5, 1], [0, 0.8, 0], 0.3, false); const fill = pt(r, 0x9db4ff, 4, 0.5, 1.5, 2.6, 6); pt(r, 0x4468d8, 12, 2.5, 4, 5, 16); pt(r, 0x3a58c0, 9, -2.5, 3.5, 9, 16); const c = cone(0xffb860, 1.15, 7, 0.5); c.position.set(0, 3.55, 0.3); c.rotation.x = -0.1; r.add(c);
-  const p = new Figure(POOR); r.add(p.root); const m = mic(1.2); m.position.set(-0.2, 0.15, 0.55); r.add(m); const d = dust(160, 0x8fb0ff, 0.03, 0.5); r.add(d); const pap = [0, 1, 2].map((i) => { const q = new T.Mesh(new T.PlaneGeometry(0.2, 0.28, 6, 6), mat(0xe8e6df, 0, 0.8, {side: T.DoubleSide})); r.add(q); return q; });
+  const p = new Figure(POOR); r.add(p.root); const m = mic(1.2); m.position.set(-0.2, 0.15, 0.55); r.add(m); const d = dust(60, 0x8fb0ff, 0.03, 0.5); r.add(d); const pap = ([] as number[]).map((i) => { const q = new T.Mesh(new T.PlaneGeometry(0.2, 0.28, 6, 6), mat(0xe8e6df, 0, 0.8, {side: T.DoubleSide})); r.add(q); return q; });
   return {bg: 0x060912, fogD: 0.04, envI: 0.25, root: r, update: (t) => {
     const fl = t < 0.35 ? 1 : t < 0.43 ? 0.25 : t < 0.52 ? 0.8 : 1 - sm(0.52, 0.85, t); L.intensity = 130 * fl; (c.material as any).uniforms.o.value = 0.5 * fl; (c.material as any).uniforms.t.value = t; B.intensity = 25 + 130 * (1 - fl); fill.intensity = 2 + 9 * (1 - fl);
     const dn = sm(0.3, 1.3, t); p.pose({head: [0.05 + 0.5 * dn, 0.05 * Math.sin(t), 0.04 * dn], bend: 0.16 * dn, L: {x: 0.05, z: 0.08, e: -0.15}, R: {x: 0.05, z: 0.08, e: -0.15}, blink: Math.max(blink(t), 0.45 * dn), breath: Math.sin(t * 2.5)}).position.set(0.05, 0.15, 0.1);
     air(d, 'e', t, [5, 4, 11]); pap.forEach((q, i) => { q.position.set([0.6, -0.9, 0.9][i] + 0.25 * Math.sin(t * 2 + i), 2.4 - t * 0.5 - i * 0.25, 2.5 + i * 2.2 + t * 1.6); q.rotation.set(t * 2 + i, t * 1.6 + i, t); });
-    const cam = path([[0, 0.45, 1.3, 2.9, 0, 1.3, 0], [0.9, 0.2, 1.7, 5.0, 0, 1.35, 0], [2.4, -0.55, 2.9, 10.2, 0, 1.75, 0]], t); return {cam, focus: cam[2], aper: 17};
+    const cam = path([[0, 0.45, 1.3, 2.9, 0, 1.3, 0], [0.9, 0.2, 1.7, 5.0, 0, 1.35, 0], [2.4, -0.55, 2.9, 10.2, 0, 1.75, 0]], t, 0.85); return {cam, focus: cam[2], aper: 17};
   }};
 };
 const s6 = (): S => {
@@ -107,7 +110,7 @@ const s6 = (): S => {
   spot(r, 0x86aaff, 330, [2.5, 7.5, 4], [0, 0.6, -0.5], 0.5); spot(r, 0xff9f5a, 140, [-3.5, 4.5, -5], [0, 1.2, 0], 0.5, false); pt(r, 0x8fb8ff, 7, 0, 1.0, 2.4, 6); pt(r, 0x8fb8ff, 6, 0, 1.0, 0, 6); pt(r, 0x8fb8ff, 6, 0, 1.0, -2, 6);
   const P = [[-0.62, 2.35], [0.66, 2.0], [-1.25, 1.6], [1.3, 1.3], [-0.58, 0.95], [0.6, 0.55], [-1.3, 0.25], [1.3, -0.1], [-0.52, -0.6], [0.56, -0.95], [-1.2, -1.2], [1.2, -1.5], [0.02, -2.1], [-0.65, -2.3], [0.7, -2.5], [-1.8, -0.4], [1.9, 0.5], [-1.9, 1.0]];
   const fs = P.map(([x, z], i) => { const f = new Figure(CROWD[(i * 3 + (i >> 3)) % 8]); f.root.position.set(x, 0, z); f.root.scale.setScalar(rr('cs' + i, 0.9, 1.06)); f.root.rotation.y = -x * 0.3 + rr('cy' + i, -0.3, 0.3); const ph = phone(1.15); ph.position.set(0, -0.07, 0.03); ph.rotation.set(-0.35, 0, 0); f.arm.R.hand.add(ph); const g = glow(0x86b4ff, 0.34, 0.5); g.position.set(0, -0.06, 0.06); f.arm.R.hand.add(g); ph.rotation.x = 1.75; r.add(f.root); return f; });
-  const ph = [0, 1, 2, 3, 4, 5].map((i) => { const q = phone(2); r.add(q); return q; });
+  const ph = ([] as number[]).map((i) => { const q = phone(2); r.add(q); return q; });
   return {bg: 0x070b16, fogD: 0.07, envI: 0.35, root: r, update: (t) => {
     fs.forEach((f, i) => { const k = rr('q' + i, 0, 6), sw = Math.sin(t * 2.2 + k); f.pose({head: [0.42 + 0.05 * sw, 0.1 * Math.sin(t * 1.1 + k), 0.04 * sw], bend: 0.07, lean: 0.02 * sw, R: {x: -0.72 + 0.04 * sw, y: 0.5, z: 0.1, e: -1.35}, L: {x: -0.68, y: i % 2 ? 0.45 : 0.1, z: 0.12, e: i % 2 ? -1.3 - 0.12 * Math.sin(t * 9 + k) : -0.2}, blink: blink(t, k), breath: sw}); });
     ph.forEach((q, i) => { const a = wrap(t * 0.8 + i * 0.34, 0, 2.0); q.position.set([-0.34, 0.36, -0.42, 0.4, 0.22, -0.25][i], [1.25, 1.55, 1.75, 1.15, 1.9, 1.0][i] + 0.06 * Math.sin(t * 3 + i), -1.6 + a * 3.2); q.rotation.set(0.4 * Math.sin(t * 2 + i), t * 3 + i, 0.3 + t); });
@@ -122,12 +125,12 @@ const s7 = (): S => {
   const p = new Figure(RICH); p.root.position.y = 0.3; r.add(p.root); const m = mic(1.16); m.position.set(0.2, 0.3, 0.42); r.add(m);
   const A: [number, number, number, number][] = [[-1.0, -0.9, 0, 0.5], [1.05, -0.9, 0, -0.5], [-1.65, -0.3, 0, 0.9], [1.7, -0.3, 0, -0.9], [-0.45, -1.6, 0.3, 0.2], [0.5, -1.6, 0.3, -0.2], [-1.4, -1.7, 0.3, 0.5], [1.45, -1.7, 0.3, -0.5], [-0.72, 2.05, -0.25, Math.PI - 0.25], [0.72, 2.0, -0.25, Math.PI + 0.25], [-1.45, 1.5, -0.1, Math.PI - 0.6], [1.5, 1.45, -0.1, Math.PI + 0.6], [0.0, 2.75, -0.42, Math.PI]];
   const fs = A.map(([x, z, y, ry], i) => { const f = new Figure({...CROWD[(i * 5 + 1) % 8], brow: 'calm'}); f.root.position.set(x, y, z); f.root.rotation.y = ry; r.add(f.root); return f; });
-  const cf = inst(new T.PlaneGeometry(0.045, 0.07), mat(0xffc84a, 1, 0.22, {side: T.DoubleSide, emissive: 0x6a3c00}), 300), d = dust(120, 0xffd070, 0.04, 0.6); r.add(cf, d);
+  const cf = inst(new T.PlaneGeometry(0.045, 0.07), mat(0xffc84a, 1, 0.22, {side: T.DoubleSide, emissive: 0x6a3c00}), 70), d = dust(45, 0xffd070, 0.04, 0.6); r.add(cf, d);
   return {bg: 0x1a0d06, fogD: 0.035, envI: 0.6, root: r, update: (t) => {
-    cs.forEach((c, i) => { (c.material as any).uniforms.t.value = t * 2; c.rotation.z = (1 - i) * 0.24 + 0.1 * Math.sin(t * 2.2 + i * 2); });
+    cs.forEach((c, i) => { (c.material as any).uniforms.t.value = t * 2; c.rotation.z = (1 - i) * 0.24 + 0.03 * Math.sin(t + i * 2); });
     p.pose({mouth: 0.25 + 0.55 * Math.abs(Math.sin(t * 9)) * (0.5 + 0.5 * Math.sin(t * 3.1)), smile: 0.7, head: [-0.08, 0.2 * Math.sin(t * 1.8), 0.04], L: {x: -0.5 - 0.5 * sm(0.1, 0.9, t), z: 0.85, e: -0.75 + 0.15 * Math.sin(t * 5)}, R: {x: -0.5 - 0.5 * sm(0.1, 0.9, t), z: 0.85, e: -0.75 - 0.15 * Math.sin(t * 5)}, blink: blink(t, 1), breath: Math.sin(t * 4)});
-    fs.forEach((f, i) => { const k = rr('cl' + i, 0, 6), c = clap(t, k, 15 + (i % 3)).c, fg = i >= 8 && i !== 12, hop = 0.03 * Math.abs(Math.sin(t * 7 + k)); const a = {x: fg ? -1.95 : -1.0, y: 0.1 + 0.34 * (1 - c), z: 0.12, e: fg ? -0.75 : -1.1}; f.pose({L: a, R: a, mouth: 0.35 + 0.3 * Math.sin(t * 5 + k), smile: 0.9, head: [-0.08, 0.1 * Math.sin(t * 2 + k), 0.05 * Math.sin(t * 3 + k)], drop: -hop, blink: blink(t, k)}); });
-    setInst(cf, (i, o) => { o.position.set(rr('kx' + i, -2.2, 2.2) + 0.2 * Math.sin(t * 2.5 + i), wrap(rr('ky' + i, 0, 4) - t * rr('kv' + i, 0.9, 1.7), 0, 4), rr('kz' + i, -2.4, 4)); o.rotation.set(t * rr('k1' + i, 3, 8) + i, t * rr('k2' + i, 3, 8), i); }); air(d, 'g', t);
+    fs.forEach((f, i) => { const k = rr('cl' + i, 0, 6), c = clap(t, k, 11 + (i % 3)).c, fg = i >= 8 && i !== 12, hop = 0; const a = {x: fg ? -1.95 : -1.0, y: 0.1 + 0.34 * (1 - c), z: 0.12, e: fg ? -0.75 : -1.1}; f.pose({L: a, R: a, mouth: 0.35 + 0.3 * Math.sin(t * 5 + k), smile: 0.9, head: [-0.08, 0.1 * Math.sin(t * 2 + k), 0.05 * Math.sin(t * 3 + k)], drop: -hop, blink: blink(t, k)}); });
+    setInst(cf, (i, o) => { o.position.set(rr('kx' + i, -2.2, 2.2) + 0.2 * Math.sin(t * 2.5 + i), wrap(rr('ky' + i, 0, 4) - t * rr('kv' + i, 0.5, 0.9), 0, 4), rr('kz' + i, -2.4, 4)); o.rotation.set(t * rr('k1' + i, 1.5, 3) + i, t * rr('k2' + i, 1.5, 3), i); }); air(d, 'g', t);
     const cam = path([[0, -1.25, 0.75, 4.9, 0, 1.25, 0], [0.9, -0.05, 1.55, 4.7, 0, 1.52, 0], [1.8, 1.0, 2.15, 3.45, 0, 1.6, 0]], t); return {cam, focus: Math.hypot(cam[0], cam[2]), aper: 20};
   }};
 };
@@ -136,19 +139,19 @@ const s8 = (): S => {
   const p = new Figure(POOR); r.add(p.root); const m = mic(1.1); m.position.set(0.17, 0, 0.44); r.add(m);
   const A = [[-0.86, 0.42, 1.2], [0.95, 0.35, -1.15], [-0.98, -0.5, 0.95], [1.02, -0.55, -0.9], [-0.42, -1.05, 0.4], [0.5, -1.1, -0.45]];
   const fs = A.map(([x, z, ry], i) => { const f = new Figure(WELL[i]).point(x < 0 ? 'L' : 'R'); f.root.position.set(x, 0, z); f.root.rotation.y = ry; f.root.scale.setScalar(1.06); r.add(f.root); return f; });
-  const fg = [[-0.72, 1.55, 2.7], [0.92, 1.95, -2.75]].map(([x, z, ry], i) => { const f = new Figure(WELL[4 + i]).point(x < 0 ? 'R' : 'L'); f.root.position.set(x, 0, z); f.root.rotation.y = ry; r.add(f.root); return f; }); const d = dust(110, 0xa0b8ff, 0.03, 0.5); r.add(d); const k = coin(0.05); r.add(k);
+  const fg = [[-0.72, 1.55, 2.7], [0.92, 1.95, -2.75]].map(([x, z, ry], i) => { const f = new Figure(WELL[4 + i]).point(x < 0 ? 'R' : 'L'); f.root.position.set(x, 0, z); f.root.rotation.y = ry; r.add(f.root); return f; }); const d = dust(110, 0xa0b8ff, 0.03, 0.5); r.add(d); const k = coin(0.05);
   return {bg: 0x080c18, fogD: 0.05, envI: 0.35, root: r, update: (t) => {
     (c.material as any).uniforms.t.value = t; const big = 0.55 + 0.45 * sm(1.25, 1.6, t);
     p.pose({head: [0.24 + 0.05 * Math.sin(t * 1.6) - 0.1 * sm(1.5, 2.1, t), 0.1 * Math.sin(t * 2.1), 0.05 * Math.sin(t * 1.7)], bend: 0.1, L: {x: -0.1, z: 0.04, e: -0.35}, R: {x: -0.1, z: 0.04, e: -0.35}, blink: Math.max(blink(t, 0.4), 0.2), breath: Math.sin(t * 2.5)}).position.set(0, 0, 0);
-    const talk = (f: Figure, i: number, side: 'L' | 'R') => { const q = rr('tk' + i, 0, 6), w = Math.sin(t * (8 + i % 3) + q); const a = {x: -1.42 + 0.13 * w * big, y: 0.05, z: 0.1, e: -0.12 - 0.22 * (0.5 + 0.5 * w)}, o = {x: 0.1, z: 0.4, e: -1.1, ez: 1.0}; f.pose({[side]: a, [side === 'L' ? 'R' : 'L']: o, mouth: Math.max(0, 0.45 + 0.5 * Math.sin(t * (11 + i) + q)) * big, head: [0.06 + 0.06 * w, 0.06 * Math.sin(t * 2 + q), 0.07 * Math.sin(t * 4 + q)], bend: 0.1 + 0.03 * w, lean: 0.03 * Math.sin(t * 3 + q), blink: blink(t, q)}); };
+    const talk = (f: Figure, i: number, side: 'L' | 'R') => { const q = rr('tk' + i, 0, 6), w = Math.sin(t * (4.5 + i % 3) + q); const a = {x: -1.42 + 0.13 * w * big, y: 0.05, z: 0.1, e: -0.12 - 0.22 * (0.5 + 0.5 * w)}, o = {x: 0.1, z: 0.4, e: -1.1, ez: 1.0}; f.pose({[side]: a, [side === 'L' ? 'R' : 'L']: o, mouth: Math.max(0, 0.45 + 0.5 * Math.sin(t * (11 + i) + q)) * big, head: [0.06 + 0.06 * w, 0.06 * Math.sin(t * 2 + q), 0.07 * Math.sin(t * 4 + q)], bend: 0.1 + 0.03 * w, lean: 0.03 * Math.sin(t * 3 + q), blink: blink(t, q)}); };
     fs.forEach((f, i) => talk(f, i, A[i][0] < 0 ? 'L' : 'R')); fg.forEach((f, i) => talk(f, i + 6, i ? 'L' : 'R')); air(d, 'h', t); k.position.set(0.5, 1.1, 1 + t * 1.5); k.rotation.set(t * 5, t * 4, 0);
-    const cam = path([[0, 1.55, 2.0, 4.9, 0, 1.3, 0], [1.1, 0.35, 1.62, 3.9, 0, 1.36, 0], [2.2, -0.16, 1.4, 2.0, 0, 1.37, 0.05]], t); return {cam, focus: Math.hypot(cam[0], cam[2] - 0.1), aper: 19};
+    const cam = path([[0, 1.55, 2.0, 4.9, 0, 1.3, 0], [1.1, 0.35, 1.62, 3.9, 0, 1.36, 0], [2.2, -0.16, 1.4, 2.0, 0, 1.37, 0.05]], t, 0.7); return {cam, focus: Math.hypot(cam[0], cam[2] - 0.1), aper: 19};
   }};
 };
 const s9 = (): S => {
   const r = new T.Group(); r.add(floor('wood')); const cu = curtain(14, 7, 0x2a1420); cu.position.z = -3.6; r.add(cu); spot(r, 0xffc46b, 330, [-2.2, 6.5, 3.4], [-0.55, 0.9, 0], 0.22); spot(r, 0x6f9bff, 300, [2.2, 6.5, 3.4], [0.55, 0.9, 0], 0.22); spot(r, 0xffa030, 150, [-2.6, 3.6, -2.8], [-0.5, 1.3, 0], 0.35, false); spot(r, 0x4f7cff, 190, [2.6, 3.6, -2.8], [0.5, 1.3, 0], 0.35, false); pt(r, 0xffd0a0, 2.6, 0, 1.3, 2.4, 6);
   const c1 = cone(0xffb850, 1.15, 6.5, 0.45), c2 = cone(0x6f9bff, 1.15, 6.5, 0.45); c1.position.set(-0.85, 3.25, 0); c1.rotation.z = -0.1; c2.position.set(0.85, 3.25, 0); c2.rotation.z = 0.1; r.add(c1, c2);
-  const a = new Figure(RICH), b = new Figure(POOR), m = mic(1.02); m.position.set(0, 0, 0.72); r.add(a.root, b.root, m); const gd = dust(90, 0xffc860, 0.032, 0.6), bd = dust(90, 0x8fb0ff, 0.032, 0.6); r.add(gd, bd); const cs = inst(coinGeo(0.05), GOLD(), 16), bk = [book(1, 0.42, 0.09, 0.3), book(0, 0.42, 0.09, 0.3)]; r.add(cs, ...bk);
+  const a = new Figure(RICH), b = new Figure(POOR), m = mic(1.02); m.position.set(0, 0, 0.72); r.add(a.root, b.root, m); const gd = dust(35, 0xffc860, 0.032, 0.6), bd = dust(35, 0x8fb0ff, 0.032, 0.6); r.add(gd, bd); const cs = inst(coinGeo(0.05), GOLD(), 5), bk = [book(1, 0.42, 0.09, 0.3), book(0, 0.42, 0.09, 0.3)]; r.add(cs);
   return {bg: 0x0a080e, fogD: 0.05, envI: 0.4, root: r, update: (t) => {
     for (const c of [c1, c2]) (c.material as any).uniforms.t.value = t; const q = sm(0.1, 0.9, t);
     a.pose({turn: 0.28 * (1 - q), head: [0.02, 0.3 * (1 - q) + 0.06 * Math.sin(t * 1.1), 0.05 * Math.sin(t * 0.9)], smile: 0.7, L: {x: -0.55, y: 0.75, z: 0.12, e: -1.35, ez: 0.35}, R: {x: -0.5, y: 0.75, z: 0.12, e: -1.3, ez: 0.35}, blink: blink(t, 0.4), breath: Math.sin(t * 2.4), lean: 0.015 * Math.sin(t * 1.3)}).position.set(-0.5, 0, -0.05); a.root.rotation.y = 0.12;

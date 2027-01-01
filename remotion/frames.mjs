@@ -1,6 +1,6 @@
 // node frames.mjs шығару_бумасы басы соңы : кадрларды салады, барын қайта салмайды
 import {bundle} from '@remotion/bundler';import {selectComposition,renderStill,openBrowser} from '@remotion/renderer';import fs from 'fs';
 const [,,out,a,b,layer='all',W='3']=process.argv,ip={layer},X=layer==='text'?'png':'jpg',F=layer==='text'?{imageFormat:'png'}:{imageFormat:'jpeg',jpegQuality:96};fs.mkdirSync(out,{recursive:true});const o={serveUrl:await bundle({entryPoint:'src/index.tsx'}),chromiumOptions:{gl:'angle'},browserExecutable:process.env.CHROME,timeoutInMilliseconds:180000,chromeMode:'chrome-for-testing'};
-const composition=await selectComposition({...o,id:'Reel',inputProps:ip}),q=[];for(let f=+a;f<=+b;f++)if(!fs.existsSync(`${out}/${String(f).padStart(3,'0')}.${X}`))q.push(f);
+const composition=await selectComposition({...o,id:'Reel',inputProps:ip}),q=[];const C=[75,135,189,249,321,390,444,510];for(let f=+a;f<=+b;f++)if(layer!=='prev'||C.some((c)=>f>=c&&f<c+8))if(!fs.existsSync(`${out}/${String(f).padStart(3,'0')}.${X}`))q.push(f);
 const t=Date.now();let n=0;const work=async()=>{const br=await openBrowser('chrome',{...o});while(q.length){const f=q.shift(),p=`${out}/${String(f).padStart(3,'0')}`;await renderStill({...o,puppeteerInstance:br,composition,frame:f,inputProps:ip,...F,output:`${p}.part.${X}`});fs.renameSync(`${p}.part.${X}`,`${p}.${X}`);if(++n%20===0)console.log('KADR',n,((Date.now()-t)/1000|0)+'s')}};
 await Promise.all(Array.from({length:+W},work));console.log('BITTI',n);process.exit(0);
